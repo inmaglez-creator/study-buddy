@@ -2217,7 +2217,8 @@
             "12x"
           ],
           "correcta": 0,
-          "explicacion": "x + x = 2x and 5 + 5 = 10."
+          "explicacion": "x + x = 2x and 5 + 5 = 10.",
+          "calculo": true
         },
         {
           "tipo": "opcion",
@@ -2229,7 +2230,8 @@
             "3a + 15b"
           ],
           "correcta": 0,
-          "explicacion": "2a + a = 3a and 3b + 5b = 8b."
+          "explicacion": "2a + a = 3a and 3b + 5b = 8b.",
+          "calculo": true
         },
         {
           "tipo": "opcion",
@@ -2241,7 +2243,8 @@
             "6y − 3"
           ],
           "correcta": 0,
-          "explicacion": "8y − 2y = 6y; the constant 3 stays."
+          "explicacion": "8y − 2y = 6y; the constant 3 stays.",
+          "calculo": true
         },
         {
           "tipo": "opcion",
@@ -2253,7 +2256,8 @@
             "−2f + 8g"
           ],
           "correcta": 0,
-          "explicacion": "2f + 6f = 8f and 3g − 5g = −2g."
+          "explicacion": "2f + 6f = 8f and 3g − 5g = −2g.",
+          "calculo": true
         },
         {
           "tipo": "opcion",
@@ -2295,7 +2299,8 @@
             "x = 12"
           ],
           "correcta": 0,
-          "explicacion": "2x = 9 − 3 = 6, so x = 3."
+          "explicacion": "2x = 9 − 3 = 6, so x = 3.",
+          "calculo": true
         },
         {
           "tipo": "opcion",
@@ -2307,7 +2312,8 @@
             "2a² + 7a + 3"
           ],
           "correcta": 0,
-          "explicacion": "2(2a + 1) + 2(a + 3) = 4a + 2 + 2a + 6 = 6a + 8."
+          "explicacion": "2(2a + 1) + 2(a + 3) = 4a + 2 + 2a + 6 = 6a + 8.",
+          "calculo": true
         },
         {
           "tipo": "opcion",
@@ -2319,7 +2325,8 @@
             "24x + 5"
           ],
           "correcta": 0,
-          "explicacion": "2x + 4x + 3x = 9x and 1 + 4 = 5."
+          "explicacion": "2x + 4x + 3x = 9x and 1 + 4 = 5.",
+          "calculo": true
         },
         {
           "tipo": "opcion",
@@ -2331,7 +2338,8 @@
             "6y − 2"
           ],
           "correcta": 0,
-          "explicacion": "3 × (3y − 1) = 9y − 3."
+          "explicacion": "3 × (3y − 1) = 9y − 3.",
+          "calculo": true
         },
         {
           "tipo": "opcion",
@@ -2343,7 +2351,8 @@
             "10b"
           ],
           "correcta": 0,
-          "explicacion": "Area = length × width = 5 × b = 5b (10 + 2b is the perimeter)."
+          "explicacion": "Area = length × width = 5 × b = 5b (10 + 2b is the perimeter).",
+          "calculo": true
         },
         {
           "tipo": "opcion",
@@ -2355,7 +2364,8 @@
             "5a"
           ],
           "correcta": 0,
-          "explicacion": "3 × (a + 2) = 3a + 6."
+          "explicacion": "3 × (a + 2) = 3a + 6.",
+          "calculo": true
         },
         {
           "tipo": "opcion",
@@ -2367,7 +2377,8 @@
             "a − 4"
           ],
           "correcta": 0,
-          "explicacion": "2a + 3a = 5a and 3 − 1 = 2."
+          "explicacion": "2a + 3a = 5a and 3 − 1 = 2.",
+          "calculo": true
         },
         {
           "tipo": "opcion",
@@ -2379,7 +2390,8 @@
             "4a² + 5"
           ],
           "correcta": 0,
-          "explicacion": "4a + a = 5a and 5 + 1 = 6."
+          "explicacion": "4a + a = 5a and 5 + 1 = 6.",
+          "calculo": true
         },
         {
           "tipo": "opcion",
@@ -2391,7 +2403,8 @@
             "20a + 3"
           ],
           "correcta": 0,
-          "explicacion": "4a × a = 4a² and 3(5a + 1) = 15a + 3."
+          "explicacion": "4a × a = 4a² and 3(5a + 1) = 15a + 3.",
+          "calculo": true
         },
         {
           "tipo": "opcion",
@@ -2403,7 +2416,8 @@
             "23"
           ],
           "correcta": 0,
-          "explicacion": "2 × 3 + 3 = 9."
+          "explicacion": "2 × 3 + 3 = 9.",
+          "calculo": true
         },
         {
           "tipo": "opcion",
@@ -2415,7 +2429,8 @@
             "14"
           ],
           "correcta": 0,
-          "explicacion": "4 × 2 × 3 = 24."
+          "explicacion": "4 × 2 × 3 = 24.",
+          "calculo": true
         },
         {
           "tipo": "opcion",
@@ -2427,7 +2442,8 @@
             "25"
           ],
           "correcta": 0,
-          "explicacion": "10 + 9 = 19."
+          "explicacion": "10 + 9 = 19.",
+          "calculo": true
         },
         {
           "tipo": "opcion",
@@ -2439,7 +2455,8 @@
             "38"
           ],
           "correcta": 0,
-          "explicacion": "30 − 8 = 22."
+          "explicacion": "30 − 8 = 22.",
+          "calculo": true
         },
         {
           "tipo": "opcion",
@@ -2451,7 +2468,8 @@
             "2"
           ],
           "correcta": 0,
-          "explicacion": "−3 × 5 = −15."
+          "explicacion": "−3 × 5 = −15.",
+          "calculo": true
         },
         {
           "tipo": "opcion",
@@ -2463,7 +2481,8 @@
             "2"
           ],
           "correcta": 0,
-          "explicacion": "4 × (−2) = −8, and −8 − (−6) = −8 + 6 = −2."
+          "explicacion": "4 × (−2) = −8, and −8 − (−6) = −8 + 6 = −2.",
+          "calculo": true
         },
         {
           "tipo": "opcion",
@@ -2475,7 +2494,8 @@
             "−16"
           ],
           "correcta": 0,
-          "explicacion": "(−6)² = 36 and (−2)² = 4; squares are never negative, so 36 + 4 = 40."
+          "explicacion": "(−6)² = 36 and (−2)² = 4; squares are never negative, so 36 + 4 = 40.",
+          "calculo": true
         },
         {
           "tipo": "opcion",
@@ -2487,7 +2507,8 @@
             "11"
           ],
           "correcta": 0,
-          "explicacion": "3 × (−2) × (−6) = 36 (two negatives make a positive)."
+          "explicacion": "3 × (−2) × (−6) = 36 (two negatives make a positive).",
+          "calculo": true
         },
         {
           "tipo": "vf",
@@ -2505,7 +2526,8 @@
             "60 km"
           ],
           "correcta": 0,
-          "explicacion": "30 × 2 = 60; the speed is in mph, so the distance is in miles."
+          "explicacion": "30 × 2 = 60; the speed is in mph, so the distance is in miles.",
+          "calculo": true
         },
         {
           "tipo": "opcion",
@@ -2517,7 +2539,8 @@
             "30 miles"
           ],
           "correcta": 0,
-          "explicacion": "65 × 0.5 = 32.5 miles."
+          "explicacion": "65 × 0.5 = 32.5 miles.",
+          "calculo": true
         },
         {
           "tipo": "opcion",
@@ -2529,7 +2552,8 @@
             "207 mph"
           ],
           "correcta": 0,
-          "explicacion": "s = d ÷ t = 210 ÷ 3 = 70 mph."
+          "explicacion": "s = d ÷ t = 210 ÷ 3 = 70 mph.",
+          "calculo": true
         },
         {
           "tipo": "opcion",
@@ -2541,7 +2565,8 @@
             "160 m/s"
           ],
           "correcta": 0,
-          "explicacion": "200 ÷ 40 = 5; metres and seconds give metres per second."
+          "explicacion": "200 ÷ 40 = 5; metres and seconds give metres per second.",
+          "calculo": true
         },
         {
           "tipo": "corta",
@@ -2558,7 +2583,8 @@
             "−2g + 8f"
           ],
           "modelo": "8f − 2g",
-          "explicacion": "Collect the f terms (2f + 6f) and the g terms (3g − 5g)."
+          "explicacion": "Collect the f terms (2f + 6f) and the g terms (3g − 5g).",
+          "calculo": true
         },
         {
           "tipo": "corta",
@@ -2568,7 +2594,8 @@
             "40"
           ],
           "modelo": "40 mph",
-          "explicacion": "60 ÷ 1.5 = 40, so 40 mph."
+          "explicacion": "60 ÷ 1.5 = 40, so 40 mph.",
+          "calculo": true
         },
         {
           "tipo": "corta",
@@ -2604,7 +2631,8 @@
             "2x + 10"
           ],
           "correcta": 3,
-          "explicacion": "x + 5 + x + 5 = 2x + 10."
+          "explicacion": "x + 5 + x + 5 = 2x + 10.",
+          "calculo": true
         },
         {
           "tipo": "opcion",
@@ -2682,7 +2710,8 @@
             "2y + 5"
           ],
           "correcta": 2,
-          "explicacion": "2(y + 3) + 2(y + 2) = 2y + 6 + 2y + 4 = 4y + 10."
+          "explicacion": "2(y + 3) + 2(y + 2) = 2y + 6 + 2y + 4 = 4y + 10.",
+          "calculo": true
         },
         {
           "tipo": "opcion",
@@ -2694,7 +2723,8 @@
             "12x + 8"
           ],
           "correcta": 1,
-          "explicacion": "6x × 4 = 24x."
+          "explicacion": "6x × 4 = 24x.",
+          "calculo": true
         },
         {
           "tipo": "opcion",
@@ -2706,7 +2736,8 @@
             "6x + 8"
           ],
           "correcta": 3,
-          "explicacion": "3x + 4 + 3x + 4 = 6x + 8, which is not half of 12x + 8."
+          "explicacion": "3x + 4 + 3x + 4 = 6x + 8, which is not half of 12x + 8.",
+          "calculo": true
         },
         {
           "tipo": "opcion",
@@ -2718,7 +2749,8 @@
             "9"
           ],
           "correcta": 0,
-          "explicacion": "Multiplication first: 3 × 4 = 12, then 2 + 12 = 14."
+          "explicacion": "Multiplication first: 3 × 4 = 12, then 2 + 12 = 14.",
+          "calculo": true
         },
         {
           "tipo": "opcion",
@@ -2730,7 +2762,8 @@
             "13a"
           ],
           "correcta": 3,
-          "explicacion": "3 × 4a = 12a first, then 2a + 12a − a = 13a."
+          "explicacion": "3 × 4a = 12a first, then 2a + 12a − a = 13a.",
+          "calculo": true
         },
         {
           "tipo": "opcion",
@@ -2742,7 +2775,8 @@
             "−3b"
           ],
           "correcta": 0,
-          "explicacion": "2 − 5 + 7 − 1 = 3, so 3b."
+          "explicacion": "2 − 5 + 7 − 1 = 3, so 3b.",
+          "calculo": true
         },
         {
           "tipo": "opcion",
@@ -2754,7 +2788,8 @@
             "c − 2b"
           ],
           "correcta": 0,
-          "explicacion": "c terms: 3c + 2c = 5c; b terms: 2b − 4b = −2b."
+          "explicacion": "c terms: 3c + 2c = 5c; b terms: 2b − 4b = −2b.",
+          "calculo": true
         },
         {
           "tipo": "opcion",
@@ -2766,7 +2801,8 @@
             "7d − 3f + e"
           ],
           "correcta": 1,
-          "explicacion": "d: 5 − 2 = 3; e: 3 − 2 = 1; f: −4 + 1 = −3."
+          "explicacion": "d: 5 − 2 = 3; e: 3 − 2 = 1; f: −4 + 1 = −3.",
+          "calculo": true
         },
         {
           "tipo": "opcion",
@@ -2778,7 +2814,8 @@
             "11j"
           ],
           "correcta": 3,
-          "explicacion": "8j + 3j = 11j."
+          "explicacion": "8j + 3j = 11j.",
+          "calculo": true
         },
         {
           "tipo": "vf",
@@ -2808,7 +2845,8 @@
             "38"
           ],
           "correcta": 1,
-          "explicacion": "3 × 8 = 24."
+          "explicacion": "3 × 8 = 24.",
+          "calculo": true
         },
         {
           "tipo": "vf",
@@ -2826,7 +2864,8 @@
             "13"
           ],
           "correcta": 3,
-          "explicacion": "6 + 12 − 5 = 13."
+          "explicacion": "6 + 12 − 5 = 13.",
+          "calculo": true
         },
         {
           "tipo": "opcion",
@@ -2838,7 +2877,8 @@
             "62"
           ],
           "correcta": 0,
-          "explicacion": "3 × 3 × 5 = 45 and 4 ÷ 2 = 2, so 47."
+          "explicacion": "3 × 3 × 5 = 45 and 4 ÷ 2 = 2, so 47.",
+          "calculo": true
         },
         {
           "tipo": "opcion",
@@ -2850,7 +2890,8 @@
             "−17"
           ],
           "correcta": 0,
-          "explicacion": "8 − 9 = −1."
+          "explicacion": "8 − 9 = −1.",
+          "calculo": true
         },
         {
           "tipo": "opcion",
@@ -2862,7 +2903,8 @@
             "−10"
           ],
           "correcta": 1,
-          "explicacion": "2 − 3 − 5 = −6."
+          "explicacion": "2 − 3 − 5 = −6.",
+          "calculo": true
         },
         {
           "tipo": "opcion",
@@ -2874,7 +2916,8 @@
             "11"
           ],
           "correcta": 0,
-          "explicacion": "pq = 6 and 10 ÷ 5 = 2, so 8."
+          "explicacion": "pq = 6 and 10 ÷ 5 = 2, so 8.",
+          "calculo": true
         },
         {
           "tipo": "opcion",
@@ -2886,7 +2929,8 @@
             "40"
           ],
           "correcta": 0,
-          "explicacion": "24 ÷ 3 = 8 and 2 × 5 = 10, so 18."
+          "explicacion": "24 ÷ 3 = 8 and 2 × 5 = 10, so 18.",
+          "calculo": true
         },
         {
           "tipo": "opcion",
@@ -2898,7 +2942,8 @@
             "15 cm"
           ],
           "correcta": 2,
-          "explicacion": "2 × 3 + 2 × 5 = 6 + 10 = 16 cm."
+          "explicacion": "2 × 3 + 2 × 5 = 6 + 10 = 16 cm.",
+          "calculo": true
         },
         {
           "tipo": "opcion",
@@ -2910,7 +2955,8 @@
             "13 cm and 18 cm²"
           ],
           "correcta": 0,
-          "explicacion": "P = 9 + 4 = 13 cm; A = 4.5 × 2 = 9 cm²."
+          "explicacion": "P = 9 + 4 = 13 cm; A = 4.5 × 2 = 9 cm².",
+          "calculo": true
         },
         {
           "tipo": "opcion",
@@ -2922,7 +2968,8 @@
             "45 cm²"
           ],
           "correcta": 2,
-          "explicacion": "Change 1 m to 100 cm first: 45 × 100 = 4500 cm²."
+          "explicacion": "Change 1 m to 100 cm first: 45 × 100 = 4500 cm².",
+          "calculo": true
         },
         {
           "tipo": "opcion",
@@ -2934,7 +2981,8 @@
             "x = 3"
           ],
           "correcta": 1,
-          "explicacion": "6x + 4 = 2x + 10 → 4x = 6 → x = 1.5, so neither Marta nor Raul is always right."
+          "explicacion": "6x + 4 = 2x + 10 → 4x = 6 → x = 1.5, so neither Marta nor Raul is always right.",
+          "calculo": true
         },
         {
           "tipo": "opcion",
@@ -2946,7 +2994,8 @@
             "42 volts"
           ],
           "correcta": 0,
-          "explicacion": "7 × 60 = 420 volts."
+          "explicacion": "7 × 60 = 420 volts.",
+          "calculo": true
         },
         {
           "tipo": "opcion",
@@ -2958,7 +3007,8 @@
             "400 volts"
           ],
           "correcta": 3,
-          "explicacion": "80 mA = 0.08 A, and 0.08 × 5000 = 400 volts."
+          "explicacion": "80 mA = 0.08 A, and 0.08 × 5000 = 400 volts.",
+          "calculo": true
         },
         {
           "tipo": "corta",
@@ -2981,7 +3031,8 @@
             "600"
           ],
           "modelo": "600 volts",
-          "explicacion": "0.3 × 2000 = 600 volts."
+          "explicacion": "0.3 × 2000 = 600 volts.",
+          "calculo": true
         }
       ]
     },
@@ -3288,7 +3339,8 @@
             "−40 °C"
           ],
           "correcta": 0,
-          "explicacion": "26 − (−14) = 26 + 14 = 40 °C."
+          "explicacion": "26 − (−14) = 26 + 14 = 40 °C.",
+          "calculo": true
         },
         {
           "tipo": "opcion",
@@ -3312,7 +3364,8 @@
             "2"
           ],
           "correcta": 0,
-          "explicacion": "26, 13, 15 and 10 → 4 cities (10 counts, as it says 'or higher')."
+          "explicacion": "26, 13, 15 and 10 → 4 cities (10 counts, as it says 'or higher').",
+          "calculo": true
         },
         {
           "tipo": "opcion",
@@ -3324,7 +3377,8 @@
             "4"
           ],
           "correcta": 0,
-          "explicacion": "6.6, 6.5 and 6.1 → 3."
+          "explicacion": "6.6, 6.5 and 6.1 → 3.",
+          "calculo": true
         },
         {
           "tipo": "opcion",
@@ -3336,7 +3390,8 @@
             "1"
           ],
           "correcta": 0,
-          "explicacion": "4.9, 4.7 and 4.2 → 3."
+          "explicacion": "4.9, 4.7 and 4.2 → 3.",
+          "calculo": true
         },
         {
           "tipo": "vf",
@@ -3366,7 +3421,8 @@
             "27"
           ],
           "correcta": 0,
-          "explicacion": "90 − 75 − 12 = 3."
+          "explicacion": "90 − 75 − 12 = 3.",
+          "calculo": true
         },
         {
           "tipo": "opcion",
@@ -3378,7 +3434,8 @@
             "28"
           ],
           "correcta": 0,
-          "explicacion": "15 − 3 − 10 = 2."
+          "explicacion": "15 − 3 − 10 = 2.",
+          "calculo": true
         },
         {
           "tipo": "opcion",
@@ -3390,7 +3447,8 @@
             "22"
           ],
           "correcta": 0,
-          "explicacion": "54 − 10 − 2 = 42."
+          "explicacion": "54 − 10 − 2 = 42.",
+          "calculo": true
         },
         {
           "tipo": "opcion",
@@ -3402,7 +3460,8 @@
             "113"
           ],
           "correcta": 0,
-          "explicacion": "155 − 75 − 42 = 38."
+          "explicacion": "155 − 75 − 42 = 38.",
+          "calculo": true
         },
         {
           "tipo": "opcion",
@@ -3414,7 +3473,8 @@
             "44"
           ],
           "correcta": 0,
-          "explicacion": "198 − 90 − 54 = 54."
+          "explicacion": "198 − 90 − 54 = 54.",
+          "calculo": true
         },
         {
           "tipo": "opcion",
@@ -3438,7 +3498,8 @@
             "5"
           ],
           "correcta": 0,
-          "explicacion": "12 − 5 = 7 (the 5 in the overlap are already counted in the 12)."
+          "explicacion": "12 − 5 = 7 (the 5 in the overlap are already counted in the 12).",
+          "calculo": true
         },
         {
           "tipo": "opcion",
@@ -3450,7 +3511,8 @@
             "16"
           ],
           "correcta": 0,
-          "explicacion": "20 − 4 − 5 − 7 = 4."
+          "explicacion": "20 − 4 − 5 − 7 = 4.",
+          "calculo": true
         },
         {
           "tipo": "vf",
@@ -3468,7 +3530,8 @@
             "18"
           ],
           "correcta": 0,
-          "explicacion": "20 − 5 − 4 − 3 − 6 = 2."
+          "explicacion": "20 − 5 − 4 − 3 − 6 = 2.",
+          "calculo": true
         },
         {
           "tipo": "opcion",
@@ -3492,7 +3555,8 @@
             "£117"
           ],
           "correcta": 0,
-          "explicacion": "143 ÷ 26 = 5.5."
+          "explicacion": "143 ÷ 26 = 5.5.",
+          "calculo": true
         },
         {
           "tipo": "opcion",
@@ -3504,7 +3568,8 @@
             "£228"
           ],
           "correcta": 0,
-          "explicacion": "38 × 5.50 = 209."
+          "explicacion": "38 × 5.50 = 209.",
+          "calculo": true
         },
         {
           "tipo": "opcion",
@@ -3516,7 +3581,8 @@
             "1°"
           ],
           "correcta": 0,
-          "explicacion": "360 ÷ 180 = 2°."
+          "explicacion": "360 ÷ 180 = 2°.",
+          "calculo": true
         },
         {
           "tipo": "opcion",
@@ -3528,7 +3594,8 @@
             "100°"
           ],
           "correcta": 0,
-          "explicacion": "60 × 2° = 120°."
+          "explicacion": "60 × 2° = 120°.",
+          "calculo": true
         },
         {
           "tipo": "opcion",
@@ -3540,7 +3607,8 @@
             "17.5°"
           ],
           "correcta": 0,
-          "explicacion": "35 × 2° = 70°."
+          "explicacion": "35 × 2° = 70°.",
+          "calculo": true
         },
         {
           "tipo": "vf",
@@ -3557,7 +3625,8 @@
             "four"
           ],
           "modelo": "4",
-          "explicacion": "Only pets = 7; 20 − 4 − 5 − 7 = 4."
+          "explicacion": "Only pets = 7; 20 − 4 − 5 − 7 = 4.",
+          "calculo": true
         },
         {
           "tipo": "corta",
@@ -3598,7 +3667,8 @@
             "5"
           ],
           "correcta": 2,
-          "explicacion": "37 and 38: 5 + 3 = 8."
+          "explicacion": "37 and 38: 5 + 3 = 8.",
+          "calculo": true
         },
         {
           "tipo": "opcion",
@@ -3640,7 +3710,8 @@
             "19"
           ],
           "correcta": 2,
-          "explicacion": "0 + 5 + 7 + 8 + 1 = 21."
+          "explicacion": "0 + 5 + 7 + 8 + 1 = 21.",
+          "calculo": true
         },
         {
           "tipo": "opcion",
@@ -3652,7 +3723,8 @@
             "23"
           ],
           "correcta": 3,
-          "explicacion": "1 + 4 + 6 + 0 + 5 + 7 = 23."
+          "explicacion": "1 + 4 + 6 + 0 + 5 + 7 = 23.",
+          "calculo": true
         },
         {
           "tipo": "opcion",
@@ -3664,7 +3736,8 @@
             "3"
           ],
           "correcta": 3,
-          "explicacion": "July has 31 days: 31 − 28 = 3."
+          "explicacion": "July has 31 days: 31 − 28 = 3.",
+          "calculo": true
         },
         {
           "tipo": "opcion",
@@ -3676,7 +3749,8 @@
             "19"
           ],
           "correcta": 3,
-          "explicacion": "6 + 7 + 2 + 4 = 19."
+          "explicacion": "6 + 7 + 2 + 4 = 19.",
+          "calculo": true
         },
         {
           "tipo": "opcion",
@@ -3688,7 +3762,8 @@
             "5"
           ],
           "correcta": 1,
-          "explicacion": "7 − 5 = 2."
+          "explicacion": "7 − 5 = 2.",
+          "calculo": true
         },
         {
           "tipo": "opcion",
@@ -3736,7 +3811,8 @@
             "15"
           ],
           "correcta": 0,
-          "explicacion": "27 + 15 = 42."
+          "explicacion": "27 + 15 = 42.",
+          "calculo": true
         },
         {
           "tipo": "opcion",
@@ -3748,7 +3824,8 @@
             "20"
           ],
           "correcta": 1,
-          "explicacion": "8 + 12 + 5 = 25; adding 20 + 17 counts the 12 twice."
+          "explicacion": "8 + 12 + 5 = 25; adding 20 + 17 counts the 12 twice.",
+          "calculo": true
         },
         {
           "tipo": "opcion",
@@ -3760,7 +3837,8 @@
             "12"
           ],
           "correcta": 2,
-          "explicacion": "8 + 5 = 13."
+          "explicacion": "8 + 5 = 13.",
+          "calculo": true
         },
         {
           "tipo": "opcion",
@@ -3796,7 +3874,8 @@
             "19"
           ],
           "correcta": 3,
-          "explicacion": "13 + 5 + 1 = 19."
+          "explicacion": "13 + 5 + 1 = 19.",
+          "calculo": true
         },
         {
           "tipo": "opcion",
@@ -3808,7 +3887,8 @@
             "12"
           ],
           "correcta": 0,
-          "explicacion": "19.20 ÷ 1.20 = 16 bottles, and 16 − 8 = 8."
+          "explicacion": "19.20 ÷ 1.20 = 16 bottles, and 16 − 8 = 8.",
+          "calculo": true
         },
         {
           "tipo": "opcion",
@@ -3820,7 +3900,8 @@
             "3/10"
           ],
           "correcta": 0,
-          "explicacion": "15/40 = 3/8."
+          "explicacion": "15/40 = 3/8.",
+          "calculo": true
         },
         {
           "tipo": "opcion",
@@ -3832,7 +3913,8 @@
             "1/4"
           ],
           "correcta": 3,
-          "explicacion": "30/120 = 1/4."
+          "explicacion": "30/120 = 1/4.",
+          "calculo": true
         },
         {
           "tipo": "opcion",
@@ -3844,7 +3926,8 @@
             "6/10"
           ],
           "correcta": 0,
-          "explicacion": "60/160 = 3/8."
+          "explicacion": "60/160 = 3/8.",
+          "calculo": true
         },
         {
           "tipo": "opcion",
@@ -3856,7 +3939,8 @@
             "45"
           ],
           "correcta": 1,
-          "explicacion": "1 − 1/2 − 1/3 = 1/6, and 1/6 of 90 = 15."
+          "explicacion": "1 − 1/2 − 1/3 = 1/6, and 1/6 of 90 = 15.",
+          "calculo": true
         },
         {
           "tipo": "vf",
@@ -3922,7 +4006,8 @@
             "337 m"
           ],
           "correcta": 2,
-          "explicacion": "8848 − 8611 = 237 m."
+          "explicacion": "8848 − 8611 = 237 m.",
+          "calculo": true
         },
         {
           "tipo": "corta",
@@ -3932,7 +4017,8 @@
             "13"
           ],
           "modelo": "13 mice",
-          "explicacion": "26% of 50 = 0.26 × 50 = 13."
+          "explicacion": "26% of 50 = 0.26 × 50 = 13.",
+          "calculo": true
         },
         {
           "tipo": "corta",
@@ -4364,7 +4450,8 @@
             "45 cm³"
           ],
           "correcta": 0,
-          "explicacion": "3 × 6 × 5 = 90 cm³."
+          "explicacion": "3 × 6 × 5 = 90 cm³.",
+          "calculo": true
         },
         {
           "tipo": "opcion",
@@ -4376,7 +4463,8 @@
             "4 × 1 × 7 cm"
           ],
           "correcta": 0,
-          "explicacion": "96 cm³ beats 90, 72 and 28 cm³."
+          "explicacion": "96 cm³ beats 90, 72 and 28 cm³.",
+          "calculo": true
         },
         {
           "tipo": "opcion",
@@ -4388,7 +4476,8 @@
             "186 cm³"
           ],
           "correcta": 0,
-          "explicacion": "90 + 28 + 72 + 96 = 286 cm³."
+          "explicacion": "90 + 28 + 72 + 96 = 286 cm³.",
+          "calculo": true
         },
         {
           "tipo": "opcion",
@@ -4400,7 +4489,8 @@
             "4 cm"
           ],
           "correcta": 0,
-          "explicacion": "4 × 4 = 16 and 32 ÷ 16 = 2."
+          "explicacion": "4 × 4 = 16 and 32 ÷ 16 = 2.",
+          "calculo": true
         },
         {
           "tipo": "opcion",
@@ -4412,7 +4502,8 @@
             "6 mm"
           ],
           "correcta": 0,
-          "explicacion": "6 × 2 = 12 and 48 ÷ 12 = 4."
+          "explicacion": "6 × 2 = 12 and 48 ÷ 12 = 4.",
+          "calculo": true
         },
         {
           "tipo": "opcion",
@@ -4424,7 +4515,8 @@
             "86 m"
           ],
           "correcta": 0,
-          "explicacion": "10 × 4 = 40 and 100 ÷ 40 = 2.5."
+          "explicacion": "10 × 4 = 40 and 100 ÷ 40 = 2.5.",
+          "calculo": true
         },
         {
           "tipo": "opcion",
@@ -4436,7 +4528,8 @@
             "40 m"
           ],
           "correcta": 0,
-          "explicacion": "5 × 2 × 4 = 40 and 40 ÷ (10 × 2) = 2."
+          "explicacion": "5 × 2 × 4 = 40 and 40 ÷ (10 × 2) = 2.",
+          "calculo": true
         },
         {
           "tipo": "opcion",
@@ -4448,7 +4541,8 @@
             "12 cm, 12 cm, 12 cm"
           ],
           "correcta": 0,
-          "explicacion": "3 × 3 × 4 = 36."
+          "explicacion": "3 × 3 × 4 = 36.",
+          "calculo": true
         },
         {
           "tipo": "vf",
@@ -4466,7 +4560,8 @@
             "250 litres"
           ],
           "correcta": 0,
-          "explicacion": "160 × 40 × 50 = 320 000 cm³, and 320 000 ÷ 1000 = 320."
+          "explicacion": "160 × 40 × 50 = 320 000 cm³, and 320 000 ÷ 1000 = 320.",
+          "calculo": true
         },
         {
           "tipo": "opcion",
@@ -4478,7 +4573,8 @@
             "1584 cm³"
           ],
           "correcta": 0,
-          "explicacion": "Front area 96 − 4 = 92 cm², and 92 × 18 = 1656 cm³."
+          "explicacion": "Front area 96 − 4 = 92 cm², and 92 × 18 = 1656 cm³.",
+          "calculo": true
         },
         {
           "tipo": "opcion",
@@ -4490,7 +4586,8 @@
             "112 cm²"
           ],
           "correcta": 0,
-          "explicacion": "2 × (56 + 7 + 8) = 2 × 71 = 142 cm²."
+          "explicacion": "2 × (56 + 7 + 8) = 2 × 71 = 142 cm².",
+          "calculo": true
         },
         {
           "tipo": "opcion",
@@ -4502,7 +4599,8 @@
             "108 cm²"
           ],
           "correcta": 0,
-          "explicacion": "2 × (27 + 27 + 9) = 126 cm²."
+          "explicacion": "2 × (27 + 27 + 9) = 126 cm².",
+          "calculo": true
         },
         {
           "tipo": "opcion",
@@ -4514,7 +4612,8 @@
             "216 cm³"
           ],
           "correcta": 0,
-          "explicacion": "2 × (36 + 72 + 18) = 2 × 126 = 252 cm²."
+          "explicacion": "2 × (36 + 72 + 18) = 2 × 126 = 252 cm².",
+          "calculo": true
         },
         {
           "tipo": "opcion",
@@ -4536,7 +4635,8 @@
             "96"
           ],
           "modelo": "96 cm³",
-          "explicacion": "8 × 4 × 3 = 96 cm³."
+          "explicacion": "8 × 4 × 3 = 96 cm³.",
+          "calculo": true
         },
         {
           "tipo": "corta",
@@ -4647,7 +4747,8 @@
             "12 cm³"
           ],
           "correcta": 3,
-          "explicacion": "3 × 2 × 2 = 12 cubes of 1 cm³."
+          "explicacion": "3 × 2 × 2 = 12 cubes of 1 cm³.",
+          "calculo": true
         },
         {
           "tipo": "opcion",
@@ -4659,7 +4760,8 @@
             "400 cm³"
           ],
           "correcta": 2,
-          "explicacion": "10 mm = 1 cm, so 10 × 1 × 4 = 40 cm³."
+          "explicacion": "10 mm = 1 cm, so 10 × 1 × 4 = 40 cm³.",
+          "calculo": true
         },
         {
           "tipo": "opcion",
@@ -4671,7 +4773,8 @@
             "80 cm³"
           ],
           "correcta": 0,
-          "explicacion": "5 cm × 30 cm × 10 cm = 1500 cm³."
+          "explicacion": "5 cm × 30 cm × 10 cm = 1500 cm³.",
+          "calculo": true
         },
         {
           "tipo": "opcion",
@@ -4683,7 +4786,8 @@
             "6 cm"
           ],
           "correcta": 3,
-          "explicacion": "5 × 12 = 60 and 360 ÷ 60 = 6."
+          "explicacion": "5 × 12 = 60 and 360 ÷ 60 = 6.",
+          "calculo": true
         },
         {
           "tipo": "opcion",
@@ -4695,7 +4799,8 @@
             "30 cm"
           ],
           "correcta": 1,
-          "explicacion": "6 × 6 = 36 and 180 ÷ 36 = 5."
+          "explicacion": "6 × 6 = 36 and 180 ÷ 36 = 5.",
+          "calculo": true
         },
         {
           "tipo": "opcion",
@@ -4707,7 +4812,8 @@
             "8 cm"
           ],
           "correcta": 3,
-          "explicacion": "768 ÷ 12 = 64 = a × a, so a = 8."
+          "explicacion": "768 ÷ 12 = 64 = a × a, so a = 8.",
+          "calculo": true
         },
         {
           "tipo": "opcion",
@@ -4719,7 +4825,8 @@
             "22 cm"
           ],
           "correcta": 2,
-          "explicacion": "The cube pushes up 1000 cm³; 1000 ÷ (50 × 25) = 0.8 cm, so 12.8 cm."
+          "explicacion": "The cube pushes up 1000 cm³; 1000 ÷ (50 × 25) = 0.8 cm, so 12.8 cm.",
+          "calculo": true
         },
         {
           "tipo": "opcion",
@@ -4731,7 +4838,8 @@
             "224 cm³"
           ],
           "correcta": 3,
-          "explicacion": "6 × 6 × 8 = 288 minus the gap 2 × 4 × 8 = 64 gives 224 cm³."
+          "explicacion": "6 × 6 × 8 = 288 minus the gap 2 × 4 × 8 = 64 gives 224 cm³.",
+          "calculo": true
         },
         {
           "tipo": "opcion",
@@ -4743,7 +4851,8 @@
             "128 cm³"
           ],
           "correcta": 0,
-          "explicacion": "512 − (4 × 4 × 8) = 512 − 128 = 384 cm³."
+          "explicacion": "512 − (4 × 4 × 8) = 512 − 128 = 384 cm³.",
+          "calculo": true
         },
         {
           "tipo": "opcion",
@@ -4755,7 +4864,8 @@
             "5.5 cm"
           ],
           "correcta": 3,
-          "explicacion": "320 − 4x² = 199 → 4x² = 121 → x² = 30.25 → x = 5.5."
+          "explicacion": "320 − 4x² = 199 → 4x² = 121 → x² = 30.25 → x = 5.5.",
+          "calculo": true
         },
         {
           "tipo": "opcion",
@@ -4767,7 +4877,8 @@
             "90 cm²"
           ],
           "correcta": 2,
-          "explicacion": "2(6×5) + 2(6×3) + 2(3×5) = 60 + 36 + 30 = 126 cm²."
+          "explicacion": "2(6×5) + 2(6×3) + 2(3×5) = 60 + 36 + 30 = 126 cm².",
+          "calculo": true
         },
         {
           "tipo": "opcion",
@@ -4779,7 +4890,8 @@
             "400 cm²"
           ],
           "correcta": 2,
-          "explicacion": "2(50 + 80 + 40) = 340 cm²."
+          "explicacion": "2(50 + 80 + 40) = 340 cm².",
+          "calculo": true
         },
         {
           "tipo": "opcion",
@@ -4791,7 +4903,8 @@
             "40 cm²"
           ],
           "correcta": 1,
-          "explicacion": "2(4 + 18 + 18) = 80 cm²."
+          "explicacion": "2(4 + 18 + 18) = 80 cm².",
+          "calculo": true
         },
         {
           "tipo": "opcion",
@@ -4803,7 +4916,8 @@
             "25 cm²"
           ],
           "correcta": 1,
-          "explicacion": "6 faces × 25 cm² = 150 cm²."
+          "explicacion": "6 faces × 25 cm² = 150 cm².",
+          "calculo": true
         },
         {
           "tipo": "opcion",
@@ -4815,7 +4929,8 @@
             "1000 cm²"
           ],
           "correcta": 1,
-          "explicacion": "6 × 10² = 6 × 100 = 600 cm²."
+          "explicacion": "6 × 10² = 6 × 100 = 600 cm².",
+          "calculo": true
         },
         {
           "tipo": "opcion",
@@ -4827,7 +4942,8 @@
             "4 times"
           ],
           "correcta": 3,
-          "explicacion": "54 cm² becomes 216 cm², which is 4 times bigger (2²)."
+          "explicacion": "54 cm² becomes 216 cm², which is 4 times bigger (2²).",
+          "calculo": true
         },
         {
           "tipo": "opcion",
@@ -4839,7 +4955,8 @@
             "10 times"
           ],
           "correcta": 2,
-          "explicacion": "Area grows by 10² = 100."
+          "explicacion": "Area grows by 10² = 100.",
+          "calculo": true
         },
         {
           "tipo": "vf",
@@ -4857,7 +4974,8 @@
             "4"
           ],
           "correcta": 3,
-          "explicacion": "2 × 97.78 = 195.56 m²; 195.56 ÷ 60 = 3.26, so you must buy 4 pots."
+          "explicacion": "2 × 97.78 = 195.56 m²; 195.56 ÷ 60 = 3.26, so you must buy 4 pots.",
+          "calculo": true
         },
         {
           "tipo": "corta",
@@ -4877,7 +4995,8 @@
             "522"
           ],
           "modelo": "522 cm²",
-          "explicacion": "2(180 + 36 + 45) = 2 × 261 = 522 cm²."
+          "explicacion": "2(180 + 36 + 45) = 2 × 261 = 522 cm².",
+          "calculo": true
         },
         {
           "tipo": "corta",

@@ -221,6 +221,7 @@ function tarjetaExamen(e) {
         <a class="boton ${activo(nPreguntas)}" href="${base}/imprimir">🖨 Print PDF</a>
         <a class="boton ${activo(hayNotas)}" href="${base}/notas">📖 Notes</a>
         <a class="boton ${activo(hayTarjetas)}" href="${base}/tarjetas">🃏 Flashcards</a>
+        ${nCalculos(temas) >= MIN_CALCULOS ? `<a class="boton calculos" href="${base}/calculos">🧮 Calculations only</a>` : ''}
         ${e.lab ? `<a class="boton" href="${esc(e.lab.url)}">${esc(e.lab.titulo)}</a>` : ''}
       </div>
     </div>`;
@@ -397,6 +398,7 @@ const normalizar = s => String(s ?? '').toLowerCase().normalize('NFD').replace(/
 // Respuesta corta: correcta si contiene al menos `minimo` de las palabras clave.
 // Las claves numéricas tienen que aparecer como número completo ("5" no vale dentro de "25").
 function evaluarCorta(q, texto) {
+  if (q.comprobar) return q.comprobar(texto);
   const t = normalizar(texto);
   const contiene = clave => {
     const k = normalizar(clave);
@@ -409,7 +411,52 @@ function evaluarCorta(q, texto) {
 // Una respuesta es: índice de opción (opcion/vf) o { texto, ok } (corta).
 const esCorrecta = (q, r) => q.tipo === 'corta' ? r?.ok === true : r === q.correcta;
 
-function prepararPregunta(q) {
+// ---------- Modo Calculations: solo preguntas `calculo: true`, y se escribe la respuesta ----------
+
+const limpiarMates = s => String(s ?? '').toLowerCase().replace(/[−–—]/g, '-').replace(/\^2/g, '²').replace(/\^3/g, '³').replace(/(\d),(?=\d{3}\b)/g, '$1').replace(/,/g, '.');
+
+// Primer número del texto (admite signo, decimales, espacios de miles y fracciones como 3/8).
+function leerNumero(s) {
+  const m = limpiarMates(s).replace(/(\d) (?=\d{3}\b)/g, '$1').match(/-?\s*\d+(\.\d+)?(\s*\/\s*\d+(\.\d+)?)?/);
+  if (!m) return null;
+  const [a, b] = m[0].replace(/\s/g, '').split('/');
+  return b === undefined ? Number(a) : Number(a) / Number(b);
+}
+
+// Expresión algebraica como conjunto de términos con signo: "8f − 2g" = "-2g + 8f".
+function terminos(s) {
+  const t = limpiarMates(s).replace(/\s/g, '').replace(/^[a-z]=/, '');
+  if (!t || /[^a-z0-9.+\-²³]/.test(t)) return null;
+  return (t[0] === '-' ? t : '+' + t).match(/[+-][^+-]+/g)?.sort().join('');
+}
+
+// Convierte una pregunta de opciones en una de escribir la respuesta, si la correcta es
+// un número (con o sin unidades: "90 cm³", "x = 3", "£5.50", "3/8") o una expresión ("6a + 8").
+// Si no (nombres, frases, varias cifras), se queda como test de opciones.
+function aEscrita(q) {
+  if (q.tipo !== 'opcion') return null;
+  const correcta = q.opciones[q.correcta];
+  const c = limpiarMates(correcta).trim();
+  const comun = { original: q, tipo: 'corta', enunciado: q.enunciado, modelo: correcta, explicacion: q.explicacion, linea: true };
+  const sinNumero = c.replace(/(\d) (?=\d{3}\b)/g, '$1').replace(/-?\d+(\.\d+)?(\/\d+)?/, '#');
+  if (/#/.test(sinNumero) && !/\d/.test(sinNumero) && /^[a-z]?\s*=?\s*[£$]?#(\s+[a-z°²³/%.\s]{1,8}|\s*[°%])?$/.test(sinNumero)) {
+    const valor = leerNumero(c);
+    return { ...comun, pista: 'Work it out and type the answer (units optional).',
+      comprobar: texto => { const n = leerNumero(texto); return n !== null && Math.abs(n - valor) < 1e-9; } };
+  }
+  const exp = /[a-z]/.test(c) && /^[a-z0-9.+\-²³\s=]{1,24}$/.test(c) && !/[a-z]{2}/.test(c) ? terminos(c) : null;
+  if (exp) {
+    return { ...comun, pista: 'Type your answer as an expression, e.g. 3a + 2b.',
+      comprobar: texto => terminos(texto) === exp };
+  }
+  return null;
+}
+
+function prepararPregunta(q, escribir = false) {
+  if (escribir) {
+    const escrita = aEscrita(q);
+    if (escrita) return escrita;
+  }
   if (q.tipo === 'corta') {
     return { original: q, tipo: 'corta', enunciado: q.enunciado, pista: q.pista, claves: q.claves, minimo: q.minimo, modelo: q.modelo, explicacion: q.explicacion };
   }
@@ -481,7 +528,7 @@ function tandaPorPartes(partes, sel) {
   });
 }
 
-function ejecutarTest({ titulo, grupos, salir, alTerminar, temas = [], partes = [] }) {
+function ejecutarTest({ titulo, grupos, salir, alTerminar, temas = [], partes = [], escribir = false, intro = '' }) {
   const total = grupos.reduce((s, g) => s + g.length, 0);
   if (!total) {
     app.innerHTML = `${volver(salir, 'Back')}<p class="vacio">No questions yet.</p>`;
@@ -511,6 +558,7 @@ function ejecutarTest({ titulo, grupos, salir, alTerminar, temas = [], partes = 
         </div>
         <p class="suave">${secciones.map(x => `<b>${esc(x.titulo)}</b>: ${x.qs.length} questions${x.textos.length ? ' on the text below' : ''}`).join(' · ')}</p>`
       : `<p class="suave">${n} random questions from a bank of ${total}.</p>`}
+      ${intro}
       ${textosHTML(textos, true)}
       <div class="lista">
         <button class="tarjeta modo" id="modo-practica">
@@ -533,7 +581,7 @@ function ejecutarTest({ titulo, grupos, salir, alTerminar, temas = [], partes = 
   const empezarTanda = () => empezar(secciones.flatMap(x => x.qs.map(q => ({ q, parte: x.titulo }))), true);
 
   function empezar(items, esCompleto) {
-    lista = items.map(({ q, parte }) => ({ ...prepararPregunta(q), parte }));
+    lista = items.map(({ q, parte }) => ({ ...prepararPregunta(q, escribir), parte }));
     respuestas = new Array(lista.length).fill(null);
     i = 0;
     completo = esCompleto;
@@ -554,7 +602,9 @@ function ejecutarTest({ titulo, grupos, salir, alTerminar, temas = [], partes = 
       <div class="enunciado">${esc(q.enunciado)}</div>
       ${q.tipo === 'corta' ? `
         ${q.pista ? `<div class="pista">💡 ${esc(q.pista)}</div>` : ''}
-        <textarea class="respuesta-corta" id="corta" rows="3" placeholder="Write your answer here..."></textarea>
+        ${q.linea
+          ? '<input class="respuesta-corta" id="corta" type="text" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Your answer...">'
+          : '<textarea class="respuesta-corta" id="corta" rows="3" placeholder="Write your answer here..."></textarea>'}
         <button class="boton principal ancho" id="comprobar">Check answer</button>
       ` : `
         <div class="opciones">
@@ -562,6 +612,11 @@ function ejecutarTest({ titulo, grupos, salir, alTerminar, temas = [], partes = 
         </div>`}
       <div id="feedback"></div>`;
     app.querySelectorAll('.opcion').forEach(b => b.addEventListener('click', () => responder(Number(b.dataset.k))));
+    const cajaCorta = document.getElementById('corta');
+    if (cajaCorta?.tagName === 'INPUT') {
+      cajaCorta.focus();
+      cajaCorta.addEventListener('keydown', ev => { if (ev.key === 'Enter') document.getElementById('comprobar')?.click(); });
+    }
     document.getElementById('comprobar')?.addEventListener('click', () => {
       const caja = document.getElementById('corta');
       const texto = caja.value.trim();
@@ -589,7 +644,7 @@ function ejecutarTest({ titulo, grupos, salir, alTerminar, temas = [], partes = 
     const q = lista[i];
     const ok = esCorrecta(q, respuestas[i]);
     let solucion = '';
-    if (q.tipo === 'corta') solucion = `<div>Model answer: <b>${esc(q.modelo)}</b></div>`;
+    if (q.tipo === 'corta') solucion =`<div>${q.linea ? 'The answer is' : 'Model answer'}: <b>${esc(q.modelo)}</b></div>`;
     else if (!ok) solucion = `<div>The answer is: <b>${esc(q.opciones[q.correcta])}</b></div>`;
     document.getElementById('feedback').innerHTML = `
       <div class="feedback ${ok ? 'ok' : 'mal'}">
@@ -625,7 +680,9 @@ function ejecutarTest({ titulo, grupos, salir, alTerminar, temas = [], partes = 
             <div class="enunciado enunciado-examen">${esc(q.enunciado)}</div>
             ${q.tipo === 'corta' ? `
               ${q.pista ? `<div class="pista">💡 ${esc(q.pista)}</div>` : ''}
-              <textarea class="respuesta-corta" data-n="${n}" rows="3" placeholder="Write your answer here..."></textarea>
+              ${q.linea
+                ? `<input class="respuesta-corta" data-n="${n}" type="text" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Your answer...">`
+                : `<textarea class="respuesta-corta" data-n="${n}" rows="3" placeholder="Write your answer here..."></textarea>`}
             ` : `
               <div class="opciones">
                 ${q.opciones.map((o, k) => `<button class="opcion" data-n="${n}" data-k="${k}">${esc(o)}</button>`).join('')}
@@ -737,6 +794,21 @@ function testExamen(e) {
   const a = asignatura(e.asignatura);
   const temas = temasDeExamen(e);
   ejecutarTest({ titulo: e.titulo || a.nombre, grupos: temas.map(t => t.preguntas || []), salir: listaDe(e), temas, partes: partesDeExamen(e) });
+}
+
+const calculosDe = temas => temas.map(t => (t.preguntas || []).filter(q => q.calculo));
+const nCalculos = temas => calculosDe(temas).reduce((s, g) => s + g.length, 0);
+const MIN_CALCULOS = 10;
+
+function testCalculos(e) {
+  const a = asignatura(e.asignatura);
+  ejecutarTest({
+    titulo: `Calculations · ${e.titulo || a.nombre}`,
+    grupos: calculosDe(temasDeExamen(e)),
+    salir: listaDe(e),
+    escribir: true,
+    intro: '<div class="pista">🧮 Only questions where you have to <b>calculate</b>. Most have no options: grab paper and a pencil, work it out and <b>type your answer</b>.</div>',
+  });
 }
 
 // ---------- Notas y examen imprimible ----------
@@ -1305,6 +1377,7 @@ function render() {
       if (!r1) return vistaExamenes();
       const e = examen(r1);
       if (e && r2 === 'test') return testExamen(e);
+      if (e && r2 === 'calculos' && nCalculos(temasDeExamen(e))) return testCalculos(e);
       if (e && r2 === 'tarjetas') return tarjetasExamen(e);
       if (e && r2 === 'notas') return vistaNotasExamen(e);
       if (e && r2 === 'imprimir') return vistaImprimir(e);

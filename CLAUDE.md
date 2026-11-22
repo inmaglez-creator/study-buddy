@@ -27,6 +27,8 @@ Web estática (HTML + CSS + JS sin dependencias ni compilación) para preparar e
 
 Igual que el hub de Y6 SATs: **▶ Practice online** (test), **🖨 Print PDF** (hoja imprimible con 20 preguntas al azar, casillas, líneas para respuestas cortas y *answer key* en página aparte; se imprime/guarda como PDF desde el navegador — no funciona dentro de la vista previa de claude.ai, sí en GitHub Pages), **📖 Notes** (resúmenes de todos los temas del examen; botón *Print notes* que imprime todos los temas seguidos en formato compacto, unas 3 páginas) y **🃏 Flashcards**. Todo sale de los temas: no hay que crear nada aparte por recurso.
 
+**🧮 Calculations only** (`#/examenes/<id>/calculos`): sale si el examen tiene 10 o más preguntas con `"calculo": true`. Saca 20 al azar solo de esas y las de `opcion` cuya respuesta correcta es un número (con o sin unidades, "x = 3", "£5.50", "3/8") o una expresión ("6a + 8") pasan a ser de **escribir la respuesta** (las unidades no se comprueban; las expresiones aceptan los términos en cualquier orden). Las demás se quedan como test. Código: `aEscrita()` en `js/app.js`.
+
 Un examen puede llevar además `lab`: `{ "url", "titulo" }`, un quinto botón a una página interactiva. Existe `lab/scratch.html` (**Scratch Lab**: bloques, escenario y 12 misiones de secuencia, repetición, selección, eventos y variables; progreso en `localStorage`, clave `scratchLab`).
 
 ## Banco general y examen de fin de curso

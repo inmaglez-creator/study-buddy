@@ -418,6 +418,13 @@ button.tarjeta { width: 100%; text-align: left; font: inherit; }
   grid-template-columns: repeat(2, minmax(0, 1fr));
 }
 
+/* 🧮 Calculations only: ocupa la fila entera */
+.acciones.recursos .boton.calculos {
+  grid-column: 1 / -1;
+  border: 2px solid var(--acento);
+  color: var(--acento);
+}
+
 /* Examen imprimible */
 .hoja {
   margin-top: 16px;
