@@ -1,3 +1,1777 @@
 {
-  "temas": []
+  "temas": [
+    {
+      "id": "modelling-the-human-body",
+      "titulo": "2.1 Modelling the human body",
+      "resumen": [
+        "## What is a model?",
+        "- Scientists use **models** to help explain something more easily.",
+        "- Models are often **simplified** diagrams of a real thing.",
+        "- Models are **not always completely accurate**. As scientists learn more, models become **more accurate**.",
+        "",
+        "## Old and new diagrams",
+        "- The Greek doctor **Galen** drew a diagram of the human skeleton about **1900 years ago**.",
+        "- A **modern diagram** is more accurate and labels the bones: skull, jaw, ribs, spine, hip bone, thigh bone, kneecap, shinbone…",
+        "",
+        "## What models can show",
+        "- **Relationships**: how two things work together, e.g. arm muscles **contracting** and **relaxing** to move the bones.",
+        "- **Quantities**: the number of something, shown accurately (e.g. a 3D skeleton model shows how many bones there are).",
+        "- **Scale**: models can be **smaller or larger** than the real thing, but they are made or drawn **to scale** to look realistic.",
+        "",
+        "## Muscles we can choose to move",
+        "- Muscles attached to the skeleton are **voluntary muscles**: you decide whether to move them.",
+        "- Some muscles in your body are **involuntary muscles** (you do not decide to move them)."
+      ],
+      "notas": [
+        {
+          "seccion": "What is a model?",
+          "tarjetas": [
+            {
+              "etiqueta": "🧩 Model",
+              "titulo": "A way to explain things",
+              "puntos": [
+                "Used by **scientists** to explain something **more easily**",
+                "Often a **simplified** diagram of a real thing"
+              ]
+            },
+            {
+              "etiqueta": "✂️ Simplified",
+              "titulo": "Made simpler",
+              "puntos": [
+                "A model leaves out some details",
+                "So it is **not always completely accurate**"
+              ]
+            },
+            {
+              "etiqueta": "📈 Getting better",
+              "titulo": "Models improve",
+              "puntos": [
+                "As scientists **learn more**, models become **more accurate**",
+                "Galen's diagram (**1900 years ago**) vs a **modern diagram**"
+              ]
+            }
+          ],
+          "chips": {
+            "titulo": "Key words",
+            "items": [
+              "model",
+              "simplified"
+            ]
+          }
+        },
+        {
+          "seccion": "What can a model show?",
+          "tarjetas": [
+            {
+              "etiqueta": "🔗 Relationships",
+              "titulo": "How things work together",
+              "puntos": [
+                "Arm diagram: **biceps** and **triceps**",
+                "One **contracts**, the other **relaxes** → the bones move"
+              ]
+            },
+            {
+              "etiqueta": "🔢 Quantities",
+              "titulo": "How many?",
+              "puntos": [
+                "Shows the **number** of something **accurately**",
+                "A 3D skeleton model shows all the bones"
+              ]
+            },
+            {
+              "etiqueta": "📏 Scale",
+              "titulo": "Smaller or larger",
+              "puntos": [
+                "Models can be **smaller or larger** than the real thing",
+                "Made or drawn **to scale** → more **realistic**"
+              ]
+            },
+            {
+              "etiqueta": "💪 Voluntary / involuntary",
+              "titulo": "Two kinds of muscle",
+              "puntos": [
+                "**Voluntary**: muscles attached to the skeleton – **you decide** to move them",
+                "**Involuntary**: some muscles in your body – you **do not decide**"
+              ]
+            }
+          ],
+          "chips": {
+            "titulo": "Bones on the modern diagram",
+            "items": [
+              "skull",
+              "jaw",
+              "ribs (rib cage)",
+              "elbow",
+              "spine (backbone)",
+              "forearm",
+              "hip bone",
+              "thigh bone",
+              "kneecap",
+              "shinbone"
+            ]
+          }
+        }
+      ],
+      "tarjetas": [
+        {
+          "p": "What is a model in science?",
+          "r": "A way scientists explain something more easily, often a simplified diagram of a real thing"
+        },
+        {
+          "p": "What does 'simplified' mean?",
+          "r": "Made simpler – some details are left out"
+        },
+        {
+          "p": "Are models always completely accurate?",
+          "r": "No – they become more accurate as scientists learn more"
+        },
+        {
+          "p": "Who drew a skeleton diagram about 1900 years ago?",
+          "r": "Galen, a Greek doctor"
+        },
+        {
+          "p": "Name three things a model can show.",
+          "r": "Relationships, quantities and scale"
+        },
+        {
+          "p": "What does 'to scale' mean?",
+          "r": "All parts are made bigger or smaller by the same amount, so it looks realistic"
+        },
+        {
+          "p": "What are voluntary muscles?",
+          "r": "Muscles you decide to move, e.g. those attached to the skeleton"
+        },
+        {
+          "p": "What are involuntary muscles?",
+          "r": "Muscles that work without you deciding to move them"
+        }
+      ],
+      "preguntas": [
+        {
+          "tipo": "opcion",
+          "enunciado": "Why do scientists use models?",
+          "opciones": [
+            "To help explain something more easily",
+            "To make things look prettier",
+            "Because real things do not exist",
+            "To make science harder"
+          ],
+          "correcta": 0,
+          "explicacion": "Models help scientists explain something more easily."
+        },
+        {
+          "tipo": "opcion",
+          "enunciado": "Models are often ___ diagrams of a real thing.",
+          "opciones": [
+            "secret",
+            "simplified",
+            "coloured",
+            "moving"
+          ],
+          "correcta": 1,
+          "explicacion": "Models are often simplified diagrams of a real thing."
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "Models are always completely accurate.",
+          "correcta": false,
+          "explicacion": "Models are not always completely accurate representations of the real world."
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "As scientists learn more, their models become more accurate.",
+          "correcta": true,
+          "explicacion": "As understanding and knowledge develop, the representation becomes more accurate."
+        },
+        {
+          "tipo": "opcion",
+          "enunciado": "Who was Galen?",
+          "opciones": [
+            "A Roman emperor",
+            "An Egyptian pharaoh",
+            "A Greek doctor",
+            "A modern scientist"
+          ],
+          "correcta": 2,
+          "explicacion": "Galen was a Greek doctor."
+        },
+        {
+          "tipo": "opcion",
+          "enunciado": "About how long ago did Galen draw his skeleton diagram?",
+          "opciones": [
+            "190 years ago",
+            "19 years ago",
+            "19 000 years ago",
+            "1900 years ago"
+          ],
+          "correcta": 3,
+          "explicacion": "Galen drew his diagram about 1900 years ago."
+        },
+        {
+          "tipo": "opcion",
+          "enunciado": "Which diagram of the human skeleton is more accurate?",
+          "opciones": [
+            "A modern diagram",
+            "Galen's diagram",
+            "They are exactly the same",
+            "Neither shows any bones"
+          ],
+          "correcta": 0,
+          "explicacion": "Scientists know more today, so modern diagrams are more accurate."
+        },
+        {
+          "tipo": "opcion",
+          "enunciado": "The arm diagram showing biceps and triceps helps us understand…",
+          "opciones": [
+            "how many teeth we have",
+            "the relationship between muscles and bones",
+            "how the heart pumps blood",
+            "how tall we are"
+          ],
+          "correcta": 1,
+          "explicacion": "Models can show the relationship between different things, like muscles and bones."
+        },
+        {
+          "tipo": "opcion",
+          "enunciado": "A 3D skeleton model shows how many bones there are. This means the model shows…",
+          "opciones": [
+            "colour",
+            "temperature",
+            "quantity",
+            "speed"
+          ],
+          "correcta": 2,
+          "explicacion": "Models can show quantities by showing the number of something accurately."
+        },
+        {
+          "tipo": "opcion",
+          "enunciado": "Why are models made or drawn to scale?",
+          "opciones": [
+            "To make it heavier",
+            "So it is always the same size as the real thing",
+            "So it is cheaper",
+            "To make the model more realistic"
+          ],
+          "correcta": 3,
+          "explicacion": "Models are made or drawn to scale to make them more realistic."
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "A model can be smaller or larger than the real thing.",
+          "correcta": true,
+          "explicacion": "Models can be smaller or larger representations of a real thing."
+        },
+        {
+          "tipo": "opcion",
+          "enunciado": "Muscles attached to your skeleton, which you decide to move, are called…",
+          "opciones": [
+            "voluntary muscles",
+            "involuntary muscles",
+            "tendons",
+            "joints"
+          ],
+          "correcta": 0,
+          "explicacion": "Voluntary muscles are the ones you decide whether to move."
+        },
+        {
+          "tipo": "opcion",
+          "enunciado": "Which THREE things can models show?",
+          "opciones": [
+            "Smells, sounds and tastes",
+            "Relationships, quantities and scale",
+            "Only colours",
+            "Only the weather"
+          ],
+          "correcta": 1,
+          "explicacion": "Models are used to show relationships, quantities or scale."
+        },
+        {
+          "tipo": "corta",
+          "enunciado": "Explain what an involuntary muscle is.",
+          "pista": "Think about the opposite of voluntary.",
+          "claves": [
+            "decide",
+            "choose",
+            "control",
+            "automatic",
+            "by itself",
+            "on its own",
+            "without thinking",
+            "without you"
+          ],
+          "modelo": "A muscle that works without you deciding to move it.",
+          "explicacion": "Involuntary muscles work without you choosing to move them."
+        },
+        {
+          "tipo": "corta",
+          "enunciado": "Give ONE reason why the skeleton diagram we use today is better than Galen's.",
+          "claves": [
+            "accurate",
+            "correct",
+            "more detail",
+            "detail",
+            "learn",
+            "knowledge",
+            "research",
+            "label",
+            "right"
+          ],
+          "modelo": "It is more accurate because scientists have learned more since Galen's time.",
+          "explicacion": "Models become more accurate as scientists research and learn more."
+        }
+      ]
+    },
+    {
+      "id": "the-human-skeleton",
+      "titulo": "2.2 The human skeleton",
+      "resumen": [
+        "## A skeleton inside the body",
+        "- Like some animals, humans have a **bony skeleton inside** their bodies.",
+        "- **Bones** are **hard and strong**. They form a **rigid frame** inside your body called the **skeleton**.",
+        "- The skeleton helps you to **move**, **supports** your body and **protects** the soft parts inside.",
+        "",
+        "## Bones and joints",
+        "- There are **206 bones** in a human skeleton.",
+        "- On their own, bones are **hard and stiff** and **cannot bend**.",
+        "- Bones are connected to each other at **joints**. Joints are **flexible**, so we can **bend and move**.",
+        "- Examples of joints: **elbow**, **knee**, shoulder, hip.",
+        "",
+        "## Names of bones",
+        "- **skull**, **jaw**, **ribs** (rib cage), **spine** (backbone), **forearm**, **hip bone**, **thigh bone**, **kneecap**, **shinbone**.",
+        "",
+        "## Living and dead bones",
+        "- Bones in **museums** and bones of **dead animals** are **dry** and **crumble easily**.",
+        "- **Living bones** are **not dry** and are **very strong**.",
+        "- A broken bone is called a **fracture**. You may wear a **splint** or a **cast** while it heals."
+      ],
+      "notas": [
+        {
+          "seccion": "Bones and the skeleton",
+          "tarjetas": [
+            {
+              "etiqueta": "🦴 Skeleton",
+              "titulo": "A frame of bones",
+              "puntos": [
+                "Bones are **hard and strong**",
+                "They form a **rigid frame** inside the body",
+                "Humans have a skeleton **inside** their bodies"
+              ]
+            },
+            {
+              "etiqueta": "🔢 206",
+              "titulo": "How many bones?",
+              "puntos": [
+                "There are **206 bones** in a human skeleton",
+                "Different **kinds** of bones, big and small"
+              ]
+            },
+            {
+              "etiqueta": "🛠️ Jobs",
+              "titulo": "What the skeleton does",
+              "puntos": [
+                "Helps you **move**",
+                "**Supports** your body",
+                "**Protects** the soft parts inside"
+              ]
+            }
+          ],
+          "chips": {
+            "titulo": "Name the bones (head to toe)",
+            "items": [
+              "skull",
+              "jaw",
+              "ribs (rib cage)",
+              "spine (backbone)",
+              "forearm",
+              "hip bone",
+              "thigh bone",
+              "kneecap",
+              "shinbone"
+            ]
+          }
+        },
+        {
+          "seccion": "Joints and living bones",
+          "tarjetas": [
+            {
+              "etiqueta": "🔩 Joints",
+              "titulo": "Where bones meet",
+              "puntos": [
+                "Bones on their own are **stiff** and **cannot bend**",
+                "Bones are connected at **joints**",
+                "Joints are **flexible** → we can **bend and move**"
+              ]
+            },
+            {
+              "etiqueta": "🦵 Examples",
+              "titulo": "Joints you can find",
+              "puntos": [
+                "**Elbow** – bend your arm",
+                "**Knee** – bend your leg",
+                "Also: shoulder, hip, wrist"
+              ]
+            },
+            {
+              "etiqueta": "💀 Dead bones",
+              "titulo": "Museums",
+              "puntos": [
+                "Bones in **museums** and of **dead animals** are **dry**",
+                "They **crumble easily**"
+              ]
+            },
+            {
+              "etiqueta": "💪 Living bones",
+              "titulo": "Inside you",
+              "puntos": [
+                "**Not dry**",
+                "**Very strong**",
+                "A broken bone = a **fracture** → **splint** or **cast**"
+              ]
+            }
+          ],
+          "chips": {
+            "titulo": "Key words",
+            "items": [
+              "skeleton",
+              "joints",
+              "bones",
+              "fracture"
+            ]
+          }
+        }
+      ],
+      "tarjetas": [
+        {
+          "p": "What is a skeleton?",
+          "r": "A rigid frame of bones inside your body"
+        },
+        {
+          "p": "How many bones are there in a human skeleton?",
+          "r": "206"
+        },
+        {
+          "p": "What is a joint?",
+          "r": "A place where bones are connected to each other"
+        },
+        {
+          "p": "Why can we bend and move our bodies?",
+          "r": "Because joints are flexible"
+        },
+        {
+          "p": "Can a bone bend on its own?",
+          "r": "No – bones are hard and stiff"
+        },
+        {
+          "p": "What is another name for the spine?",
+          "r": "The backbone"
+        },
+        {
+          "p": "What are bones in museums like?",
+          "r": "Dry, and they crumble easily"
+        },
+        {
+          "p": "What are living bones like?",
+          "r": "Not dry and very strong"
+        },
+        {
+          "p": "What is a fracture?",
+          "r": "A broken bone"
+        },
+        {
+          "p": "Name three jobs of the skeleton.",
+          "r": "It helps you move, supports your body and protects the soft parts inside"
+        }
+      ],
+      "preguntas": [
+        {
+          "tipo": "opcion",
+          "enunciado": "How many bones are there in a human skeleton?",
+          "opciones": [
+            "26",
+            "106",
+            "206",
+            "2006"
+          ],
+          "correcta": 2,
+          "explicacion": "There are 206 bones in a human skeleton."
+        },
+        {
+          "tipo": "opcion",
+          "enunciado": "What is the frame of bones inside your body called?",
+          "opciones": [
+            "The muscles",
+            "The skin",
+            "The organs",
+            "The skeleton"
+          ],
+          "correcta": 3,
+          "explicacion": "The frame of bones is called a skeleton."
+        },
+        {
+          "tipo": "opcion",
+          "enunciado": "Where are bones connected to each other?",
+          "opciones": [
+            "At joints",
+            "At muscles",
+            "At organs",
+            "At nerves"
+          ],
+          "correcta": 0,
+          "explicacion": "Bones are connected to each other at joints."
+        },
+        {
+          "tipo": "opcion",
+          "enunciado": "Why are we able to bend and move our bodies?",
+          "opciones": [
+            "Because bones are soft",
+            "Because joints are flexible",
+            "Because bones bend easily",
+            "Because we have no skeleton"
+          ],
+          "correcta": 1,
+          "explicacion": "Joints are flexible, so we can bend and move."
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "On their own, bones are hard and stiff and cannot bend.",
+          "correcta": true,
+          "explicacion": "Bones cannot bend; joints let us move."
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "Humans have a skeleton on the outside of their bodies.",
+          "correcta": false,
+          "explicacion": "Humans have a bony skeleton inside their bodies."
+        },
+        {
+          "tipo": "opcion",
+          "enunciado": "Which of these is NOT a job of the skeleton?",
+          "opciones": [
+            "Helping you to move",
+            "Supporting your body",
+            "Digesting food",
+            "Protecting the soft parts inside"
+          ],
+          "correcta": 2,
+          "explicacion": "The skeleton helps you move, supports and protects – it does not digest food."
+        },
+        {
+          "tipo": "opcion",
+          "enunciado": "Which bones form a cage in your chest?",
+          "opciones": [
+            "The kneecaps",
+            "The shinbones",
+            "The hip bones",
+            "The ribs"
+          ],
+          "correcta": 3,
+          "explicacion": "The ribs form the rib cage in your chest."
+        },
+        {
+          "tipo": "opcion",
+          "enunciado": "Which of these is a joint?",
+          "opciones": [
+            "Elbow",
+            "Skull",
+            "Shinbone",
+            "Rib"
+          ],
+          "correcta": 0,
+          "explicacion": "The elbow is a joint where the arm bones meet."
+        },
+        {
+          "tipo": "opcion",
+          "enunciado": "What is another name for the spine?",
+          "opciones": [
+            "Rib cage",
+            "Backbone",
+            "Thigh bone",
+            "Jaw"
+          ],
+          "correcta": 1,
+          "explicacion": "The spine is also called the backbone."
+        },
+        {
+          "tipo": "opcion",
+          "enunciado": "Which bone is at the front of your knee?",
+          "opciones": [
+            "Shinbone",
+            "Hip bone",
+            "Kneecap",
+            "Forearm"
+          ],
+          "correcta": 2,
+          "explicacion": "The kneecap is at the front of the knee."
+        },
+        {
+          "tipo": "opcion",
+          "enunciado": "What are bones in museums like?",
+          "opciones": [
+            "Soft and wet",
+            "Bendy like rubber",
+            "Stronger than living bones",
+            "Dry, and they crumble easily"
+          ],
+          "correcta": 3,
+          "explicacion": "Museum bones and bones of dead animals are dry and crumble easily."
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "Living bones are not dry and are very strong.",
+          "correcta": true,
+          "explicacion": "Living bones are not dry and are very strong."
+        },
+        {
+          "tipo": "opcion",
+          "enunciado": "What is a broken bone called?",
+          "opciones": [
+            "A fracture",
+            "A joint",
+            "A tendon",
+            "A cartilage"
+          ],
+          "correcta": 0,
+          "explicacion": "A break in a bone is called a fracture."
+        },
+        {
+          "tipo": "opcion",
+          "enunciado": "When you break a bone you may have to wear…",
+          "opciones": [
+            "a helmet",
+            "a splint or a cast",
+            "glasses",
+            "a plaster on your skin only"
+          ],
+          "correcta": 1,
+          "explicacion": "A splint or a cast holds the bone still while it heals."
+        },
+        {
+          "tipo": "opcion",
+          "enunciado": "The bone between your hip and your knee is the…",
+          "opciones": [
+            "shinbone",
+            "forearm",
+            "thigh bone",
+            "jaw"
+          ],
+          "correcta": 2,
+          "explicacion": "The thigh bone is in the top part of your leg."
+        },
+        {
+          "tipo": "corta",
+          "enunciado": "Name THREE joints in your body.",
+          "pista": "Where can you bend your body?",
+          "claves": [
+            "elbow",
+            "knee",
+            "shoulder",
+            "hip",
+            "wrist",
+            "ankle",
+            "neck",
+            "knuckle",
+            "finger",
+            "toe",
+            "jaw"
+          ],
+          "minimo": 3,
+          "modelo": "Elbow, knee and shoulder.",
+          "explicacion": "Joints are places where bones meet, like the elbow, knee and shoulder."
+        },
+        {
+          "tipo": "corta",
+          "enunciado": "Name TWO jobs of the skeleton.",
+          "claves": [
+            "move",
+            "movement",
+            "support",
+            "protect",
+            "shape",
+            "upright",
+            "stand"
+          ],
+          "minimo": 2,
+          "modelo": "It helps you move and it supports your body (it also protects the soft parts inside).",
+          "explicacion": "The skeleton helps you move, supports your body and protects the soft parts inside."
+        }
+      ]
+    },
+    {
+      "id": "moving-your-bones",
+      "titulo": "2.3 Moving your bones",
+      "resumen": [
+        "## Muscles and bones work together",
+        "- The skeleton and **muscles** work together so that you can **move**.",
+        "- Muscles are **attached to bones** (by **tendons**).",
+        "- Muscles move bones by **contracting** (shortening). The muscle **pulls** on the bone and the bone moves.",
+        "- Muscles **cannot push** – they can **only pull** – so they work in **pairs** around each joint.",
+        "",
+        "## The elbow",
+        "- The elbow is a **joint** controlled by muscles at the **front** of the upper arm (**biceps**) and at the **back** of the upper arm (**triceps**).",
+        "",
+        "## Bending your arm",
+        "- Front muscles (biceps) get **fatter, harder and shorter** – they **contract**.",
+        "- Back muscles (triceps) get **thinner, softer and longer** – they **relax**.",
+        "- The **lower arm moves up**.",
+        "",
+        "## Straightening your arm",
+        "- Front muscles (biceps) get **thinner, softer and longer** – they **relax**.",
+        "- Back muscles (triceps) get **fatter, harder and shorter** – they **contract**.",
+        "- The **lower arm moves down**.",
+        "",
+        "## Remember",
+        "- One muscle **contracts** while the other **relaxes**."
+      ],
+      "notas": [
+        {
+          "seccion": "How muscles move bones",
+          "tarjetas": [
+            {
+              "etiqueta": "💪 Muscles",
+              "titulo": "Attached to bones",
+              "puntos": [
+                "Skeleton + muscles work **together** so you can move",
+                "Muscles are joined to bones by **tendons**"
+              ]
+            },
+            {
+              "etiqueta": "⬅️ Contract",
+              "titulo": "Shorten and pull",
+              "puntos": [
+                "**Contract** = get **shorter**, fatter and harder",
+                "The muscle **pulls** the bone → the bone moves"
+              ]
+            },
+            {
+              "etiqueta": "😌 Relax",
+              "titulo": "Get longer",
+              "puntos": [
+                "**Relax** = get **longer**, thinner and softer"
+              ]
+            },
+            {
+              "etiqueta": "👯 Pairs",
+              "titulo": "Pull, never push",
+              "puntos": [
+                "Muscles **cannot push**, they can **only pull**",
+                "So they work in **pairs** around each **joint**",
+                "One **contracts** while the other **relaxes**"
+              ]
+            }
+          ],
+          "chips": {
+            "titulo": "Key words",
+            "items": [
+              "muscles",
+              "contract",
+              "relax",
+              "tendon",
+              "pairs"
+            ]
+          }
+        },
+        {
+          "seccion": "The elbow: biceps and triceps",
+          "tarjetas": [
+            {
+              "etiqueta": "⬆️ Bend",
+              "titulo": "Bending your arm",
+              "puntos": [
+                "**Biceps** (front) **contracts**: fatter, harder, shorter",
+                "**Triceps** (back) **relaxes**: thinner, softer, longer",
+                "Lower arm moves **up**"
+              ]
+            },
+            {
+              "etiqueta": "⬇️ Straighten",
+              "titulo": "Straightening your arm",
+              "puntos": [
+                "**Triceps** (back) **contracts**: fatter, harder, shorter",
+                "**Biceps** (front) **relaxes**: thinner, softer, longer",
+                "Lower arm moves **down**"
+              ]
+            },
+            {
+              "etiqueta": "📍 Where?",
+              "titulo": "Upper arm",
+              "puntos": [
+                "**Biceps** – at the **front** of the upper arm",
+                "**Triceps** – at the **back** of the upper arm"
+              ]
+            }
+          ],
+          "chips": {
+            "titulo": "Bending = biceps contracts · Straightening = triceps contracts",
+            "items": [
+              "front = biceps",
+              "back = triceps",
+              "lower arm up",
+              "lower arm down"
+            ]
+          }
+        }
+      ],
+      "tarjetas": [
+        {
+          "p": "What do muscles and the skeleton do together?",
+          "r": "They work together so you can move"
+        },
+        {
+          "p": "What does 'contract' mean?",
+          "r": "Get shorter (and fatter and harder)"
+        },
+        {
+          "p": "What does 'relax' mean for a muscle?",
+          "r": "Get longer (and thinner and softer)"
+        },
+        {
+          "p": "Can muscles push?",
+          "r": "No – they can only pull"
+        },
+        {
+          "p": "Why do muscles work in pairs?",
+          "r": "Because they can only pull, so one pulls each way"
+        },
+        {
+          "p": "Which muscle is at the front of the upper arm?",
+          "r": "The biceps"
+        },
+        {
+          "p": "Which muscle is at the back of the upper arm?",
+          "r": "The triceps"
+        },
+        {
+          "p": "Which muscle contracts when you bend your arm?",
+          "r": "The biceps (front)"
+        },
+        {
+          "p": "Which muscle contracts when you straighten your arm?",
+          "r": "The triceps (back)"
+        },
+        {
+          "p": "What joins a muscle to a bone?",
+          "r": "A tendon"
+        }
+      ],
+      "preguntas": [
+        {
+          "tipo": "opcion",
+          "enunciado": "What works together with the skeleton so that you can move?",
+          "opciones": [
+            "Lungs",
+            "The brain only",
+            "Skin",
+            "Muscles"
+          ],
+          "correcta": 3,
+          "explicacion": "The skeleton and muscles work together so you can move."
+        },
+        {
+          "tipo": "opcion",
+          "enunciado": "How do muscles move bones?",
+          "opciones": [
+            "By contracting (shortening) and pulling",
+            "By pushing the bone",
+            "By getting longer",
+            "By bending the bone"
+          ],
+          "correcta": 0,
+          "explicacion": "When a muscle contracts it pulls against the bone and the bone moves."
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "Muscles can push and pull bones.",
+          "correcta": false,
+          "explicacion": "Muscles cannot push – they can only pull."
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "Muscles working in pairs always pull and never push.",
+          "correcta": true,
+          "explicacion": "Muscles can only pull, so they work in pairs."
+        },
+        {
+          "tipo": "opcion",
+          "enunciado": "Why do muscles need to work in pairs?",
+          "opciones": [
+            "Because they are very weak",
+            "Because they can only pull",
+            "Because bones are soft",
+            "Because there are two arms"
+          ],
+          "correcta": 1,
+          "explicacion": "Muscles cannot push, so a pair is needed to move a joint both ways."
+        },
+        {
+          "tipo": "opcion",
+          "enunciado": "When a muscle contracts, it gets…",
+          "opciones": [
+            "longer, thinner and softer",
+            "longer and fatter",
+            "shorter, fatter and harder",
+            "no different"
+          ],
+          "correcta": 2,
+          "explicacion": "A contracting muscle gets fatter, harder and shorter."
+        },
+        {
+          "tipo": "opcion",
+          "enunciado": "When a muscle relaxes, it gets…",
+          "opciones": [
+            "shorter, fatter and harder",
+            "harder and shorter",
+            "smaller and harder",
+            "longer, thinner and softer"
+          ],
+          "correcta": 3,
+          "explicacion": "A relaxed muscle gets thinner, softer and longer."
+        },
+        {
+          "tipo": "opcion",
+          "enunciado": "Which muscle is at the front of the upper arm?",
+          "opciones": [
+            "Biceps",
+            "Triceps",
+            "Tendon",
+            "Kneecap"
+          ],
+          "correcta": 0,
+          "explicacion": "The biceps is at the front of the upper arm."
+        },
+        {
+          "tipo": "opcion",
+          "enunciado": "Which muscle is at the back of the upper arm?",
+          "opciones": [
+            "Biceps",
+            "Triceps",
+            "Tendon",
+            "Ribs"
+          ],
+          "correcta": 1,
+          "explicacion": "The triceps is at the back of the upper arm."
+        },
+        {
+          "tipo": "opcion",
+          "enunciado": "When you bend your arm, which muscle contracts?",
+          "opciones": [
+            "Triceps",
+            "Both relax",
+            "Biceps",
+            "Neither"
+          ],
+          "correcta": 2,
+          "explicacion": "To bend your arm, the biceps (front) contracts."
+        },
+        {
+          "tipo": "opcion",
+          "enunciado": "When you straighten your arm, which muscle contracts?",
+          "opciones": [
+            "Biceps",
+            "Both contract",
+            "Neither",
+            "Triceps"
+          ],
+          "correcta": 3,
+          "explicacion": "To straighten your arm, the triceps (back) contracts."
+        },
+        {
+          "tipo": "opcion",
+          "enunciado": "When you bend your arm, the lower arm moves…",
+          "opciones": [
+            "up",
+            "down",
+            "sideways",
+            "it does not move"
+          ],
+          "correcta": 0,
+          "explicacion": "When the biceps contracts, the lower arm moves up."
+        },
+        {
+          "tipo": "opcion",
+          "enunciado": "When you straighten your arm, what happens to the biceps?",
+          "opciones": [
+            "It contracts and gets shorter",
+            "It relaxes and gets longer",
+            "It pushes the bone",
+            "It disappears"
+          ],
+          "correcta": 1,
+          "explicacion": "When you straighten your arm, the front muscles relax."
+        },
+        {
+          "tipo": "opcion",
+          "enunciado": "Which joint is controlled by the biceps and triceps?",
+          "opciones": [
+            "The knee",
+            "The neck",
+            "The elbow",
+            "The ankle"
+          ],
+          "correcta": 2,
+          "explicacion": "The elbow is controlled by muscles at the front and back of the upper arm."
+        },
+        {
+          "tipo": "opcion",
+          "enunciado": "In the arm diagram, what joins the muscle to the bone?",
+          "opciones": [
+            "Cartilage",
+            "Rib",
+            "Vertebra",
+            "Tendon"
+          ],
+          "correcta": 3,
+          "explicacion": "The diagram labels the tendon, which joins the muscle to the bone."
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "When one muscle in a pair contracts, the other relaxes.",
+          "correcta": true,
+          "explicacion": "One muscle contracts while the other muscle relaxes."
+        },
+        {
+          "tipo": "corta",
+          "enunciado": "Describe what happens to your biceps and triceps when you BEND your arm.",
+          "pista": "Which one gets shorter and which one gets longer?",
+          "claves": [
+            "contract",
+            "shorten",
+            "shorter",
+            "relax",
+            "longer",
+            "lengthen"
+          ],
+          "minimo": 2,
+          "modelo": "The biceps contracts (gets shorter, fatter, harder) and the triceps relaxes (gets longer, thinner, softer).",
+          "explicacion": "Bending the arm: biceps contracts, triceps relaxes, lower arm moves up."
+        },
+        {
+          "tipo": "corta",
+          "enunciado": "Explain why muscles have to work in pairs.",
+          "pista": "Can a muscle push?",
+          "claves": [
+            "pull",
+            "push"
+          ],
+          "modelo": "Muscles can only pull, not push, so you need one muscle to pull the bone each way.",
+          "explicacion": "Muscles cannot push, so a second muscle is needed to pull the bone back."
+        }
+      ]
+    },
+    {
+      "id": "functions-of-the-skeleton",
+      "titulo": "2.4 Functions of the skeleton",
+      "resumen": [
+        "## Three jobs of the skeleton",
+        "- Without a skeleton you could not **stand, walk or run**; your body would be **soft and shapeless**.",
+        "- The skeleton lets you **stand upright** and **move**.",
+        "- It **supports** your body.",
+        "- It **protects** your soft **organs**.",
+        "",
+        "## The backbone (spine)",
+        "- The **backbone** is important for **supporting** your body. It also lets you **twist and bend**.",
+        "- It is a column of small **ring-shaped bones** called **vertebrae** (vert-eh-bray). One is a **vertebra**.",
+        "- The vertebrae are separated by **discs of rubbery cartilage**. The cartilage stops the vertebrae **rubbing together** and acts like a **shock absorber** that cushions them from **jolts** when you walk and run.",
+        "- The backbone also **protects the nerves** that send messages from your **brain** to the rest of your body.",
+        "",
+        "## Protecting organs",
+        "- The **skull** protects your **brain**.",
+        "- Your **heart, lungs and liver** are inside your chest. They are protected by your **ribs**, which form a bony cage called the **ribcage**.",
+        "",
+        "## Legs",
+        "- Your legs are important for **support** too. Leg bones are **large and strong**.",
+        "- The **thigh bone** is the **largest bone** in your body."
+      ],
+      "notas": [
+        {
+          "seccion": "What does the skeleton do?",
+          "tarjetas": [
+            {
+              "etiqueta": "🏃 Move",
+              "titulo": "Stand, walk, run",
+              "puntos": [
+                "Without a skeleton you could **not stand, walk or run**",
+                "Your body would be **soft and shapeless**",
+                "Lets you stand **upright** and **move**"
+              ]
+            },
+            {
+              "etiqueta": "🏛️ Support",
+              "titulo": "Holds you up",
+              "puntos": [
+                "The **backbone** supports your body",
+                "**Legs** support you too: leg bones are **large and strong**",
+                "**Thigh bone** = the **largest bone** in the body"
+              ]
+            },
+            {
+              "etiqueta": "🛡️ Protect",
+              "titulo": "Keeps organs safe",
+              "puntos": [
+                "**Skull** → protects the **brain**",
+                "**Ribs / ribcage** → protect the **heart, lungs and liver**",
+                "**Backbone** → protects the **nerves**"
+              ]
+            }
+          ],
+          "chips": {
+            "titulo": "Key words",
+            "items": [
+              "support",
+              "protect",
+              "organs",
+              "backbone"
+            ]
+          }
+        },
+        {
+          "seccion": "The backbone",
+          "tarjetas": [
+            {
+              "etiqueta": "🔗 Vertebrae",
+              "titulo": "Ring-shaped bones",
+              "puntos": [
+                "The backbone is a **column** of small **ring-shaped** bones",
+                "Called **vertebrae** (vert-eh-bray)",
+                "Just one = a **vertebra**"
+              ]
+            },
+            {
+              "etiqueta": "🧽 Cartilage",
+              "titulo": "Rubbery discs",
+              "puntos": [
+                "**Discs of rubbery cartilage** between the vertebrae",
+                "Stop the vertebrae **rubbing together**",
+                "Act like a **shock absorber** against **jolts** when you walk and run"
+              ]
+            },
+            {
+              "etiqueta": "🔄 Twist & bend",
+              "titulo": "Movement",
+              "puntos": [
+                "The backbone lets you **twist and bend**",
+                "It is also important for **supporting** your body"
+              ]
+            },
+            {
+              "etiqueta": "⚡ Nerves",
+              "titulo": "Messages",
+              "puntos": [
+                "The backbone **protects the nerves**",
+                "Nerves send messages from your **brain** to the rest of your body"
+              ]
+            }
+          ],
+          "chips": {
+            "titulo": "Bone → what it protects",
+            "items": [
+              "skull → brain",
+              "ribs → heart, lungs, liver",
+              "backbone → nerves"
+            ]
+          }
+        }
+      ],
+      "tarjetas": [
+        {
+          "p": "What are the three main functions of the skeleton?",
+          "r": "It lets you move, supports your body and protects your organs"
+        },
+        {
+          "p": "What would your body be like without a skeleton?",
+          "r": "Soft and shapeless – you could not stand, walk or run"
+        },
+        {
+          "p": "What does the skull protect?",
+          "r": "The brain"
+        },
+        {
+          "p": "What do the ribs protect?",
+          "r": "The heart, lungs and liver"
+        },
+        {
+          "p": "What is the ribcage?",
+          "r": "The bony cage formed by the ribs around your organs"
+        },
+        {
+          "p": "What are vertebrae?",
+          "r": "The small ring-shaped bones that make up the backbone"
+        },
+        {
+          "p": "What is one vertebrae bone called?",
+          "r": "A vertebra"
+        },
+        {
+          "p": "What is between the vertebrae?",
+          "r": "Discs of rubbery cartilage"
+        },
+        {
+          "p": "What does the cartilage in the backbone do?",
+          "r": "Stops vertebrae rubbing together and cushions them from jolts (shock absorber)"
+        },
+        {
+          "p": "What does the backbone protect?",
+          "r": "The nerves that send messages from the brain to the body"
+        },
+        {
+          "p": "What is the largest bone in your body?",
+          "r": "The thigh bone"
+        }
+      ],
+      "preguntas": [
+        {
+          "tipo": "opcion",
+          "enunciado": "Without your skeleton, your body would be…",
+          "opciones": [
+            "soft and shapeless",
+            "hard and square",
+            "much taller",
+            "exactly the same"
+          ],
+          "correcta": 0,
+          "explicacion": "Without a skeleton your body would be soft and shapeless."
+        },
+        {
+          "tipo": "opcion",
+          "enunciado": "Which bone protects your brain?",
+          "opciones": [
+            "Ribs",
+            "Skull",
+            "Backbone",
+            "Thigh bone"
+          ],
+          "correcta": 1,
+          "explicacion": "Your skull protects your brain."
+        },
+        {
+          "tipo": "opcion",
+          "enunciado": "Which organs are protected by your ribs?",
+          "opciones": [
+            "Brain and eyes",
+            "Stomach and legs",
+            "Heart, lungs and liver",
+            "Only the heart"
+          ],
+          "correcta": 2,
+          "explicacion": "Your heart, lungs and liver are in your chest, protected by your ribs."
+        },
+        {
+          "tipo": "opcion",
+          "enunciado": "The bony cage formed by your ribs is called the…",
+          "opciones": [
+            "skull",
+            "backbone",
+            "kneecap",
+            "ribcage"
+          ],
+          "correcta": 3,
+          "explicacion": "The ribs form a bony cage around your organs called the ribcage."
+        },
+        {
+          "tipo": "opcion",
+          "enunciado": "What are the small ring-shaped bones of the backbone called?",
+          "opciones": [
+            "Vertebrae",
+            "Ribs",
+            "Tendons",
+            "Joints"
+          ],
+          "correcta": 0,
+          "explicacion": "The backbone is a column of small ring-shaped bones called vertebrae."
+        },
+        {
+          "tipo": "opcion",
+          "enunciado": "A single one of the backbone bones is called a…",
+          "opciones": [
+            "vertebrate",
+            "vertebra",
+            "rib",
+            "disc"
+          ],
+          "correcta": 1,
+          "explicacion": "One of these bones is a vertebra; more than one are vertebrae."
+        },
+        {
+          "tipo": "opcion",
+          "enunciado": "What separates the vertebrae from each other?",
+          "opciones": [
+            "Muscles",
+            "Skin",
+            "Discs of rubbery cartilage",
+            "Air"
+          ],
+          "correcta": 2,
+          "explicacion": "The vertebrae are separated by small cushions of rubbery cartilage."
+        },
+        {
+          "tipo": "opcion",
+          "enunciado": "The cartilage between vertebrae acts like a…",
+          "opciones": [
+            "hammer",
+            "bone",
+            "muscle",
+            "shock absorber"
+          ],
+          "correcta": 3,
+          "explicacion": "It cushions the vertebrae from jolts when you walk and run."
+        },
+        {
+          "tipo": "opcion",
+          "enunciado": "What does the backbone protect?",
+          "opciones": [
+            "The nerves that send messages from the brain",
+            "The heart and lungs",
+            "The teeth",
+            "The eyes"
+          ],
+          "correcta": 0,
+          "explicacion": "The backbone protects the nerves that send messages from your brain to the rest of your body."
+        },
+        {
+          "tipo": "opcion",
+          "enunciado": "What is the largest bone in your body?",
+          "opciones": [
+            "The skull",
+            "The thigh bone",
+            "The shinbone",
+            "The backbone"
+          ],
+          "correcta": 1,
+          "explicacion": "The bone in your thigh is the largest bone in your body."
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "The backbone allows you to twist and bend.",
+          "correcta": true,
+          "explicacion": "Your backbone supports your body and allows you to twist and bend."
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "Leg bones are small and weak.",
+          "correcta": false,
+          "explicacion": "Leg bones are large and strong, because legs are important for support."
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "Your skeleton allows you to stand upright.",
+          "correcta": true,
+          "explicacion": "The skeleton lets you stand upright and move."
+        },
+        {
+          "tipo": "opcion",
+          "enunciado": "Which word means 'keep safe from harm'?",
+          "opciones": [
+            "Support",
+            "Contract",
+            "Protect",
+            "Relax"
+          ],
+          "correcta": 2,
+          "explicacion": "The skeleton protects the soft organs inside your body."
+        },
+        {
+          "tipo": "opcion",
+          "enunciado": "Which part of the skeleton is important for supporting your body AND lets you twist?",
+          "opciones": [
+            "The skull",
+            "The kneecap",
+            "The jaw",
+            "The backbone"
+          ],
+          "correcta": 3,
+          "explicacion": "The backbone supports your body and lets you twist and bend."
+        },
+        {
+          "tipo": "corta",
+          "enunciado": "Name the THREE main functions of the skeleton.",
+          "pista": "One is about moving, one about holding you up, one about keeping you safe.",
+          "claves": [
+            "move",
+            "movement",
+            "support",
+            "protect"
+          ],
+          "minimo": 3,
+          "modelo": "It allows us to move, supports our body and protects our organs.",
+          "explicacion": "The skeleton lets us move, supports us and protects our organs."
+        },
+        {
+          "tipo": "corta",
+          "enunciado": "What do the discs of cartilage in your backbone do?",
+          "claves": [
+            "rub",
+            "cushion",
+            "shock",
+            "jolt",
+            "absorb",
+            "soft",
+            "protect"
+          ],
+          "modelo": "They stop the vertebrae rubbing together and act like a shock absorber to cushion them from jolts.",
+          "explicacion": "Cartilage stops the vertebrae rubbing together and cushions them from jolts."
+        }
+      ]
+    },
+    {
+      "id": "animal-skeletons",
+      "titulo": "2.5 Animal skeletons",
+      "resumen": [
+        "## Vertebrates",
+        "- Humans and other animals that **have a backbone** (spine) are called **vertebrates**.",
+        "- **Mammals, fish, reptiles, amphibians and birds** all have a backbone, so they are vertebrates.",
+        "- Examples in the book: **frog, bird, fish, snake** (and the **elephant**).",
+        "",
+        "## Invertebrates",
+        "- Animals that **do not have a backbone** are called **invertebrates**.",
+        "- **Jellyfish** have soft, floppy bodies with **no bones**, so they are invertebrates.",
+        "- Other invertebrates: **squid, octopuses, slugs, spiders and earthworms**.",
+        "",
+        "## Exoskeletons",
+        "- Some animals have a **hard covering on the outside** of their body. This is called an **exoskeleton**.",
+        "- Some **insects**, such as **locusts** and **beetles**, have a hard exoskeleton. They do **not have bones**.",
+        "- Other animals with a hard outer covering: **scorpion**, **woodlouse**.",
+        "",
+        "## X-rays",
+        "- An **x-ray image** shows the bones inside a body. Doctors (and vets) use them to look for broken bones."
+      ],
+      "notas": [
+        {
+          "seccion": "Backbone or no backbone?",
+          "tarjetas": [
+            {
+              "etiqueta": "🐟 Vertebrates",
+              "titulo": "Have a backbone",
+              "puntos": [
+                "Animals **with a backbone** (spine)",
+                "**Mammals, fish, reptiles, amphibians, birds**",
+                "e.g. human, frog, bird, fish, snake, elephant"
+              ]
+            },
+            {
+              "etiqueta": "🪼 Invertebrates",
+              "titulo": "No backbone",
+              "puntos": [
+                "Animals **without a backbone**",
+                "**Jellyfish**: soft, floppy body, **no bones**",
+                "Also: **squid, octopuses, slugs, spiders, earthworms**"
+              ]
+            },
+            {
+              "etiqueta": "🐘 Elephant vs human",
+              "titulo": "Compare",
+              "puntos": [
+                "**Same**: both have a bony skeleton **inside**, a skull, a backbone, ribs",
+                "**Different**: elephant walks on **4 legs**, has **tusks**; we stand on **2 legs** and have hands"
+              ]
+            }
+          ],
+          "chips": {
+            "titulo": "5 groups of vertebrates",
+            "items": [
+              "mammals",
+              "fish",
+              "reptiles",
+              "amphibians",
+              "birds"
+            ]
+          }
+        },
+        {
+          "seccion": "Exoskeletons",
+          "tarjetas": [
+            {
+              "etiqueta": "🛡️ Exoskeleton",
+              "titulo": "Skeleton on the outside",
+              "puntos": [
+                "A **hard covering** on the **outside** of the body",
+                "Animals with an exoskeleton have **no bones**"
+              ]
+            },
+            {
+              "etiqueta": "🦗 Examples",
+              "titulo": "Who has one?",
+              "puntos": [
+                "Insects: **locusts**, **beetles**",
+                "Also: **scorpion**, **woodlouse**"
+              ]
+            },
+            {
+              "etiqueta": "🩻 X-rays",
+              "titulo": "Seeing bones",
+              "puntos": [
+                "An **x-ray image** shows the **bones** inside the body",
+                "Used by doctors and **vets** to find broken bones"
+              ]
+            }
+          ],
+          "chips": {
+            "titulo": "Key words",
+            "items": [
+              "vertebrates",
+              "invertebrates",
+              "exoskeleton",
+              "backbone"
+            ]
+          }
+        }
+      ],
+      "tarjetas": [
+        {
+          "p": "What is a vertebrate?",
+          "r": "An animal with a backbone"
+        },
+        {
+          "p": "What is an invertebrate?",
+          "r": "An animal without a backbone"
+        },
+        {
+          "p": "Name the five groups of vertebrates.",
+          "r": "Mammals, fish, reptiles, amphibians and birds"
+        },
+        {
+          "p": "Why is a jellyfish an invertebrate?",
+          "r": "It has a soft, floppy body with no bones"
+        },
+        {
+          "p": "Name three invertebrates.",
+          "r": "e.g. jellyfish, squid, octopus, slug, spider, earthworm"
+        },
+        {
+          "p": "What is an exoskeleton?",
+          "r": "A hard covering on the outside of an animal's body"
+        },
+        {
+          "p": "Name two insects with an exoskeleton.",
+          "r": "Locusts and beetles"
+        },
+        {
+          "p": "Do beetles have bones?",
+          "r": "No – they have a hard exoskeleton instead"
+        },
+        {
+          "p": "Are humans vertebrates or invertebrates?",
+          "r": "Vertebrates – we have a backbone"
+        },
+        {
+          "p": "What does an x-ray image show?",
+          "r": "The bones inside a body"
+        }
+      ],
+      "preguntas": [
+        {
+          "tipo": "opcion",
+          "enunciado": "Animals that have a backbone are called…",
+          "opciones": [
+            "vertebrates",
+            "invertebrates",
+            "exoskeletons",
+            "insects"
+          ],
+          "correcta": 0,
+          "explicacion": "Animals with a backbone (spine) are called vertebrates."
+        },
+        {
+          "tipo": "opcion",
+          "enunciado": "Animals that do NOT have a backbone are called…",
+          "opciones": [
+            "vertebrates",
+            "invertebrates",
+            "mammals",
+            "reptiles"
+          ],
+          "correcta": 1,
+          "explicacion": "Animals without a backbone are called invertebrates."
+        },
+        {
+          "tipo": "opcion",
+          "enunciado": "Which of these is a vertebrate?",
+          "opciones": [
+            "Jellyfish",
+            "Earthworm",
+            "Frog",
+            "Slug"
+          ],
+          "correcta": 2,
+          "explicacion": "A frog has a backbone, so it is a vertebrate."
+        },
+        {
+          "tipo": "opcion",
+          "enunciado": "Which of these is an invertebrate?",
+          "opciones": [
+            "Snake",
+            "Bird",
+            "Fish",
+            "Octopus"
+          ],
+          "correcta": 3,
+          "explicacion": "An octopus has no backbone, so it is an invertebrate."
+        },
+        {
+          "tipo": "opcion",
+          "enunciado": "Which group of animals is NOT a vertebrate group?",
+          "opciones": [
+            "Insects",
+            "Mammals",
+            "Reptiles",
+            "Amphibians"
+          ],
+          "correcta": 0,
+          "explicacion": "Mammals, fish, reptiles, amphibians and birds are vertebrates; insects have no backbone."
+        },
+        {
+          "tipo": "opcion",
+          "enunciado": "Why is a jellyfish an invertebrate?",
+          "opciones": [
+            "It lives in the sea",
+            "It has a soft, floppy body with no bones",
+            "It has a hard shell",
+            "It has a backbone"
+          ],
+          "correcta": 1,
+          "explicacion": "Jellyfish have soft floppy bodies with no bones."
+        },
+        {
+          "tipo": "opcion",
+          "enunciado": "A hard covering on the outside of an animal's body is called…",
+          "opciones": [
+            "a backbone",
+            "a ribcage",
+            "an exoskeleton",
+            "a vertebra"
+          ],
+          "correcta": 2,
+          "explicacion": "A hard covering on the outside of the body is called an exoskeleton."
+        },
+        {
+          "tipo": "opcion",
+          "enunciado": "Which of these animals has an exoskeleton?",
+          "opciones": [
+            "Elephant",
+            "Frog",
+            "Snake",
+            "Beetle"
+          ],
+          "correcta": 3,
+          "explicacion": "Insects such as beetles have a hard exoskeleton."
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "Locusts and beetles have bones inside their bodies.",
+          "correcta": false,
+          "explicacion": "Locusts and beetles have a hard exoskeleton and no bones."
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "A snake is a vertebrate.",
+          "correcta": true,
+          "explicacion": "A snake is a reptile and has a backbone, so it is a vertebrate."
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "Spiders and earthworms are invertebrates.",
+          "correcta": true,
+          "explicacion": "Spiders and earthworms do not have a backbone."
+        },
+        {
+          "tipo": "opcion",
+          "enunciado": "What is an elephant's skeleton made of?",
+          "opciones": [
+            "Bones",
+            "Cartilage only",
+            "A hard shell on the outside",
+            "Nothing – it has no skeleton"
+          ],
+          "correcta": 0,
+          "explicacion": "An elephant is a mammal with a bony skeleton inside its body."
+        },
+        {
+          "tipo": "opcion",
+          "enunciado": "Which of these is the same in an elephant's skeleton and a human skeleton?",
+          "opciones": [
+            "Both walk on four legs",
+            "Both have a backbone and a skull",
+            "Both have tusks",
+            "Both have an exoskeleton"
+          ],
+          "correcta": 1,
+          "explicacion": "Elephants and humans are both vertebrates with a skull and backbone."
+        },
+        {
+          "tipo": "opcion",
+          "enunciado": "Which pair are BOTH invertebrates?",
+          "opciones": [
+            "Fish and spider",
+            "Bird and earthworm",
+            "Squid and slug",
+            "Frog and jellyfish"
+          ],
+          "correcta": 2,
+          "explicacion": "Squid and slugs have no backbone."
+        },
+        {
+          "tipo": "opcion",
+          "enunciado": "What does an x-ray image show doctors?",
+          "opciones": [
+            "The colour of your skin",
+            "How tall you will grow",
+            "What you ate for lunch",
+            "The bones inside the body"
+          ],
+          "correcta": 3,
+          "explicacion": "X-ray images show bones, for example to find a broken bone."
+        },
+        {
+          "tipo": "corta",
+          "enunciado": "Name THREE animals that have an exoskeleton.",
+          "pista": "Think of insects and other creepy-crawlies with a hard outside.",
+          "claves": [
+            "beetle",
+            "locust",
+            "ant",
+            "scorpion",
+            "woodlouse",
+            "woodlice",
+            "crab",
+            "lobster",
+            "spider",
+            "grasshopper",
+            "ladybird",
+            "fly",
+            "bee",
+            "wasp",
+            "butterfly",
+            "cockroach",
+            "insect",
+            "shrimp",
+            "centipede"
+          ],
+          "minimo": 3,
+          "modelo": "Beetle, locust and scorpion.",
+          "explicacion": "Insects like beetles and locusts, scorpions and woodlice have a hard outer covering."
+        },
+        {
+          "tipo": "corta",
+          "enunciado": "Name ONE animal that does not have a bony skeleton.",
+          "claves": [
+            "jellyfish",
+            "squid",
+            "octopus",
+            "slug",
+            "spider",
+            "earthworm",
+            "worm",
+            "snail",
+            "beetle",
+            "locust",
+            "insect",
+            "scorpion",
+            "woodlouse",
+            "woodlice",
+            "ant"
+          ],
+          "modelo": "A jellyfish.",
+          "explicacion": "Invertebrates like jellyfish, squid, octopuses, slugs, spiders and earthworms have no bones."
+        }
+      ]
+    }
+  ]
 }

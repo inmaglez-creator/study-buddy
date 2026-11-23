@@ -85,6 +85,19 @@
         "tombs-and-treasures",
         "egyptian-influence"
       ]
+    },
+    {
+      "id": "science-topic-2",
+      "asignatura": "science",
+      "titulo": "Science test · Topic 2 Humans and other animals",
+      "fecha": "2026-11-30",
+      "temas": [
+        "modelling-the-human-body",
+        "the-human-skeleton",
+        "moving-your-bones",
+        "functions-of-the-skeleton",
+        "animal-skeletons"
+      ]
     }
   ]
 }
