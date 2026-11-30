@@ -316,6 +316,22 @@
         "oil-electricity",
         "sustainability"
       ]
+    },
+    {
+      "id": "german-unit-2",
+      "asignatura": "german",
+      "titulo": "German test · Unit 2 Das ist meine Welt!",
+      "fecha": "2026-12-04",
+      "temas": [
+        "los-gehts-tiere",
+        "bei-mir-zu-hause",
+        "wir-sind-freunde",
+        "lieblingsfarbe",
+        "alles-bunt",
+        "lieblingstiere",
+        "kultur-sprachlabor-2",
+        "wiederholung-unit-2"
+      ]
     }
   ]
 }

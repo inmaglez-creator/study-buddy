@@ -3148,6 +3148,3015 @@
           "explicacion": "ihr seid – not ihr sind."
         }
       ]
+    },
+    {
+      "id": "los-gehts-tiere",
+      "titulo": "Unit 2 · Los geht's! (zoo animals, flags, Welches Tier bist du?)",
+      "resumen": [
+        "## Im Tiergarten (at the zoo)",
+        "der Panda, der Seehund (seal), das Zebra, das Walross (walrus), die Giraffe, das Krokodil.",
+        "",
+        "## Plurals",
+        "Pandas, Seehunde, Zebras, Walrosse, Giraffen, Krokodile.",
+        "",
+        "## Compound nouns",
+        "German joins nouns: **Tier** (animal) + **Garten** (garden) = **Tiergarten** (zoo).",
+        "",
+        "## Kultur",
+        "The **eagle** is the national animal of Germany and Austria. Switzerland has none. The Swiss flag is **square**.",
+        "",
+        "## Flags",
+        "Germany: schwarz, rot, gold · Austria: rot, weiß, rot · Switzerland: rot mit einem weißen Kreuz."
+      ],
+      "notas": [
+        {
+          "seccion": "Im Tiergarten",
+          "tarjetas": [
+            {
+              "etiqueta": "🦓 Animals",
+              "titulo": "der / die / das",
+              "puntos": [
+                "**der** Panda · **der** Seehund (seal)",
+                "**das** Zebra · **das** Walross (walrus) · **das** Krokodil",
+                "**die** Giraffe"
+              ]
+            },
+            {
+              "etiqueta": "🔢 Plurals",
+              "titulo": "Wie viele Tiere gibt es?",
+              "puntos": [
+                "fünf **Walrosse** · sechs **Seehunde**",
+                "drei **Krokodile** · zwei **Giraffen**",
+                "vier **Pandas** · neun **Zebras**"
+              ]
+            },
+            {
+              "etiqueta": "🧩 Sprachmuster",
+              "titulo": "Compound nouns",
+              "puntos": [
+                "**Tier** = animal + **Garten** = garden",
+                "**Tiergarten** = 'animal garden' = zoo",
+                "The last noun decides the gender"
+              ]
+            }
+          ]
+        },
+        {
+          "seccion": "Facts about the animals (p.31)",
+          "tarjetas": [
+            {
+              "etiqueta": "🦒 Giraffen",
+              "titulo": "kommen aus Afrika",
+              "puntos": [
+                "Sie sind **extrem groß** (extremely tall)"
+              ]
+            },
+            {
+              "etiqueta": "🐼 Pandas",
+              "titulo": "schwarz und weiß",
+              "puntos": [
+                "Sie essen **Bambus**"
+              ]
+            },
+            {
+              "etiqueta": "🦭 Seehunde",
+              "titulo": "braun oder grau",
+              "puntos": [
+                "Sie sind **freundlich**"
+              ]
+            },
+            {
+              "etiqueta": "🐊 Krokodile",
+              "titulo": "lang und grün",
+              "puntos": [
+                "**Achtung!** aggressive Reptilien"
+              ]
+            },
+            {
+              "etiqueta": "🦣 Walrosse",
+              "titulo": "groß und fett",
+              "puntos": [
+                "einen **Schnurrbart** (moustache) und zwei lange **Zähne** (teeth)"
+              ]
+            },
+            {
+              "etiqueta": "🦓 Zebras",
+              "titulo": "Streifen",
+              "puntos": [
+                "schwarze und weiße **Streifen** (stripes)"
+              ]
+            }
+          ]
+        },
+        {
+          "seccion": "Kultur: flags and national animals",
+          "tarjetas": [
+            {
+              "etiqueta": "🇩🇪 Deutschland",
+              "titulo": "schwarz, rot, gold",
+              "puntos": [
+                "National animal: the **eagle** (der Adler)"
+              ]
+            },
+            {
+              "etiqueta": "🇦🇹 Österreich",
+              "titulo": "rot, weiß, rot",
+              "puntos": [
+                "National animal: also the **eagle**"
+              ]
+            },
+            {
+              "etiqueta": "🇨🇭 die Schweiz",
+              "titulo": "rot mit einem weißen Kreuz",
+              "puntos": [
+                "**No** national animal",
+                "The Swiss flag is **square**"
+              ]
+            }
+          ]
+        },
+        {
+          "seccion": "Persönlichkeitstest: Welches Tier bist du?",
+          "tarjetas": [
+            {
+              "etiqueta": "🐘 der Elefant",
+              "titulo": "sozial, freundlich",
+              "puntos": [
+                "Ich habe am 21. Februar Geburtstag. **Ich bin der Elefant.**"
+              ]
+            },
+            {
+              "etiqueta": "🐺 der Wolf",
+              "titulo": "intelligent, kooperativ",
+              "puntos": []
+            },
+            {
+              "etiqueta": "🐕 der Hund",
+              "titulo": "loyal, dynamisch",
+              "puntos": []
+            },
+            {
+              "etiqueta": "🐻 der Bär",
+              "titulo": "spontan, kreativ",
+              "puntos": []
+            }
+          ]
+        }
+      ],
+      "tarjetas": [
+        {
+          "p": "der Seehund",
+          "r": "seal"
+        },
+        {
+          "p": "das Walross",
+          "r": "walrus"
+        },
+        {
+          "p": "der Tiergarten",
+          "r": "zoo ('animal garden')"
+        },
+        {
+          "p": "das Tier",
+          "r": "animal"
+        },
+        {
+          "p": "Welches Tier ist das?",
+          "r": "Which animal is that?"
+        },
+        {
+          "p": "Wie viele Tiere gibt es?",
+          "r": "How many animals are there?"
+        },
+        {
+          "p": "Plural of das Krokodil",
+          "r": "die Krokodile"
+        },
+        {
+          "p": "Plural of die Giraffe",
+          "r": "die Giraffen"
+        },
+        {
+          "p": "Colours of the German flag",
+          "r": "schwarz, rot, gold"
+        },
+        {
+          "p": "National animal of Germany and Austria",
+          "r": "the eagle"
+        },
+        {
+          "p": "die Streifen",
+          "r": "stripes"
+        },
+        {
+          "p": "der Schnurrbart",
+          "r": "moustache"
+        }
+      ],
+      "preguntas": [
+        {
+          "tipo": "opcion",
+          "enunciado": "What is 'der Seehund' in English?",
+          "opciones": [
+            "seal",
+            "walrus",
+            "sea lion",
+            "shark"
+          ],
+          "correcta": 0,
+          "explicacion": "Seehund = seal; Walross = walrus."
+        },
+        {
+          "tipo": "opcion",
+          "enunciado": "What is 'das Walross' in English?",
+          "opciones": [
+            "whale",
+            "walrus",
+            "seal",
+            "horse"
+          ],
+          "correcta": 1,
+          "explicacion": "Walross = walrus (big, fat, with a moustache and two long teeth)."
+        },
+        {
+          "tipo": "opcion",
+          "enunciado": "What does 'Tiergarten' literally mean?",
+          "opciones": [
+            "tiger garden",
+            "animal house",
+            "animal garden",
+            "garden party"
+          ],
+          "correcta": 2,
+          "explicacion": "Tier = animal, Garten = garden, so Tiergarten = zoo."
+        },
+        {
+          "tipo": "opcion",
+          "enunciado": "Which animals 'kommen aus Afrika' and 'sind extrem groß'?",
+          "opciones": [
+            "Pandas",
+            "Seehunde",
+            "Walrosse",
+            "Giraffen"
+          ],
+          "correcta": 3,
+          "explicacion": "Giraffes come from Africa and are extremely tall."
+        },
+        {
+          "tipo": "opcion",
+          "enunciado": "Which animals 'sind schwarz und weiß und essen Bambus'?",
+          "opciones": [
+            "Pandas",
+            "Zebras",
+            "Seehunde",
+            "Krokodile"
+          ],
+          "correcta": 0,
+          "explicacion": "Pandas eat bamboo (Bambus)."
+        },
+        {
+          "tipo": "opcion",
+          "enunciado": "Which animals 'sind lang und grün' and are aggressive reptiles?",
+          "opciones": [
+            "Giraffen",
+            "Krokodile",
+            "Zebras",
+            "Walrosse"
+          ],
+          "correcta": 1,
+          "explicacion": "Krokodile sind lang und grün – Achtung!"
+        },
+        {
+          "tipo": "opcion",
+          "enunciado": "Which animals 'haben einen Schnurrbart und zwei lange Zähne'?",
+          "opciones": [
+            "Seehunde",
+            "Pandas",
+            "Walrosse",
+            "Krokodile"
+          ],
+          "correcta": 2,
+          "explicacion": "Walruses are big and fat with a moustache and two long teeth."
+        },
+        {
+          "tipo": "opcion",
+          "enunciado": "What is the plural of 'die Giraffe'?",
+          "opciones": [
+            "die Giraffes",
+            "die Giraffe",
+            "die Giräffe",
+            "die Giraffen"
+          ],
+          "correcta": 3,
+          "explicacion": "Many feminine nouns ending in -e add -n."
+        },
+        {
+          "tipo": "opcion",
+          "enunciado": "What are the colours of the German flag?",
+          "opciones": [
+            "schwarz, rot, gold",
+            "rot, weiß, rot",
+            "rot mit einem weißen Kreuz",
+            "schwarz, weiß, rot"
+          ],
+          "correcta": 0,
+          "explicacion": "Rot, weiß, rot is Austria; the white cross is Switzerland."
+        },
+        {
+          "tipo": "opcion",
+          "enunciado": "Which country's flag is 'rot, weiß, rot'?",
+          "opciones": [
+            "Deutschland",
+            "Österreich",
+            "die Schweiz",
+            "Italien"
+          ],
+          "correcta": 1,
+          "explicacion": "Austria (Österreich) has red–white–red stripes."
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "The eagle is the national animal of both Germany and Austria.",
+          "correcta": true,
+          "explicacion": "Correct – Switzerland has no national animal."
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "Switzerland's national animal is the bear.",
+          "correcta": false,
+          "explicacion": "Switzerland has no national animal."
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "The Swiss flag is square.",
+          "correcta": true,
+          "explicacion": "Yes – the Swiss flag is square, red with a white cross."
+        },
+        {
+          "tipo": "opcion",
+          "enunciado": "In the personality test, which animal is 'sozial und freundlich'?",
+          "opciones": [
+            "der Wolf",
+            "der Hund",
+            "der Elefant",
+            "der Bär"
+          ],
+          "correcta": 2,
+          "explicacion": "Beispiel: Ich bin der Elefant. Ich bin sozial und freundlich."
+        },
+        {
+          "tipo": "corta",
+          "enunciado": "What is a compound noun? Give the example from the book.",
+          "pista": "Think of Tier + Garten.",
+          "claves": [
+            "tiergarten",
+            "zoo",
+            "two",
+            "2",
+            "together",
+            "join",
+            "nouns"
+          ],
+          "minimo": 2,
+          "modelo": "Two or more nouns put together to make one word, e.g. Tier + Garten = Tiergarten (zoo).",
+          "explicacion": "German often joins two nouns into one long word."
+        }
+      ]
+    },
+    {
+      "id": "bei-mir-zu-hause",
+      "titulo": "2.1 · Bei mir zu Hause (family, haben + einen, kein)",
+      "resumen": [
+        "## Family",
+        "der Vater, die Mutter, der Bruder (Brüder), die Schwester (Schwestern), die Eltern (parents), die Geschwister (siblings), die Großeltern, der Opa / die Oma.",
+        "",
+        "## Hast du Geschwister?",
+        "Ja, ich habe **einen** Bruder / **eine** Schwester. · Nein, ich habe **keine** Geschwister. · Ich bin **Einzelkind** (only child).",
+        "",
+        "## haben + 'a' (accusative)",
+        "After ich habe, **ein** becomes **einen** with masculine nouns: ein Bruder → Ich habe **einen** Bruder. Use **kein** the same way: keinen Bruder, keine Schwester.",
+        "",
+        "## Halb-, Stief-, Zwillings-",
+        "Halbschwester (half-sister), Stiefvater (stepfather), Zwillingsbruder (twin brother). Zwillinge = twins.",
+        "",
+        "## Kultur",
+        "The **Grimm Brothers**, Jacob (1785–1863) and Wilhelm (1786–1859), collected famous fairy tales."
+      ],
+      "notas": [
+        {
+          "seccion": "Hast du Geschwister?",
+          "tarjetas": [
+            {
+              "etiqueta": "✅ Ja",
+              "titulo": "Ich habe…",
+              "puntos": [
+                "**einen** Bruder / zwei **Brüder**",
+                "**eine** Schwester / zwei **Schwestern**"
+              ]
+            },
+            {
+              "etiqueta": "❌ Nein",
+              "titulo": "Ich habe…",
+              "puntos": [
+                "**keinen** Bruder / **keine** Schwester",
+                "**keine** Geschwister"
+              ]
+            },
+            {
+              "etiqueta": "👤 Only child",
+              "titulo": "Ich bin Einzelkind.",
+              "puntos": [
+                "= I'm an only child"
+              ]
+            }
+          ]
+        },
+        {
+          "seccion": "Grammatik: haben",
+          "tarjetas": [
+            {
+              "etiqueta": "♂️ Masculine",
+              "titulo": "ein → einen",
+              "puntos": [
+                "ein Bruder → Ich habe **einen** Bruder.",
+                "kein → **keinen**"
+              ]
+            },
+            {
+              "etiqueta": "♀️ Fem / neut / pl",
+              "titulo": "no change",
+              "puntos": [
+                "Ich habe **eine** Schwester.",
+                "Ich habe **ein** Haustier.",
+                "Ich habe **keine** Geschwister."
+              ]
+            }
+          ]
+        },
+        {
+          "seccion": "Sprachmuster: Halb-, Stief-, Zwillings-",
+          "tarjetas": [
+            {
+              "etiqueta": "½ Halb-",
+              "titulo": "half",
+              "puntos": [
+                "Ich habe eine **Halb**schwester."
+              ]
+            },
+            {
+              "etiqueta": "👣 Stief-",
+              "titulo": "step",
+              "puntos": [
+                "Das ist mein **Stief**vater.",
+                "Stiefmutter, Stiefbruder, Stiefschwester"
+              ]
+            },
+            {
+              "etiqueta": "👯 Zwillings-",
+              "titulo": "twin",
+              "puntos": [
+                "Wir sind **Zwillinge**.",
+                "Er ist mein **Zwillings**bruder."
+              ]
+            }
+          ]
+        },
+        {
+          "seccion": "Family words",
+          "chips": {
+            "titulo": "die Familie",
+            "items": [
+              "der Vater = father",
+              "die Mutter = mother",
+              "die Eltern (pl) = parents",
+              "die Geschwister (pl) = siblings",
+              "die Großeltern (pl) = grandparents",
+              "der Großvater / der Opa",
+              "die Großmutter / die Oma",
+              "das Familienmodell = family model",
+              "die Patchworkfamilie = blended family",
+              "die Regenbogenfamilie = rainbow family",
+              "typisch = typical",
+              "zusammen leben = live together"
+            ]
+          }
+        },
+        {
+          "seccion": "Lesen: Eine typische Familie in Deutschland",
+          "tarjetas": [
+            {
+              "etiqueta": "👨‍👩‍👧‍👦 Typical",
+              "titulo": "Vater, Mutter, zwei Kinder",
+              "puntos": [
+                "The 'typical' family model",
+                "The Kleinfamilie (Mama, Papa, Kind) is **not the norm** any more"
+              ]
+            },
+            {
+              "etiqueta": "🧩 Patchwork",
+              "titulo": "blended families",
+              "puntos": [
+                "A mother brings her children, or a father brings his, and **all live together**"
+              ]
+            },
+            {
+              "etiqueta": "🌈 Regenbogen",
+              "titulo": "rainbow families",
+              "puntos": [
+                "Families with **two mothers** or **two fathers**"
+              ]
+            }
+          ]
+        },
+        {
+          "seccion": "Kultur: Brüder Grimm",
+          "tarjetas": [
+            {
+              "etiqueta": "📚 Grimm",
+              "titulo": "Jacob & Wilhelm",
+              "puntos": [
+                "Jacob (1785–1863), Wilhelm (1786–1859)",
+                "Collected **folk and fairy tales**",
+                "Jacob and Wilhelm had **three brothers and one sister**, Charlotte"
+              ]
+            },
+            {
+              "etiqueta": "🏰 Märchen",
+              "titulo": "Fairy tales",
+              "puntos": [
+                "**Aschenputtel** = Cinderella (two stepsisters)",
+                "**Rotkäppchen** = Little Red Riding Hood",
+                "**Dornröschen** = Sleeping Beauty",
+                "**Schneewittchen und die sieben Zwerge** = Snow White"
+              ]
+            }
+          ]
+        }
+      ],
+      "tarjetas": [
+        {
+          "p": "Hast du Geschwister?",
+          "r": "Do you have any brothers or sisters?"
+        },
+        {
+          "p": "Ich bin Einzelkind.",
+          "r": "I'm an only child."
+        },
+        {
+          "p": "die Geschwister",
+          "r": "siblings"
+        },
+        {
+          "p": "die Eltern",
+          "r": "parents"
+        },
+        {
+          "p": "die Großeltern",
+          "r": "grandparents"
+        },
+        {
+          "p": "der Stiefvater",
+          "r": "stepfather"
+        },
+        {
+          "p": "die Halbschwester",
+          "r": "half-sister"
+        },
+        {
+          "p": "die Zwillinge",
+          "r": "twins"
+        },
+        {
+          "p": "Ich habe einen Bruder.",
+          "r": "I have a brother."
+        },
+        {
+          "p": "Ich habe keine Geschwister.",
+          "r": "I have no brothers or sisters."
+        },
+        {
+          "p": "die Patchworkfamilie",
+          "r": "blended family"
+        },
+        {
+          "p": "Rotkäppchen",
+          "r": "Little Red Riding Hood"
+        }
+      ],
+      "preguntas": [
+        {
+          "tipo": "opcion",
+          "enunciado": "Complete: Ich habe ___ Bruder.",
+          "opciones": [
+            "ein",
+            "eine",
+            "einer",
+            "einen"
+          ],
+          "correcta": 3,
+          "explicacion": "Bruder is masculine, so ein → einen after haben."
+        },
+        {
+          "tipo": "opcion",
+          "enunciado": "Complete: Ich habe ___ Schwester.",
+          "opciones": [
+            "eine",
+            "einen",
+            "ein",
+            "keinen"
+          ],
+          "correcta": 0,
+          "explicacion": "Schwester is feminine: eine does not change."
+        },
+        {
+          "tipo": "opcion",
+          "enunciado": "How do you say 'I have no brothers or sisters'?",
+          "opciones": [
+            "Ich habe keinen Geschwister.",
+            "Ich habe keine Geschwister.",
+            "Ich bin keine Geschwister.",
+            "Ich habe nicht Geschwister."
+          ],
+          "correcta": 1,
+          "explicacion": "Geschwister is plural, so kein → keine."
+        },
+        {
+          "tipo": "opcion",
+          "enunciado": "What does 'Ich bin Einzelkind' mean?",
+          "opciones": [
+            "I'm the youngest child.",
+            "I'm a twin.",
+            "I'm an only child.",
+            "I have one child."
+          ],
+          "correcta": 2,
+          "explicacion": "Einzelkind = only child."
+        },
+        {
+          "tipo": "opcion",
+          "enunciado": "What is 'die Geschwister'?",
+          "opciones": [
+            "grandparents",
+            "parents",
+            "cousins",
+            "siblings"
+          ],
+          "correcta": 3,
+          "explicacion": "Geschwister = brothers and sisters."
+        },
+        {
+          "tipo": "opcion",
+          "enunciado": "What is the plural of 'der Bruder'?",
+          "opciones": [
+            "die Brüder",
+            "die Bruders",
+            "die Brudern",
+            "die Bruder"
+          ],
+          "correcta": 0,
+          "explicacion": "Bruder gains an umlaut: Brüder."
+        },
+        {
+          "tipo": "opcion",
+          "enunciado": "What is 'der Stiefvater'?",
+          "opciones": [
+            "half-brother",
+            "stepfather",
+            "grandfather",
+            "twin brother"
+          ],
+          "correcta": 1,
+          "explicacion": "Stief- = step-."
+        },
+        {
+          "tipo": "opcion",
+          "enunciado": "'Wir sind Zwillinge. Er ist mein ___.'",
+          "opciones": [
+            "Halbbruder",
+            "Stiefbruder",
+            "Zwillingsbruder",
+            "Großvater"
+          ],
+          "correcta": 2,
+          "explicacion": "Zwillings- + Bruder = twin brother."
+        },
+        {
+          "tipo": "opcion",
+          "enunciado": "Which fairy tale is 'Aschenputtel'?",
+          "opciones": [
+            "Sleeping Beauty",
+            "Snow White",
+            "Little Red Riding Hood",
+            "Cinderella"
+          ],
+          "correcta": 3,
+          "explicacion": "Aschenputtel has two stepsisters (Stiefschwestern)."
+        },
+        {
+          "tipo": "opcion",
+          "enunciado": "What is a 'Regenbogenfamilie'?",
+          "opciones": [
+            "a family with two mothers or two fathers",
+            "a family with lots of children",
+            "a blended family",
+            "a family that lives abroad"
+          ],
+          "correcta": 0,
+          "explicacion": "Regenbogen = rainbow."
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "According to the article, a father, a mother and three children is the typical family.",
+          "correcta": false,
+          "explicacion": "The typical family model is father, mother and TWO children."
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "According to the article, the small family (Mama, Papa, Kind) is no longer the norm.",
+          "correcta": true,
+          "explicacion": "'Die normale Kleinfamilie ist heute nicht die Norm.'"
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "In a Patchworkfamilie, the families don't live together.",
+          "correcta": false,
+          "explicacion": "In blended families everyone lives together (alle leben zusammen)."
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "The Grimm Brothers, Jacob and Wilhelm, collected well-known folk and fairy tales.",
+          "correcta": true,
+          "explicacion": "Jacob (1785–1863) and Wilhelm (1786–1859)."
+        },
+        {
+          "tipo": "corta",
+          "enunciado": "Translate into German: I have three sisters and one brother.",
+          "pista": "Ich habe drei … und …",
+          "claves": [
+            "drei schwestern",
+            "einen bruder"
+          ],
+          "minimo": 2,
+          "modelo": "Ich habe drei Schwestern und einen Bruder.",
+          "explicacion": "Remember einen for a masculine noun after haben."
+        },
+        {
+          "tipo": "corta",
+          "enunciado": "Translate into German: I'm an only child.",
+          "claves": [
+            "einzelkind"
+          ],
+          "modelo": "Ich bin Einzelkind.",
+          "explicacion": "Note: ich BIN Einzelkind (no 'ein')."
+        }
+      ]
+    },
+    {
+      "id": "wir-sind-freunde",
+      "titulo": "2.2 · Wir sind Freunde (personality, mein/dein, intensifiers)",
+      "resumen": [
+        "## Wie ist dein bester Freund / deine beste Freundin?",
+        "Er/Sie ist… dynamisch (energetic), egoistisch (selfish), faul (lazy), frech (cheeky), freundlich (friendly), intelligent, kreativ (creative), langweilig (boring), launisch (moody), lustig (funny), optimistisch, respektvoll (respectful), schüchtern (shy), treu (loyal).",
+        "",
+        "## Intensifiers",
+        "**sehr** (very, ++) · **ziemlich** (quite, +) · **gar nicht** (not at all, −) · **ein bisschen** (a bit) softens a negative.",
+        "",
+        "## Possessive adjectives",
+        "**mein / dein** Freund, Vater, Bruder (masculine) · **meine / deine** Freundin, Schwester, Mutter (feminine) · **meine / deine** Freunde, Eltern (plural).",
+        "",
+        "## Strategie",
+        "With a bilingual dictionary, check the spelling, the word type (noun, verb, adjective) and choose the meaning that fits the context."
+      ],
+      "notas": [
+        {
+          "seccion": "Personality adjectives",
+          "chips": {
+            "titulo": "Er/Sie ist…",
+            "items": [
+              "dynamisch = energetic",
+              "egoistisch = selfish",
+              "faul = lazy",
+              "frech = cheeky",
+              "freundlich = friendly",
+              "intelligent = intelligent",
+              "kreativ = creative",
+              "langweilig = boring",
+              "launisch = moody",
+              "lustig = funny",
+              "optimistisch = optimistic",
+              "respektvoll = respectful",
+              "schüchtern = shy",
+              "treu = loyal"
+            ]
+          }
+        },
+        {
+          "seccion": "Sprachmuster: intensifiers",
+          "tarjetas": [
+            {
+              "etiqueta": "➕➕ sehr",
+              "titulo": "very",
+              "puntos": [
+                "Das ist **sehr** positiv."
+              ]
+            },
+            {
+              "etiqueta": "➕ ziemlich",
+              "titulo": "quite, fairly",
+              "puntos": [
+                "Das ist **ziemlich** positiv."
+              ]
+            },
+            {
+              "etiqueta": "➖ gar nicht",
+              "titulo": "not at all",
+              "puntos": [
+                "Das finde ich **gar nicht** positiv."
+              ]
+            },
+            {
+              "etiqueta": "🤏 ein bisschen",
+              "titulo": "a bit",
+              "puntos": [
+                "Softens a negative: Er ist **ein bisschen** egoistisch."
+              ]
+            }
+          ]
+        },
+        {
+          "seccion": "Grammatik: mein / dein",
+          "tarjetas": [
+            {
+              "etiqueta": "♂️ Masculine",
+              "titulo": "mein / dein",
+              "puntos": [
+                "Das ist **mein** Freund / Vater / Bruder."
+              ]
+            },
+            {
+              "etiqueta": "♀️ Feminine",
+              "titulo": "meine / deine",
+              "puntos": [
+                "Das ist **meine** Freundin / Schwester / Mutter."
+              ]
+            },
+            {
+              "etiqueta": "👥 Plural",
+              "titulo": "meine / deine",
+              "puntos": [
+                "Das sind **meine** Freunde / Eltern / Großeltern."
+              ]
+            }
+          ]
+        },
+        {
+          "seccion": "Lesen: what makes a good friend? (p.35)",
+          "tarjetas": [
+            {
+              "etiqueta": "💜 Nelli",
+              "titulo": "respektvoll ++",
+              "puntos": [
+                "Gute Freunde sind **respektvoll**. Das ist sehr positiv."
+              ]
+            },
+            {
+              "etiqueta": "💛 Gala",
+              "titulo": "dynamisch +",
+              "puntos": [
+                "Ein guter Freund ist **dynamisch**. Das ist ziemlich positiv."
+              ]
+            },
+            {
+              "etiqueta": "💙 Patrick",
+              "titulo": "lustig ++",
+              "puntos": [
+                "Meine beste Freundin ist **lustig**. Das ist sehr positiv."
+              ]
+            },
+            {
+              "etiqueta": "💚 Jorvin & 🧡 Julia",
+              "titulo": "nicht langweilig, nicht egoistisch",
+              "puntos": [
+                "Langweilig sein (being boring) ist **gar nicht** positiv.",
+                "Gute Freunde sind **nicht egoistisch**."
+              ]
+            }
+          ]
+        }
+      ],
+      "tarjetas": [
+        {
+          "p": "launisch",
+          "r": "moody"
+        },
+        {
+          "p": "frech",
+          "r": "cheeky"
+        },
+        {
+          "p": "treu",
+          "r": "loyal"
+        },
+        {
+          "p": "schüchtern",
+          "r": "shy"
+        },
+        {
+          "p": "faul",
+          "r": "lazy"
+        },
+        {
+          "p": "egoistisch",
+          "r": "selfish"
+        },
+        {
+          "p": "lustig",
+          "r": "funny"
+        },
+        {
+          "p": "langweilig",
+          "r": "boring"
+        },
+        {
+          "p": "ziemlich",
+          "r": "quite, fairly"
+        },
+        {
+          "p": "gar nicht",
+          "r": "not at all"
+        },
+        {
+          "p": "ein bisschen",
+          "r": "a bit"
+        },
+        {
+          "p": "Wie ist deine beste Freundin?",
+          "r": "What is your best friend (female) like?"
+        }
+      ],
+      "preguntas": [
+        {
+          "tipo": "opcion",
+          "enunciado": "What does 'launisch' mean?",
+          "opciones": [
+            "lazy",
+            "moody",
+            "loyal",
+            "funny"
+          ],
+          "correcta": 1,
+          "explicacion": "launisch = moody; faul = lazy; treu = loyal; lustig = funny."
+        },
+        {
+          "tipo": "opcion",
+          "enunciado": "What does 'treu' mean?",
+          "opciones": [
+            "true",
+            "shy",
+            "loyal",
+            "cheeky"
+          ],
+          "correcta": 2,
+          "explicacion": "treu = loyal."
+        },
+        {
+          "tipo": "opcion",
+          "enunciado": "What does 'frech' mean?",
+          "opciones": [
+            "fresh",
+            "friendly",
+            "selfish",
+            "cheeky"
+          ],
+          "correcta": 3,
+          "explicacion": "frech = cheeky (not 'fresh'!)."
+        },
+        {
+          "tipo": "opcion",
+          "enunciado": "What does 'schüchtern' mean?",
+          "opciones": [
+            "shy",
+            "sad",
+            "respectful",
+            "boring"
+          ],
+          "correcta": 0,
+          "explicacion": "schüchtern = shy."
+        },
+        {
+          "tipo": "opcion",
+          "enunciado": "What does 'faul' mean?",
+          "opciones": [
+            "foul",
+            "lazy",
+            "moody",
+            "energetic"
+          ],
+          "correcta": 1,
+          "explicacion": "faul = lazy."
+        },
+        {
+          "tipo": "opcion",
+          "enunciado": "Which adjective means 'selfish'?",
+          "opciones": [
+            "optimistisch",
+            "dynamisch",
+            "egoistisch",
+            "respektvoll"
+          ],
+          "correcta": 2,
+          "explicacion": "egoistisch = selfish."
+        },
+        {
+          "tipo": "opcion",
+          "enunciado": "Which intensifier means 'quite / fairly'?",
+          "opciones": [
+            "sehr",
+            "gar nicht",
+            "auch",
+            "ziemlich"
+          ],
+          "correcta": 3,
+          "explicacion": "sehr = very; gar nicht = not at all."
+        },
+        {
+          "tipo": "opcion",
+          "enunciado": "Which intensifier means 'not at all'?",
+          "opciones": [
+            "gar nicht",
+            "ziemlich",
+            "sehr",
+            "ein bisschen"
+          ],
+          "correcta": 0,
+          "explicacion": "Das finde ich gar nicht positiv."
+        },
+        {
+          "tipo": "opcion",
+          "enunciado": "Complete: Das ist ___ Schwester.",
+          "opciones": [
+            "mein",
+            "meine",
+            "meinen",
+            "meins"
+          ],
+          "correcta": 1,
+          "explicacion": "Schwester is feminine, so mein → meine."
+        },
+        {
+          "tipo": "opcion",
+          "enunciado": "Complete: Wie ist ___ bester Freund?",
+          "opciones": [
+            "deine",
+            "deinen",
+            "dein",
+            "du"
+          ],
+          "correcta": 2,
+          "explicacion": "Freund is masculine: dein."
+        },
+        {
+          "tipo": "opcion",
+          "enunciado": "Complete: Das sind ___ Eltern.",
+          "opciones": [
+            "mein",
+            "meinen",
+            "meiner",
+            "meine"
+          ],
+          "correcta": 3,
+          "explicacion": "Plural nouns take meine."
+        },
+        {
+          "tipo": "opcion",
+          "enunciado": "Nelli: 'Gute Freunde sind respektvoll. Das ist sehr positiv.' What intensifier is this?",
+          "opciones": [
+            "++ (very)",
+            "+ (quite)",
+            "− (not at all)",
+            "a bit"
+          ],
+          "correcta": 0,
+          "explicacion": "sehr = ++."
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "Gala thinks a good friend is dynamic and that this is quite positive.",
+          "correcta": true,
+          "explicacion": "'Für mich ist ein guter Freund dynamisch. Das ist ziemlich positiv.'"
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "Jorvin thinks being boring is very positive.",
+          "correcta": false,
+          "explicacion": "'Langweilig sein ist gar nicht positiv.'"
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "'Ein bisschen' is used to soften a negative opinion.",
+          "correcta": true,
+          "explicacion": "Er ist ein bisschen egoistisch = he is a bit selfish."
+        },
+        {
+          "tipo": "corta",
+          "enunciado": "Translate into English: Meine Schwester ist ziemlich lustig.",
+          "claves": [
+            "sister",
+            "quite",
+            "fairly",
+            "funny"
+          ],
+          "minimo": 3,
+          "modelo": "My sister is quite funny.",
+          "explicacion": "ziemlich = quite/fairly; lustig = funny."
+        },
+        {
+          "tipo": "corta",
+          "enunciado": "Name TWO positive personality adjectives in German.",
+          "claves": [
+            "freundlich",
+            "lustig",
+            "kreativ",
+            "intelligent",
+            "respektvoll",
+            "treu",
+            "dynamisch",
+            "optimistisch"
+          ],
+          "minimo": 2,
+          "modelo": "e.g. freundlich, lustig",
+          "explicacion": "Any two of: freundlich, lustig, kreativ, intelligent, respektvoll, treu, dynamisch, optimistisch."
+        }
+      ]
+    },
+    {
+      "id": "lieblingsfarbe",
+      "titulo": "2.3 · Was ist deine Lieblingsfarbe? (colours, hair and eyes)",
+      "resumen": [
+        "## Colours",
+        "weiß, orange, grün, schwarz, gelb, blau, braun, grau, violett (purple), rot.",
+        "",
+        "## Hair and eyes",
+        "Ich habe **kurze / lange / mittellange** Haare, **lockige** (curly) / **glatte** (straight) Haare, **blonde** Haare, **blaue** Augen. der **Bart** (beard), der **Schnurrbart** (moustache), **Sommersprossen** (freckles).",
+        "",
+        "## Adjective endings",
+        "Adjectives change before the noun: Meine Haare sind blau → Ich habe **blaue** Haare. German uses the plural **Haare**.",
+        "",
+        "## Describing a photo",
+        "**Wie sieht er/sie aus?** = What does he/she look like? Sie sieht ziemlich schüchtern **aus**.",
+        "",
+        "## Das doppelte Lottchen",
+        "Erich Kästner (1949). Twins Luise and Lotte meet at a holiday camp and swap places. Film: *The Parent Trap*."
+      ],
+      "notas": [
+        {
+          "seccion": "Farben",
+          "chips": {
+            "titulo": "Was ist deine Lieblingsfarbe?",
+            "items": [
+              "weiß = white",
+              "schwarz = black",
+              "rot = red",
+              "gelb = yellow",
+              "grün = green",
+              "blau = blue",
+              "braun = brown",
+              "grau = grey",
+              "violett = purple",
+              "orange = orange"
+            ]
+          }
+        },
+        {
+          "seccion": "Wie sieht er/sie aus?",
+          "tarjetas": [
+            {
+              "etiqueta": "💇 Haare",
+              "titulo": "Hair",
+              "puntos": [
+                "**kurz** short · **lang** long · **mittellang** medium-length",
+                "**lockig** curly · **glatt** straight · **blond**"
+              ]
+            },
+            {
+              "etiqueta": "👁️ Augen",
+              "titulo": "Eyes",
+              "puntos": [
+                "Ich habe **blaue / grüne / braune** Augen."
+              ]
+            },
+            {
+              "etiqueta": "🧔 Gesicht",
+              "titulo": "Face",
+              "puntos": [
+                "der **Bart** = beard",
+                "der **Schnurrbart** = moustache",
+                "**Sommersprossen** (pl) = freckles"
+              ]
+            }
+          ]
+        },
+        {
+          "seccion": "Grammatik: adjective endings",
+          "tarjetas": [
+            {
+              "etiqueta": "➡️ After the noun",
+              "titulo": "no ending",
+              "puntos": [
+                "Meine Haare sind **blau**."
+              ]
+            },
+            {
+              "etiqueta": "⬅️ Before the noun",
+              "titulo": "add an ending",
+              "puntos": [
+                "Ich habe **blaue** Haare.",
+                "Sie hat kurz**e** schwarz**e** Haare."
+              ]
+            },
+            {
+              "etiqueta": "⚠️ Haare",
+              "titulo": "plural!",
+              "puntos": [
+                "German usually says **die Haare** (plural) for hair."
+              ]
+            }
+          ]
+        },
+        {
+          "seccion": "Lesen: Das doppelte Lottchen (p.37)",
+          "tarjetas": [
+            {
+              "etiqueta": "👧👧 Twins",
+              "titulo": "Luise Palfy & Lotte Körner",
+              "puntos": [
+                "Both have **lockige blonde Haare** and are **nine**",
+                "Luise is **launisch** (moody); Lotte is **praktisch**",
+                "Birthday: **14th October**; born in **Linz**"
+              ]
+            },
+            {
+              "etiqueta": "🏠 Parents",
+              "titulo": "separated",
+              "puntos": [
+                "Lotte lives with her **mother in Munich** (München)",
+                "Luise lives with her **father in Vienna** (Wien)",
+                "After the camp they **swap places** (tauschen die Plätze)"
+              ]
+            },
+            {
+              "etiqueta": "📚 Kultur",
+              "titulo": "Erich Kästner, 1949",
+              "puntos": [
+                "Made into films; the famous recent one is *The Parent Trap*",
+                "beide = both · ihre Eltern = their parents"
+              ]
+            }
+          ]
+        }
+      ],
+      "tarjetas": [
+        {
+          "p": "violett",
+          "r": "purple"
+        },
+        {
+          "p": "grau",
+          "r": "grey"
+        },
+        {
+          "p": "die Lieblingsfarbe",
+          "r": "favourite colour"
+        },
+        {
+          "p": "lockig",
+          "r": "curly"
+        },
+        {
+          "p": "glatt",
+          "r": "straight"
+        },
+        {
+          "p": "mittellang",
+          "r": "medium-length"
+        },
+        {
+          "p": "der Schnurrbart",
+          "r": "moustache"
+        },
+        {
+          "p": "der Bart",
+          "r": "beard"
+        },
+        {
+          "p": "die Sommersprossen",
+          "r": "freckles"
+        },
+        {
+          "p": "Wie sieht er aus?",
+          "r": "What does he look like?"
+        },
+        {
+          "p": "Ich habe blaue Augen.",
+          "r": "I have blue eyes."
+        },
+        {
+          "p": "beide",
+          "r": "both"
+        }
+      ],
+      "preguntas": [
+        {
+          "tipo": "opcion",
+          "enunciado": "What colour is 'violett'?",
+          "opciones": [
+            "pink",
+            "purple",
+            "blue",
+            "orange"
+          ],
+          "correcta": 1,
+          "explicacion": "violett = purple."
+        },
+        {
+          "tipo": "opcion",
+          "enunciado": "How do you say 'grey' in German?",
+          "opciones": [
+            "grün",
+            "gelb",
+            "grau",
+            "braun"
+          ],
+          "correcta": 2,
+          "explicacion": "grau = grey; grün = green."
+        },
+        {
+          "tipo": "opcion",
+          "enunciado": "What does 'lockig' mean?",
+          "opciones": [
+            "long",
+            "straight",
+            "blond",
+            "curly"
+          ],
+          "correcta": 3,
+          "explicacion": "lockig = curly; glatt = straight."
+        },
+        {
+          "tipo": "opcion",
+          "enunciado": "What does 'glatt' mean?",
+          "opciones": [
+            "straight",
+            "short",
+            "curly",
+            "shiny"
+          ],
+          "correcta": 0,
+          "explicacion": "glatte Haare = straight hair."
+        },
+        {
+          "tipo": "opcion",
+          "enunciado": "What is 'der Schnurrbart'?",
+          "opciones": [
+            "beard",
+            "moustache",
+            "freckles",
+            "eyebrow"
+          ],
+          "correcta": 1,
+          "explicacion": "der Bart = beard; der Schnurrbart = moustache."
+        },
+        {
+          "tipo": "opcion",
+          "enunciado": "What are 'Sommersprossen'?",
+          "opciones": [
+            "summer clothes",
+            "sunglasses",
+            "freckles",
+            "dimples"
+          ],
+          "correcta": 2,
+          "explicacion": "Sommersprossen (pl) = freckles."
+        },
+        {
+          "tipo": "opcion",
+          "enunciado": "Which sentence is correct?",
+          "opciones": [
+            "Ich habe blau Haare.",
+            "Ich habe Haare blaue.",
+            "Ich bin blaue Haare.",
+            "Ich habe blaue Haare."
+          ],
+          "correcta": 3,
+          "explicacion": "Before the noun the adjective takes an ending: blaue Haare."
+        },
+        {
+          "tipo": "opcion",
+          "enunciado": "What does 'Wie sieht sie aus?' mean?",
+          "opciones": [
+            "What does she look like?",
+            "How old is she?",
+            "Where does she live?",
+            "What is she like as a person?"
+          ],
+          "correcta": 0,
+          "explicacion": "aussehen = to look (like)."
+        },
+        {
+          "tipo": "opcion",
+          "enunciado": "'Sie hat mittellange blaue Haare und blaue Augen.' What does she have?",
+          "opciones": [
+            "long blue hair and brown eyes",
+            "medium-length blue hair and blue eyes",
+            "short black hair and blue eyes",
+            "curly blond hair and red eyes"
+          ],
+          "correcta": 1,
+          "explicacion": "mittellang = medium-length."
+        },
+        {
+          "tipo": "opcion",
+          "enunciado": "In Das doppelte Lottchen, where does Lotte live with her mother?",
+          "opciones": [
+            "Vienna",
+            "Linz",
+            "Munich",
+            "Berlin"
+          ],
+          "correcta": 2,
+          "explicacion": "Lotte wohnt bei ihrer Mutter in München."
+        },
+        {
+          "tipo": "opcion",
+          "enunciado": "In Das doppelte Lottchen, what is Luise like?",
+          "opciones": [
+            "practical",
+            "shy",
+            "lazy",
+            "moody"
+          ],
+          "correcta": 3,
+          "explicacion": "Luise ist launisch; Lotte ist praktisch."
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "Luise and Lotte both have their birthday on 14th October.",
+          "correcta": true,
+          "explicacion": "'Luise und Lotte haben beide am vierzehnten Oktober Geburtstag.'"
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "Luise and Lotte are cousins.",
+          "correcta": false,
+          "explicacion": "They are twins (Zwillinge), separated as babies."
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "After the camp, the girls swap phone numbers.",
+          "correcta": false,
+          "explicacion": "They swap places (tauschen die Plätze)."
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "Erich Kästner wrote Das doppelte Lottchen in 1949.",
+          "correcta": true,
+          "explicacion": "It was later filmed as The Parent Trap."
+        },
+        {
+          "tipo": "corta",
+          "enunciado": "Translate into German: I have short black hair.",
+          "pista": "Ich habe … … Haare.",
+          "claves": [
+            "kurze",
+            "schwarze",
+            "haare"
+          ],
+          "minimo": 3,
+          "modelo": "Ich habe kurze schwarze Haare.",
+          "explicacion": "Both adjectives take -e before the plural noun Haare."
+        },
+        {
+          "tipo": "corta",
+          "enunciado": "Das doppelte Lottchen: give TWO details about what Luise and Lotte look like or how old they are.",
+          "claves": [
+            "lockig",
+            "curly",
+            "blond",
+            "neun",
+            "nine",
+            "9"
+          ],
+          "minimo": 2,
+          "modelo": "They have curly blond hair and are nine years old.",
+          "explicacion": "Beide haben lockige blonde Haare und sind neun Jahre alt."
+        }
+      ]
+    },
+    {
+      "id": "alles-bunt",
+      "titulo": "2.4 · Alles bunt! (body parts, und/aber/oder, build)",
+      "resumen": [
+        "## Der Körper",
+        "der Kopf, der Arm, der Bauch (stomach), der Ellenbogen (elbow), der Fuß, der Rücken (back) · die Hand, die Nase, die Schulter · das Gesicht (face), das Bein (leg), das Knie · die Ohren (pl, ears).",
+        "",
+        "## Build",
+        "groß (big, tall), klein (small), schlank (thin), muskulös, pummelig (chubby), gut aussehend (good-looking).",
+        "",
+        "## Conjunctions",
+        "**und** (and) adds information · **aber** (but) contrasts · **oder** (or) gives alternatives. vielleicht = perhaps.",
+        "",
+        "## sein / ihr",
+        "To say 'his' use **sein(e)**; 'her' use **ihr(e)** – same endings as mein(e).",
+        "",
+        "## Kultur",
+        "**Holi** is an Indian festival of colours in early spring, now very popular in Germany."
+      ],
+      "notas": [
+        {
+          "seccion": "Der Körper",
+          "tarjetas": [
+            {
+              "etiqueta": "🔵 der",
+              "titulo": "masculine",
+              "puntos": [
+                "der **Kopf** head · der **Arm** arm · der **Bauch** stomach",
+                "der **Ellenbogen** elbow · der **Fuß** foot · der **Rücken** back"
+              ]
+            },
+            {
+              "etiqueta": "🔴 die",
+              "titulo": "feminine",
+              "puntos": [
+                "die **Hand** hand · die **Nase** nose · die **Schulter** shoulder"
+              ]
+            },
+            {
+              "etiqueta": "🟢 das",
+              "titulo": "neuter",
+              "puntos": [
+                "das **Gesicht** face · das **Bein** leg · das **Knie** knee"
+              ]
+            },
+            {
+              "etiqueta": "👂 Plural",
+              "titulo": "die Ohren",
+              "puntos": [
+                "die **Ohren** = ears"
+              ]
+            }
+          ]
+        },
+        {
+          "seccion": "Wie sieht er/sie aus? (build)",
+          "chips": {
+            "titulo": "Er/Sie ist…",
+            "items": [
+              "groß = big, tall",
+              "klein = small",
+              "schlank = thin",
+              "muskulös = muscular",
+              "pummelig = chubby",
+              "gut aussehend = good-looking"
+            ]
+          }
+        },
+        {
+          "seccion": "Grammatik: und, aber, oder",
+          "tarjetas": [
+            {
+              "etiqueta": "➕ und",
+              "titulo": "and – adds information",
+              "puntos": [
+                "Sie ist klein **und** schlank."
+              ]
+            },
+            {
+              "etiqueta": "↔️ aber",
+              "titulo": "but – contrasts",
+              "puntos": [
+                "Er ist groß **aber** nicht pummelig."
+              ]
+            },
+            {
+              "etiqueta": "🔀 oder",
+              "titulo": "or – alternatives",
+              "puntos": [
+                "Seine Augen sind blau **oder** vielleicht grau."
+              ]
+            }
+          ]
+        },
+        {
+          "seccion": "Lesen: Ich kann meine Freunde nicht finden! (p.39)",
+          "tarjetas": [
+            {
+              "etiqueta": "🧍 Marko",
+              "titulo": "ziemlich klein und muskulös",
+              "puntos": [
+                "Sein Gesicht ist **rot und gelb**."
+              ]
+            },
+            {
+              "etiqueta": "🧍‍♀️ Laura",
+              "titulo": "schlank",
+              "puntos": [
+                "Ihr Gesicht ist **blau**."
+              ]
+            },
+            {
+              "etiqueta": "🧍 Ender",
+              "titulo": "groß aber nicht pummelig",
+              "puntos": [
+                "Sein Rücken ist **orange**."
+              ]
+            },
+            {
+              "etiqueta": "🧍‍♀️ Audrey",
+              "titulo": "Sommersprossen, gut aussehend",
+              "puntos": [
+                "Ihr Gesicht ist violett und gelb und orange, oder vielleicht blau… Hilfe!"
+              ]
+            }
+          ]
+        },
+        {
+          "seccion": "Strategie & Kultur",
+          "tarjetas": [
+            {
+              "etiqueta": "🧠 Memorising",
+              "titulo": "vocabulary",
+              "puntos": [
+                "Sort words into categories (positive / negative)",
+                "Draw the word; link it to a word you know: **Rucksack → der Rücken**",
+                "Cover up and test yourself"
+              ]
+            },
+            {
+              "etiqueta": "🎨 Holi",
+              "titulo": "festival of colours",
+              "puntos": [
+                "An **Indian** festival, very popular in Germany",
+                "Takes place in **early spring**"
+              ]
+            }
+          ]
+        }
+      ],
+      "tarjetas": [
+        {
+          "p": "der Bauch",
+          "r": "stomach"
+        },
+        {
+          "p": "der Rücken",
+          "r": "back"
+        },
+        {
+          "p": "der Ellenbogen",
+          "r": "elbow"
+        },
+        {
+          "p": "das Gesicht",
+          "r": "face"
+        },
+        {
+          "p": "das Bein",
+          "r": "leg"
+        },
+        {
+          "p": "das Knie",
+          "r": "knee"
+        },
+        {
+          "p": "die Schulter",
+          "r": "shoulder"
+        },
+        {
+          "p": "die Ohren",
+          "r": "ears"
+        },
+        {
+          "p": "pummelig",
+          "r": "chubby"
+        },
+        {
+          "p": "schlank",
+          "r": "thin, slim"
+        },
+        {
+          "p": "gut aussehend",
+          "r": "good-looking"
+        },
+        {
+          "p": "aber",
+          "r": "but"
+        },
+        {
+          "p": "vielleicht",
+          "r": "perhaps"
+        }
+      ],
+      "preguntas": [
+        {
+          "tipo": "opcion",
+          "enunciado": "What is 'der Bauch'?",
+          "opciones": [
+            "stomach",
+            "back",
+            "elbow",
+            "head"
+          ],
+          "correcta": 0,
+          "explicacion": "der Bauch = stomach; der Rücken = back."
+        },
+        {
+          "tipo": "opcion",
+          "enunciado": "What is 'der Rücken'?",
+          "opciones": [
+            "knee",
+            "back",
+            "shoulder",
+            "stomach"
+          ],
+          "correcta": 1,
+          "explicacion": "Tip: Rucksack → der Rücken (back)."
+        },
+        {
+          "tipo": "opcion",
+          "enunciado": "What is 'das Gesicht'?",
+          "opciones": [
+            "neck",
+            "nose",
+            "face",
+            "hand"
+          ],
+          "correcta": 2,
+          "explicacion": "das Gesicht = face."
+        },
+        {
+          "tipo": "opcion",
+          "enunciado": "What is 'das Bein'?",
+          "opciones": [
+            "bone",
+            "arm",
+            "foot",
+            "leg"
+          ],
+          "correcta": 3,
+          "explicacion": "das Bein = leg; der Fuß = foot."
+        },
+        {
+          "tipo": "opcion",
+          "enunciado": "What is 'der Ellenbogen'?",
+          "opciones": [
+            "elbow",
+            "knee",
+            "shoulder",
+            "wrist"
+          ],
+          "correcta": 0,
+          "explicacion": "der Ellenbogen = elbow."
+        },
+        {
+          "tipo": "opcion",
+          "enunciado": "Which is the correct article: ___ Hand?",
+          "opciones": [
+            "der",
+            "die",
+            "das",
+            "den"
+          ],
+          "correcta": 1,
+          "explicacion": "die Hand (feminine)."
+        },
+        {
+          "tipo": "opcion",
+          "enunciado": "Which is the correct article: ___ Knie?",
+          "opciones": [
+            "der",
+            "die",
+            "das",
+            "den"
+          ],
+          "correcta": 2,
+          "explicacion": "das Knie (neuter)."
+        },
+        {
+          "tipo": "opcion",
+          "enunciado": "What does 'pummelig' mean?",
+          "opciones": [
+            "muscular",
+            "thin",
+            "small",
+            "chubby"
+          ],
+          "correcta": 3,
+          "explicacion": "pummelig = chubby; schlank = thin."
+        },
+        {
+          "tipo": "opcion",
+          "enunciado": "What does 'gut aussehend' mean?",
+          "opciones": [
+            "good-looking",
+            "well-behaved",
+            "looking out",
+            "good at sport"
+          ],
+          "correcta": 0,
+          "explicacion": "gut aussehend = good-looking."
+        },
+        {
+          "tipo": "opcion",
+          "enunciado": "Complete: Er ist groß ___ nicht pummelig.",
+          "opciones": [
+            "oder",
+            "aber",
+            "und",
+            "sehr"
+          ],
+          "correcta": 1,
+          "explicacion": "aber (but) shows a contrast."
+        },
+        {
+          "tipo": "opcion",
+          "enunciado": "Complete: Seine Augen sind blau ___ vielleicht grau.",
+          "opciones": [
+            "aber",
+            "und",
+            "oder",
+            "sehr"
+          ],
+          "correcta": 2,
+          "explicacion": "oder (or) offers an alternative."
+        },
+        {
+          "tipo": "opcion",
+          "enunciado": "In the text, who is 'ziemlich klein und muskulös'?",
+          "opciones": [
+            "Ender",
+            "Laura",
+            "Audrey",
+            "Marko"
+          ],
+          "correcta": 3,
+          "explicacion": "Marko is quite small and muscular; his face is red and yellow."
+        },
+        {
+          "tipo": "opcion",
+          "enunciado": "In the text, whose back (Rücken) is orange?",
+          "opciones": [
+            "Ender's",
+            "Marko's",
+            "Laura's",
+            "Audrey's"
+          ],
+          "correcta": 0,
+          "explicacion": "'Wo ist Ender? … Sein Rücken ist orange.'"
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "Laura is slim and her face is blue.",
+          "correcta": true,
+          "explicacion": "'Sie ist schlank und ihr Gesicht ist blau.'"
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "Holi is a German festival of colours that takes place in autumn.",
+          "correcta": false,
+          "explicacion": "Holi is an Indian festival in early spring, popular in Germany."
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "To say 'his' in German you use sein(e), and for 'her' you use ihr(e).",
+          "correcta": true,
+          "explicacion": "They work exactly like mein(e) and dein(e)."
+        },
+        {
+          "tipo": "corta",
+          "enunciado": "Translate into German: She is small and thin.",
+          "claves": [
+            "klein",
+            "schlank"
+          ],
+          "minimo": 2,
+          "modelo": "Sie ist klein und schlank.",
+          "explicacion": "klein = small, schlank = thin."
+        },
+        {
+          "tipo": "corta",
+          "enunciado": "What do und, aber and oder mean in English? Give at least TWO.",
+          "claves": [
+            "and",
+            "but",
+            "or"
+          ],
+          "minimo": 2,
+          "modelo": "und = and, aber = but, oder = or",
+          "explicacion": "Conjunctions link ideas into longer sentences."
+        }
+      ]
+    },
+    {
+      "id": "lieblingstiere",
+      "titulo": "2.5 · Was sind deine Lieblingstiere? (pets, plurals)",
+      "resumen": [
+        "## Haustiere (pets)",
+        "der Hund, der Fisch, der Kanarienvogel (canary), der Vogel · die Katze, die Schlange (snake) · das Kaninchen (rabbit), das Meerschweinchen (guinea pig), das Pferd (horse).",
+        "",
+        "## Hast du ein Haustier?",
+        "Ja, ich habe **einen** Hund / **eine** Katze / **ein** Pferd. · Nein, ich habe **kein** Haustier.",
+        "",
+        "## Plurals",
+        "Add -e, -er, -n, -en or -nen; some add an umlaut; some don't change. Dictionaries show it in brackets: der Hund(e) → Hunde, die Katze(n) → Katzen, der Vogel(¨) → Vögel. Borrowed words add -s: das Video → Videos. -chen words don't change: Meerschweinchen, Mädchen.",
+        "",
+        "## Ich mag…",
+        "Ich mag Pandas (I like). Ich mag Ratten **nicht** (I don't like). Vögel mag ich **gar nicht**.",
+        "",
+        "## Kultur",
+        "Mozart (Austrian composer, 600+ works) had a pet **starling**. E.T.A. Hoffmann (The Nutcracker) loved his tomcat **Kater Murr**."
+      ],
+      "notas": [
+        {
+          "seccion": "Haustiere",
+          "tarjetas": [
+            {
+              "etiqueta": "🔵 der",
+              "titulo": "einen…",
+              "puntos": [
+                "der **Hund** dog · der **Fisch** fish",
+                "der **Kanarienvogel** canary · der **Vogel** bird"
+              ]
+            },
+            {
+              "etiqueta": "🔴 die",
+              "titulo": "eine…",
+              "puntos": [
+                "die **Katze** cat · die **Schlange** snake"
+              ]
+            },
+            {
+              "etiqueta": "🟢 das",
+              "titulo": "ein…",
+              "puntos": [
+                "das **Kaninchen** rabbit · das **Pferd** horse",
+                "das **Meerschweinchen** guinea pig"
+              ]
+            },
+            {
+              "etiqueta": "🙅 None",
+              "titulo": "kein Haustier",
+              "puntos": [
+                "Nein, ich habe **kein** Haustier."
+              ]
+            }
+          ]
+        },
+        {
+          "seccion": "Grammatik: plural nouns",
+          "tarjetas": [
+            {
+              "etiqueta": "➕ -n / -en / -nen",
+              "titulo": "",
+              "puntos": [
+                "Schwester → Schwester**n**",
+                "Katze → Katze**n** · Lehrerin → Lehrerin**nen**"
+              ]
+            },
+            {
+              "etiqueta": "➕ -e",
+              "titulo": "",
+              "puntos": [
+                "Hund → Hund**e** · Krokodil → Krokodil**e**",
+                "With umlaut: Maus → M**ä**us**e** · Hand → H**ä**nd**e**"
+              ]
+            },
+            {
+              "etiqueta": "➕ -er / umlaut",
+              "titulo": "",
+              "puntos": [
+                "Mann → M**ä**nn**er**",
+                "Bruder → Br**ü**der · Vogel → V**ö**gel"
+              ]
+            },
+            {
+              "etiqueta": "= / -s",
+              "titulo": "no change or -s",
+              "puntos": [
+                "Meerschweinchen, Mädchen, Kaninchen (-chen)",
+                "Video → Video**s** · Panda → Panda**s**"
+              ]
+            }
+          ]
+        },
+        {
+          "seccion": "Lesen: forum (p.41)",
+          "tarjetas": [
+            {
+              "etiqueta": "🦒 Elias",
+              "titulo": "Giraffen und Elefanten",
+              "puntos": [
+                "Giraffen sind so **schlank und elegant**"
+              ]
+            },
+            {
+              "etiqueta": "🐬 Rita",
+              "titulo": "Walrosse und Delfine",
+              "puntos": [
+                "Delfine sind **sehr intelligent**"
+              ]
+            },
+            {
+              "etiqueta": "🐺 Bella",
+              "titulo": "Wölfe, Bären, Elefanten",
+              "puntos": [
+                "Sie mag **auch Pinguine**"
+              ]
+            },
+            {
+              "etiqueta": "🐫 Kassim",
+              "titulo": "Kamele und Orang-Utans",
+              "puntos": [
+                "Seehunde und Eisbären sind cool",
+                "Aber **Vögel mag ich gar nicht**"
+              ]
+            }
+          ]
+        },
+        {
+          "seccion": "Kultur & Aussprache",
+          "tarjetas": [
+            {
+              "etiqueta": "🎼 Mozart",
+              "titulo": "Austrian composer",
+              "puntos": [
+                "Wrote more than **600** works",
+                "Had a pet **starling** that sang one of his melodies"
+              ]
+            },
+            {
+              "etiqueta": "🐈 E.T.A. Hoffmann",
+              "titulo": "The Nutcracker, The Sandman",
+              "puntos": [
+                "Loved his tomcat **Kater Murr** – a whole book about him!"
+              ]
+            },
+            {
+              "etiqueta": "🗣️ -lich, -ig, -isch",
+              "titulo": "Aussprache",
+              "puntos": [
+                "-lich: soft 'ch' (not like 'church'): freund**lich**",
+                "-isch sounds like 'ish': launi**sch**, prakti**sch**",
+                "lust**ig**, langweil**ig**, pummel**ig**"
+              ]
+            }
+          ]
+        }
+      ],
+      "tarjetas": [
+        {
+          "p": "das Haustier",
+          "r": "pet"
+        },
+        {
+          "p": "das Kaninchen",
+          "r": "rabbit"
+        },
+        {
+          "p": "das Meerschweinchen",
+          "r": "guinea pig"
+        },
+        {
+          "p": "der Kanarienvogel",
+          "r": "canary"
+        },
+        {
+          "p": "die Schlange",
+          "r": "snake"
+        },
+        {
+          "p": "das Pferd",
+          "r": "horse"
+        },
+        {
+          "p": "Hast du ein Haustier?",
+          "r": "Do you have a pet?"
+        },
+        {
+          "p": "Ich habe kein Haustier.",
+          "r": "I don't have a pet."
+        },
+        {
+          "p": "Plural of der Vogel",
+          "r": "die Vögel"
+        },
+        {
+          "p": "Plural of die Maus",
+          "r": "die Mäuse"
+        },
+        {
+          "p": "Ich mag … (gar) nicht",
+          "r": "I don't like … (at all)"
+        },
+        {
+          "p": "die Lieblingstiere",
+          "r": "favourite animals"
+        }
+      ],
+      "preguntas": [
+        {
+          "tipo": "opcion",
+          "enunciado": "What is 'das Meerschweinchen'?",
+          "opciones": [
+            "hamster",
+            "guinea pig",
+            "rabbit",
+            "sea pig"
+          ],
+          "correcta": 1,
+          "explicacion": "das Meerschweinchen = guinea pig."
+        },
+        {
+          "tipo": "opcion",
+          "enunciado": "What is 'das Kaninchen'?",
+          "opciones": [
+            "canary",
+            "guinea pig",
+            "rabbit",
+            "kitten"
+          ],
+          "correcta": 2,
+          "explicacion": "das Kaninchen = rabbit; der Kanarienvogel = canary."
+        },
+        {
+          "tipo": "opcion",
+          "enunciado": "What is 'die Schlange'?",
+          "opciones": [
+            "fish",
+            "slug",
+            "cat",
+            "snake"
+          ],
+          "correcta": 3,
+          "explicacion": "die Schlange = snake."
+        },
+        {
+          "tipo": "opcion",
+          "enunciado": "Complete: Ich habe ___ Hund.",
+          "opciones": [
+            "einen",
+            "ein",
+            "eine",
+            "einer"
+          ],
+          "correcta": 0,
+          "explicacion": "Hund is masculine: einen after haben."
+        },
+        {
+          "tipo": "opcion",
+          "enunciado": "Complete: Ich habe ___ Pferd.",
+          "opciones": [
+            "einen",
+            "ein",
+            "eine",
+            "einem"
+          ],
+          "correcta": 1,
+          "explicacion": "Pferd is neuter: ein doesn't change."
+        },
+        {
+          "tipo": "opcion",
+          "enunciado": "What is the plural of 'der Vogel'?",
+          "opciones": [
+            "die Vogels",
+            "die Vogeln",
+            "die Vögel",
+            "die Vögeln"
+          ],
+          "correcta": 2,
+          "explicacion": "Vogel only gains an umlaut: Vögel."
+        },
+        {
+          "tipo": "opcion",
+          "enunciado": "What is the plural of 'die Katze'?",
+          "opciones": [
+            "die Katze",
+            "die Katzes",
+            "die Kätze",
+            "die Katzen"
+          ],
+          "correcta": 3,
+          "explicacion": "Dictionary: die Katze(n) → Katzen."
+        },
+        {
+          "tipo": "opcion",
+          "enunciado": "What is the plural of 'die Maus'?",
+          "opciones": [
+            "die Mäuse",
+            "die Mausen",
+            "die Maus",
+            "die Mauses"
+          ],
+          "correcta": 0,
+          "explicacion": "Words that add -e often gain an umlaut too: Mäuse."
+        },
+        {
+          "tipo": "opcion",
+          "enunciado": "What is the plural of 'das Meerschweinchen'?",
+          "opciones": [
+            "die Meerschweinchens",
+            "die Meerschweinchen",
+            "die Meerschweinchen-e",
+            "die Meerschweinchenen"
+          ],
+          "correcta": 1,
+          "explicacion": "Neuter nouns ending in -chen don't change."
+        },
+        {
+          "tipo": "opcion",
+          "enunciado": "How do borrowed words like 'das Video' usually form the plural?",
+          "opciones": [
+            "They add -en: Videoen",
+            "They add an umlaut",
+            "They add -s: Videos",
+            "They never change"
+          ],
+          "correcta": 2,
+          "explicacion": "As in English: Video → Videos."
+        },
+        {
+          "tipo": "opcion",
+          "enunciado": "What is the plural of 'der Mann'?",
+          "opciones": [
+            "die Manns",
+            "die Mannen",
+            "die Manner",
+            "die Männer"
+          ],
+          "correcta": 3,
+          "explicacion": "Mann gains -er and an umlaut: Männer."
+        },
+        {
+          "tipo": "opcion",
+          "enunciado": "In the forum, who thinks dolphins are very intelligent?",
+          "opciones": [
+            "Rita",
+            "Elias",
+            "Bella",
+            "Kassim"
+          ],
+          "correcta": 0,
+          "explicacion": "Rita: 'Delfine sind sehr intelligent!'"
+        },
+        {
+          "tipo": "opcion",
+          "enunciado": "In the forum, which animals does Kassim not like at all?",
+          "opciones": [
+            "camels",
+            "birds",
+            "seals",
+            "polar bears"
+          ],
+          "correcta": 1,
+          "explicacion": "'Aber Vögel mag ich gar nicht.'"
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "Mozart had a pet starling that could sing one of his melodies.",
+          "correcta": true,
+          "explicacion": "Mozart was a famous Austrian composer with more than 600 works."
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "E.T.A. Hoffmann wrote a whole book about his dog.",
+          "correcta": false,
+          "explicacion": "He devoted a book to his tomcat, Kater Murr."
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "The ending -isch is pronounced like 'ish'.",
+          "correcta": true,
+          "explicacion": "launisch, praktisch, optimistisch."
+        },
+        {
+          "tipo": "corta",
+          "enunciado": "Translate into German: I have three cats and four dogs.",
+          "pista": "Use the plurals of Katze and Hund.",
+          "claves": [
+            "drei katzen",
+            "vier hunde"
+          ],
+          "minimo": 2,
+          "modelo": "Ich habe drei Katzen und vier Hunde.",
+          "explicacion": "Katze → Katzen, Hund → Hunde."
+        },
+        {
+          "tipo": "corta",
+          "enunciado": "Say in German: I like pandas, but I don't like rats.",
+          "claves": [
+            "ich mag pandas",
+            "ratten nicht",
+            "mag keine ratten"
+          ],
+          "minimo": 2,
+          "modelo": "Ich mag Pandas, aber ich mag Ratten nicht.",
+          "explicacion": "nicht goes at the end: Ich mag Ratten nicht."
+        }
+      ]
+    },
+    {
+      "id": "kultur-sprachlabor-2",
+      "titulo": "Unit 2 · Kultur & Sprachlabor (Funke, Janosch, mein/dein/sein/ihr, haben)",
+      "resumen": [
+        "## Cornelia Funke",
+        "World-famous author of children's and youth books. Breakthrough in **2002** with *Herr der Diebe* (The Thief Lord), then *Drachenreiter* and the *Tintenwelt* trilogy (Tintenherz, Tintenblut, Tintentod). Lives with her family in **Malibu, California**.",
+        "",
+        "## Janosch",
+        "Children's illustrator and author; real name **Horst Eckert**, born 11th March 1931. Characters: Little Bear, Little Tiger and the **Tigerente** (tiger duck).",
+        "",
+        "## Possessive adjectives",
+        "Same endings as ein/kein: **mein / meine**, **dein / deine**, **sein / seine** (his), **ihr / ihre** (her). Feminine and plural add **-e**.",
+        "",
+        "## haben + accusative",
+        "Masculine: Ich habe **einen** Bruder. Feminine, neuter, plural: no change – eine Schwester, ein Haustier, keine Geschwister."
+      ],
+      "notas": [
+        {
+          "seccion": "Kultur: Deutsche Kinder- und Jugendliteratur",
+          "tarjetas": [
+            {
+              "etiqueta": "🐉 Cornelia Funke",
+              "titulo": "Autorin",
+              "puntos": [
+                "Breakthrough in **2002**: *Herr der Diebe* (The Thief Lord)",
+                "Then *Drachenreiter* and the **Tintenwelt** trilogy: Tintenherz, Tintenblut, Tintentod",
+                "Lives **with her family** in Malibu, Kalifornien"
+              ]
+            },
+            {
+              "etiqueta": "🐯 Janosch",
+              "titulo": "Illustrator & author",
+              "puntos": [
+                "Real name **Horst Eckert**, born **11th March 1931**",
+                "Little Bear, Little Tiger, the **Tigerente**",
+                "His characters even appear on an aeroplane!"
+              ]
+            },
+            {
+              "etiqueta": "🦆 Die Tigerente",
+              "titulo": "the 'tiger duck'",
+              "puntos": [
+                "Ich bin **vierzig** Jahre alt",
+                "Ich habe am **15. März** Geburtstag",
+                "The Tiger's toy in *Oh, wie schön ist Panama*"
+              ]
+            },
+            {
+              "etiqueta": "🐅 Der kleine Tiger",
+              "titulo": "",
+              "puntos": [
+                "Ich wohne mit meinem Freund **Bär** in einem **Haus**."
+              ]
+            }
+          ]
+        },
+        {
+          "seccion": "Sprachlabor: possessive adjectives",
+          "tarjetas": [
+            {
+              "etiqueta": "🙋 my / your",
+              "titulo": "mein · dein",
+              "puntos": [
+                "m/n: **mein**, **dein**",
+                "f/pl: **meine**, **deine**"
+              ]
+            },
+            {
+              "etiqueta": "👦 his",
+              "titulo": "sein",
+              "puntos": [
+                "m/n: **sein** · f/pl: **seine**",
+                "**Seine** Lieblingsband ist Pur. **Sein** Lieblingssport ist Tennis."
+              ]
+            },
+            {
+              "etiqueta": "👧 her",
+              "titulo": "ihr",
+              "puntos": [
+                "m/n: **ihr** · f/pl: **ihre**",
+                "**Ihre** Lieblingsfarbe ist weiß."
+              ]
+            }
+          ]
+        },
+        {
+          "seccion": "Sprachlabor: haben",
+          "tarjetas": [
+            {
+              "etiqueta": "🎯 Subject & object",
+              "titulo": "Ich habe einen Bruder.",
+              "puntos": [
+                "'I' = subject (does the having)",
+                "'brother' = **direct object** (what the subject has)"
+              ]
+            },
+            {
+              "etiqueta": "♂️ einen",
+              "titulo": "masculine only",
+              "puntos": [
+                "Gustav hat **einen** Gorilla. Dante hat **einen** Delfin."
+              ]
+            },
+            {
+              "etiqueta": "♀️ / ⚪ no change",
+              "titulo": "eine / ein",
+              "puntos": [
+                "Gina hat **eine** Giraffe. Tanja hat **eine** Tarantel.",
+                "Karla hat **ein** Känguru. Konrad hat **ein** Krokodil."
+              ]
+            }
+          ]
+        }
+      ],
+      "tarjetas": [
+        {
+          "p": "Herr der Diebe",
+          "r": "The Thief Lord (Cornelia Funke, 2002)"
+        },
+        {
+          "p": "Where does Cornelia Funke live?",
+          "r": "Malibu, California (with her family)"
+        },
+        {
+          "p": "Janosch's real name",
+          "r": "Horst Eckert"
+        },
+        {
+          "p": "die Tigerente",
+          "r": "the 'tiger duck' (Janosch)"
+        },
+        {
+          "p": "sein / seine",
+          "r": "his"
+        },
+        {
+          "p": "ihr / ihre",
+          "r": "her"
+        },
+        {
+          "p": "mein → meine when…",
+          "r": "the noun is feminine or plural"
+        },
+        {
+          "p": "Gustav: Gorilla (m)",
+          "r": "Gustav hat einen Gorilla."
+        },
+        {
+          "p": "Wann hast du Geburtstag?",
+          "r": "When is your birthday?"
+        },
+        {
+          "p": "Was ist dein Lieblingsinstrument?",
+          "r": "What is your favourite instrument?"
+        }
+      ],
+      "preguntas": [
+        {
+          "tipo": "opcion",
+          "enunciado": "When did Cornelia Funke have her international breakthrough?",
+          "opciones": [
+            "1949, with Das doppelte Lottchen",
+            "2002, with Tintenherz",
+            "2002, with Herr der Diebe",
+            "1931, with Drachenreiter"
+          ],
+          "correcta": 2,
+          "explicacion": "Der internationale Durchbruch kam im Jahr 2002 mit Herr der Diebe (The Thief Lord)."
+        },
+        {
+          "tipo": "opcion",
+          "enunciado": "Which books form Funke's Tintenwelt (Ink World) trilogy?",
+          "opciones": [
+            "Drachenreiter, Tintenherz, Herr der Diebe",
+            "Tintenherz, Drachenreiter, Tintenblut",
+            "Herr der Diebe, Tintenblut, Tintentod",
+            "Tintenherz, Tintenblut, Tintentod"
+          ],
+          "correcta": 3,
+          "explicacion": "Tintenwelt = Tintenherz, Tintenblut, Tintentod."
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "Cornelia Funke lives on her own in California.",
+          "correcta": false,
+          "explicacion": "She lives with her family (mit ihrer Familie) in Malibu."
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "Funke's Ink World trilogy came after The Thief Lord.",
+          "correcta": true,
+          "explicacion": "'Dann kam Drachenreiter und die Tintenwelt Trilogie.'"
+        },
+        {
+          "tipo": "opcion",
+          "enunciado": "What is Janosch's real name?",
+          "opciones": [
+            "Horst Eckert",
+            "Erich Kästner",
+            "Jacob Grimm",
+            "Horst Janosch"
+          ],
+          "correcta": 0,
+          "explicacion": "Janosch is the pen name of Horst Eckert, born 11th March 1931."
+        },
+        {
+          "tipo": "opcion",
+          "enunciado": "How old is the Tigerente?",
+          "opciones": [
+            "fourteen",
+            "forty",
+            "four",
+            "fifteen"
+          ],
+          "correcta": 1,
+          "explicacion": "'Ich bin vierzig Jahre alt.'"
+        },
+        {
+          "tipo": "opcion",
+          "enunciado": "Where does the little tiger live?",
+          "opciones": [
+            "in a zoo with his friend Duck",
+            "in Panama with Bear",
+            "in a house with his friend Bear",
+            "in a forest on his own"
+          ],
+          "correcta": 2,
+          "explicacion": "'Ich wohne mit meinem Freund Bär in einem Haus.'"
+        },
+        {
+          "tipo": "opcion",
+          "enunciado": "Complete with the word for 'his': ___ Lieblingsstadt (f) ist Hamburg.",
+          "opciones": [
+            "Sein",
+            "Ihr",
+            "Meinen",
+            "Seine"
+          ],
+          "correcta": 3,
+          "explicacion": "Feminine noun → seine."
+        },
+        {
+          "tipo": "opcion",
+          "enunciado": "Complete with the word for 'his': ___ Lieblingssport (m) ist Tennis.",
+          "opciones": [
+            "Sein",
+            "Seine",
+            "Seinen",
+            "Ihre"
+          ],
+          "correcta": 0,
+          "explicacion": "Masculine noun → sein."
+        },
+        {
+          "tipo": "opcion",
+          "enunciado": "Complete with the word for 'her': ___ Lieblingsfarbe ist weiß.",
+          "opciones": [
+            "Ihr",
+            "Ihre",
+            "Seine",
+            "Sein"
+          ],
+          "correcta": 1,
+          "explicacion": "Farbe is feminine; 'her' = ihre."
+        },
+        {
+          "tipo": "opcion",
+          "enunciado": "Complete: Wie heißt ___ Mutter? (your)",
+          "opciones": [
+            "dein",
+            "deinen",
+            "deine",
+            "du"
+          ],
+          "correcta": 2,
+          "explicacion": "Mutter is feminine → deine."
+        },
+        {
+          "tipo": "opcion",
+          "enunciado": "Complete: Gustav hat ___ Gorilla (m).",
+          "opciones": [
+            "ein",
+            "eine",
+            "keine",
+            "einen"
+          ],
+          "correcta": 3,
+          "explicacion": "Masculine direct object → einen."
+        },
+        {
+          "tipo": "opcion",
+          "enunciado": "Complete: Karla hat ___ Känguru (n).",
+          "opciones": [
+            "ein",
+            "einen",
+            "eine",
+            "einer"
+          ],
+          "correcta": 0,
+          "explicacion": "Neuter → ein (no change)."
+        },
+        {
+          "tipo": "opcion",
+          "enunciado": "'Ich heiße Aschenputtel und ich habe eine…'",
+          "opciones": [
+            "Schloss.",
+            "Stiefmutter.",
+            "Bruder.",
+            "Ferrari."
+          ],
+          "correcta": 1,
+          "explicacion": "Cinderella has a stepmother."
+        },
+        {
+          "tipo": "opcion",
+          "enunciado": "'Ich heiße Gretel und ich habe…'",
+          "opciones": [
+            "eine Oma.",
+            "ein Schloss.",
+            "einen Bruder.",
+            "eine Stiefmutter."
+          ],
+          "correcta": 2,
+          "explicacion": "Gretel's brother is Hänsel."
+        },
+        {
+          "tipo": "corta",
+          "enunciado": "Put the words in order: 'deine ist Was Lieblingsfarbe?'",
+          "pista": "Start with the question word.",
+          "claves": [
+            "was ist deine lieblingsfarbe"
+          ],
+          "modelo": "Was ist deine Lieblingsfarbe?",
+          "explicacion": "The question word comes first, then the verb."
+        },
+        {
+          "tipo": "corta",
+          "enunciado": "Write in German: His favourite animals are penguins.",
+          "pista": "Seine …",
+          "claves": [
+            "seine lieblingstiere sind pinguine"
+          ],
+          "modelo": "Seine Lieblingstiere sind Pinguine.",
+          "explicacion": "Plural noun → seine; sind because Lieblingstiere is plural."
+        }
+      ]
+    },
+    {
+      "id": "wiederholung-unit-2",
+      "titulo": "Unit 2 · Review texts (Was kann ich schon? & Vorankommen!)",
+      "resumen": [
+        "## Lara Lessmann",
+        "Best friend; birthday 10th February; lives in Berlin; long blond hair, brown eyes; very friendly and creative; slim but muscular; nose piercing; loves BMX; favourite colour white but her BMX is black; a green snake and a very loyal dog, Bello.",
+        "",
+        "## The Troll family",
+        "Talala: small, blue, big nose, long purple hair. Mother: red, big stomach, big ears, blue eyes and hair. Father: green, big head, black beard. Tululu: yellow, long white hair, brown eyes.",
+        "",
+        "## Eva's letter",
+        "One brother (16, very cool) and one sister (9, long black hair, quite small). Fish: 3 big black, 5 small blue, 1 brown with a red head – but she finds them boring.",
+        "",
+        "## Hassan's grandparents",
+        "From Turkey, in Germany since 1972. Oma Zehra: 70, quite chubby, medium-length white hair, brown eyes, very dynamic and optimistic. Opa Islam: 73, short grey hair, moustache, brown eyes, creative and often funny, not so fit any more, loves rabbits."
+      ],
+      "notas": [
+        {
+          "seccion": "Was kann ich schon? (p.46)",
+          "tarjetas": [
+            {
+              "etiqueta": "👧 Lara Lessmann",
+              "titulo": "meine beste Freundin",
+              "puntos": [
+                "Geburtstag: **10. Februar** · wohnt in **Berlin**",
+                "**lange blonde** Haare, **braune** Augen, Nasenpiercing",
+                "sehr **freundlich und kreativ**, schlank **aber** muskulös"
+              ]
+            },
+            {
+              "etiqueta": "🚲 Lara's things",
+              "titulo": "",
+              "puntos": [
+                "Lieblingssport: **BMX-Rad fahren**",
+                "Lieblingsfarbe **weiß**, aber ihr BMX-Rad ist **schwarz**",
+                "eine **grüne Schlange** und einen Hund, **Bello** (sehr treu)"
+              ]
+            },
+            {
+              "etiqueta": "🇮🇹 Carlo",
+              "titulo": "gap-fill text",
+              "puntos": [
+                "Vater Luigi, **Mutter** Maria, einen Bruder und zwei Schwestern",
+                "Alle haben braune **Augen** und schwarze Haare",
+                "Oma und **Opa** kommen aus Italien"
+              ]
+            }
+          ]
+        },
+        {
+          "seccion": "Vorankommen! (p.48–49)",
+          "tarjetas": [
+            {
+              "etiqueta": "👹 Talala Troll",
+              "titulo": "klein und blau",
+              "puntos": [
+                "eine große **Nase**, lange **violette** Haare"
+              ]
+            },
+            {
+              "etiqueta": "👪 Troll parents",
+              "titulo": "Mutter rot · Vater grün",
+              "puntos": [
+                "Mutter: großer Bauch, große Ohren, blaue Augen, blaue Haare",
+                "Vater: großer Kopf, schwarzer **Bart**",
+                "Schwester Tululu: **gelb**, lange weiße Haare, braune Augen"
+              ]
+            },
+            {
+              "etiqueta": "✉️ Eva",
+              "titulo": "Hallo Simone",
+              "puntos": [
+                "**ein** Bruder (16, sehr cool), **eine** Schwester (9, lange schwarze Haare)",
+                "3 große schwarze, 5 kleine blaue Fische, 1 brauner mit rotem Kopf",
+                "Sie findet die Fische **langweilig**"
+              ]
+            },
+            {
+              "etiqueta": "👵👴 Hassans Großeltern",
+              "titulo": "aus der Türkei",
+              "puntos": [
+                "seit **1972** in Deutschland · Foto von **1970**",
+                "Oma **Zehra**, 70: pummelig, mittellange weiße Haare, dynamisch, optimistisch",
+                "Opa **Islam**, 73: kurze graue Haare, Schnurrbart, lustig, nicht mehr so fit, liebt **Kaninchen**"
+              ]
+            }
+          ]
+        },
+        {
+          "seccion": "Useful words",
+          "chips": {
+            "titulo": "Review",
+            "items": [
+              "seit = since",
+              "heute = today, nowadays",
+              "Hast du Geschwister?",
+              "Wie siehst du aus?",
+              "Was ist deine Lieblingsfarbe?",
+              "Hast du ein Haustier?",
+              "Meine Großeltern sind die besten!"
+            ]
+          }
+        }
+      ],
+      "tarjetas": [
+        {
+          "p": "seit",
+          "r": "since"
+        },
+        {
+          "p": "heute",
+          "r": "today, nowadays"
+        },
+        {
+          "p": "Wie siehst du aus?",
+          "r": "What do you look like?"
+        },
+        {
+          "p": "Wie sind deine Augen?",
+          "r": "What are your eyes like?"
+        },
+        {
+          "p": "Wie sind deine Haare?",
+          "r": "What is your hair like?"
+        },
+        {
+          "p": "Sie ist schlank aber muskulös.",
+          "r": "She is slim but muscular."
+        },
+        {
+          "p": "der Nasenpiercing",
+          "r": "nose piercing"
+        },
+        {
+          "p": "Er ist nicht mehr so fit.",
+          "r": "He isn't so fit any more."
+        }
+      ],
+      "preguntas": [
+        {
+          "tipo": "opcion",
+          "enunciado": "Carlo: 'Mein Vater heißt Luigi und meine ___ heißt Maria.'",
+          "opciones": [
+            "Opa",
+            "Bruder",
+            "Augen",
+            "Mutter"
+          ],
+          "correcta": 3,
+          "explicacion": "meine → a feminine noun: Mutter."
+        },
+        {
+          "tipo": "opcion",
+          "enunciado": "Carlo: 'Wir haben alle braune ___ und schwarze Haare.'",
+          "opciones": [
+            "Augen",
+            "Ohren",
+            "Opa",
+            "Mutter"
+          ],
+          "correcta": 0,
+          "explicacion": "braune Augen = brown eyes."
+        },
+        {
+          "tipo": "opcion",
+          "enunciado": "Carlo: 'Mein Hund ist drei Jahre ___.'",
+          "opciones": [
+            "lustig",
+            "alt",
+            "ist",
+            "sechs"
+          ],
+          "correcta": 1,
+          "explicacion": "... Jahre alt = ... years old."
+        },
+        {
+          "tipo": "opcion",
+          "enunciado": "When is Lara Lessmann's birthday?",
+          "opciones": [
+            "12th February",
+            "10th December",
+            "10th February",
+            "14th October"
+          ],
+          "correcta": 2,
+          "explicacion": "'Sie hat am zehnten Februar Geburtstag.'"
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "Lara has short blond hair.",
+          "correcta": false,
+          "explicacion": "She has long blond hair (lange blonde Haare)."
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "Lara is slim but muscular.",
+          "correcta": true,
+          "explicacion": "'Sie ist schlank aber muskulös.'"
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "Lara's BMX bike is red.",
+          "correcta": false,
+          "explicacion": "Her favourite colour is white, but her BMX bike is black."
+        },
+        {
+          "tipo": "opcion",
+          "enunciado": "Which pets does Lara have?",
+          "opciones": [
+            "a dog and a cat",
+            "a cat and a fish",
+            "a horse and a dog",
+            "a green snake and a dog"
+          ],
+          "correcta": 3,
+          "explicacion": "'eine grüne Schlange und einen Hund, Bello.'"
+        },
+        {
+          "tipo": "opcion",
+          "enunciado": "In the Troll family, who has blue hair?",
+          "opciones": [
+            "the mother",
+            "Talala",
+            "the father",
+            "Tululu"
+          ],
+          "correcta": 0,
+          "explicacion": "'Sie hat blaue Augen und blaue Haare.'"
+        },
+        {
+          "tipo": "opcion",
+          "enunciado": "In the Troll family, who is green and has a black beard?",
+          "opciones": [
+            "the mother",
+            "the father",
+            "Talala",
+            "Tululu"
+          ],
+          "correcta": 1,
+          "explicacion": "'Mein Vater ist grün. Er hat einen großen Kopf und einen schwarzen Bart.'"
+        },
+        {
+          "tipo": "opcion",
+          "enunciado": "What does Talala Troll look like?",
+          "opciones": [
+            "big and green with a black beard",
+            "yellow with long white hair",
+            "small and blue with a big nose and long purple hair",
+            "red with big ears"
+          ],
+          "correcta": 2,
+          "explicacion": "'Ich bin klein und blau. Ich habe eine große Nase und lange violette Haare.'"
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "Eva has two brothers.",
+          "correcta": false,
+          "explicacion": "She has one brother and one sister."
+        },
+        {
+          "tipo": "opcion",
+          "enunciado": "How old is Eva's brother?",
+          "opciones": [
+            "17",
+            "9",
+            "6",
+            "16"
+          ],
+          "correcta": 3,
+          "explicacion": "'Mein Bruder ist schon sechzehn Jahre alt.'"
+        },
+        {
+          "tipo": "opcion",
+          "enunciado": "What does Eva think of her fish?",
+          "opciones": [
+            "They are boring.",
+            "They are interesting.",
+            "They are cool.",
+            "They are funny."
+          ],
+          "correcta": 0,
+          "explicacion": "'… aber ich finde die Fische langweilig.'"
+        },
+        {
+          "tipo": "opcion",
+          "enunciado": "Since when have Hassan's grandparents lived in Germany?",
+          "opciones": [
+            "1970",
+            "1972",
+            "1975",
+            "1973"
+          ],
+          "correcta": 1,
+          "explicacion": "'… sie wohnen seit 1972 in Deutschland.'"
+        },
+        {
+          "tipo": "opcion",
+          "enunciado": "What is the age difference between Hassan's grandparents?",
+          "opciones": [
+            "five years",
+            "seven years",
+            "three years",
+            "two years"
+          ],
+          "correcta": 2,
+          "explicacion": "Oma is 70 (siebzig), Opa is 73 (dreiundsiebzig)."
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "Hassan's grandmother is very dynamic and optimistic.",
+          "correcta": true,
+          "explicacion": "'Sie ist sehr dynamisch und optimistisch.'"
+        },
+        {
+          "tipo": "opcion",
+          "enunciado": "Which is true of Hassan's grandfather today?",
+          "opciones": [
+            "He has freckles and is very sporty.",
+            "He has long black hair.",
+            "His favourite animals are cats.",
+            "He has a moustache and is not so fit any more."
+          ],
+          "correcta": 3,
+          "explicacion": "'… einen Schnurrbart … aber er ist nicht mehr so fit.'"
+        },
+        {
+          "tipo": "corta",
+          "enunciado": "Hassan's grandfather: what are his favourite animals?",
+          "claves": [
+            "kaninchen",
+            "rabbit",
+            "bunn"
+          ],
+          "modelo": "Rabbits (Kaninchen).",
+          "explicacion": "'Seine Lieblingstiere sind Kaninchen.'"
+        },
+        {
+          "tipo": "corta",
+          "enunciado": "Answer in German: Hast du ein Haustier? (Say you have a dog.)",
+          "pista": "Ja, ich habe …",
+          "claves": [
+            "einen hund"
+          ],
+          "modelo": "Ja, ich habe einen Hund.",
+          "explicacion": "Hund is masculine → einen Hund."
+        }
+      ]
     }
   ]
 }
