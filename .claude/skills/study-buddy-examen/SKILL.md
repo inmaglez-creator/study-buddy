@@ -94,8 +94,13 @@ Nunca subas al repositorio de la web (que es **público**) `y6_sats_landing_3.ht
 Las fotos y listas de "lo que entra" se guardan en el repositorio **privado** `inmaglez-creator/study-buddy-fuentes`, clonado en la subcarpeta `fuentes-informacion/` del proyecto (ignorada por el repo de la web):
 
 1. Copia las JPG convertidas (y las imágenes que lleguen por el chat) a `fuentes-informacion/year-<n>/<asignatura>/<AAAA-MM-DD>_<examen>/`, numeradas en orden. Si hay una lista de lo que entra, guárdala como `what-to-study.txt`.
-2. Añade una fila a la tabla de `fuentes-informacion/README.md`.
-3. Desde `fuentes-informacion/`: `git add -A`, commit y `git push`.
+2. **Si es de Year 7**, junta las fotos en un PDF dentro de esa misma carpeta (una foto por página A4, en el orden de los números):
+   ```bash
+   python .claude/skills/study-buddy-examen/scripts/fotos_a_pdf.py "fuentes-informacion/year-7/<asignatura>/<AAAA-MM-DD>_<examen>" "<Subject> Y7 - <título corto> - <AAAA-MM-DD>.pdf"
+   ```
+   Por ejemplo, `German Y7 - Unit 2 Das ist meine Welt - 2026-12-04.pdf`. Si luego se añaden fotos a la carpeta, vuelve a ejecutarlo con el mismo nombre.
+3. Añade una fila a la tabla de `fuentes-informacion/README.md`.
+4. Desde `fuentes-informacion/`: `git add -A`, commit y `git push`.
 
 Nunca hagas público ese repositorio: tiene páginas con derechos de autor y trabajo de la alumna.
 

@@ -64,8 +64,10 @@ En el repositorio privado:
 1. `git mv en-proceso/<ruta> year-<n>/<asignatura>/<fecha>_<examen>/`, con `<examen>` corto en
    kebab-case como las carpetas que ya hay (p. ej. `2026-11-20_unit-2-forces`). Si ya existe, añade `-2`.
    Deja `info.json` dentro.
-2. Añade la fila a la tabla de `README.md` (curso, asignatura, examen, fecha, nº de fotos, «subidas desde la web»).
-3. Commit y `git push origin main` (si falla, `git pull --rebase` y otra vez).
+2. Si `curso` es `y7`, crea en esa carpeta el PDF con todas las fotos, como dice la skill
+   (`scripts/fotos_a_pdf.py`, nombre `<Subject> Y7 - <título corto> - <fecha>.pdf`).
+3. Añade la fila a la tabla de `README.md` (curso, asignatura, examen, fecha, nº de fotos, «subidas desde la web»).
+4. Commit y `git push origin main` (si falla, `git pull --rebase` y otra vez).
 
 Para un `TEST`: `git rm -r en-proceso/<ruta>`, commit «Borrar prueba» y push. Sin fila en el README.
 
