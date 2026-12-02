@@ -3,14 +3,14 @@
 Uso:
     python fotos_a_pdf.py <carpeta_del_examen> "<Subject> Y7 - <examen> - <AAAA-MM-DD>.pdf"
 
-Coge las JPG/JPEG/PNG de la carpeta ordenadas por nombre (01_…, 02_…), respeta la
-orientación EXIF y guarda el PDF dentro de la misma carpeta. Si ya hay un PDF con ese
+Coge las JPG/JPEG/PNG/WEBP de la carpeta ordenadas por nombre (01_…, 02_…) y después
+las de sus subcarpetas (p. ej. `workbook/`, `libro-pp28-63/`), respeta la orientación EXIF y guarda el PDF dentro de la misma carpeta. Si ya hay un PDF con ese
 nombre, lo sustituye.
 """
 import sys
 from pathlib import Path
 
-from PIL import Image, ImageOps
+from PIL import Image, ImageOps, JpegImagePlugin  # noqa: F401 (el PDF guarda las páginas en JPEG)
 
 A4 = (1654, 2339)  # A4 a 200 ppp
 MARGEN = 40
@@ -21,7 +21,10 @@ def main():
         sys.exit(__doc__)
     carpeta = Path(sys.argv[1])
     salida = carpeta / sys.argv[2]
-    fotos = sorted(f for f in carpeta.iterdir() if f.suffix.lower() in (".jpg", ".jpeg", ".png"))
+    fotos = sorted(
+        (f for f in carpeta.rglob("*") if f.suffix.lower() in (".jpg", ".jpeg", ".png", ".webp")),
+        key=lambda f: (len(f.relative_to(carpeta).parts), f.relative_to(carpeta).as_posix()),
+    )
     if not fotos:
         sys.exit(f"No hay fotos en {carpeta}")
 
