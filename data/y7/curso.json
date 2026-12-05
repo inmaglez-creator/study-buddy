@@ -73,6 +73,24 @@
   ],
   "examenes": [
     {
+      "id": "english-spelling-bee-r1",
+      "asignatura": "english",
+      "titulo": "Spelling Bee · Round 1",
+      "fecha": "2026-12-10",
+      "soloLab": true,
+      "texto": "In your English class. Everyone takes part.",
+      "lab": { "url": "lab/spelling-bee.html", "icono": "🐝", "titulo": "🐝 Practise spelling" }
+    },
+    {
+      "id": "english-spelling-bee-final",
+      "asignatura": "english",
+      "titulo": "Spelling Bee · Semi-final and final",
+      "fecha": "2026-12-14",
+      "soloLab": true,
+      "texto": "Periods 6 and 7, only for students who get through. Years 7, 8 and 9 together.",
+      "lab": { "url": "lab/spelling-bee.html", "icono": "🐝", "titulo": "🐝 Practise spelling" }
+    },
+    {
       "id": "science-cells",
       "asignatura": "science",
       "titulo": "Science test · Unit 1 Cells",

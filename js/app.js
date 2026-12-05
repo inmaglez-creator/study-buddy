@@ -115,6 +115,7 @@ const examenesOrdenados = () => [...(estado.curso.examenes || [])]
   .sort((x, y) => x.fecha.localeCompare(y.fecha));
 
 function temasDeExamen(e) {
+  if (e.soloLab) return [];
   const a = asignatura(e.asignatura);
   if (!e.temas?.length) return a.temas;
   return e.temas.map(id => tema(a, id)).filter(Boolean);
@@ -193,8 +194,27 @@ function cuenta(d) {
   return `<div class="cuenta ${d <= 7 ? 'pronto' : ''}"><b>${d}</b><small>${d === 1 ? 'day' : 'days'}</small></div>`;
 }
 
+// Evento sin temas que solo enlaza a una página de práctica (p. ej. el Spelling Bee).
+function tarjetaLab(e, a) {
+  return `
+    <div class="tarjeta examen" style="--c:${esc(a.color)}">
+      <div class="fila">
+        <div class="crece">
+          <b>${esc(e.lab.icono || a.icono)} ${esc(e.titulo)}</b>
+          <div class="suave pequeño">${esc(a.nombre)} · ${fmtFecha(e.fecha)}</div>
+          ${e.texto ? `<div class="pequeño suave">${esc(e.texto)}</div>` : ''}
+        </div>
+        ${cuenta(diasHasta(e.fecha))}
+      </div>
+      <div class="acciones recursos">
+        <a class="boton principal" href="${esc(e.lab.url)}">${esc(e.lab.titulo)}</a>
+      </div>
+    </div>`;
+}
+
 function tarjetaExamen(e) {
   const a = asignatura(e.asignatura);
+  if (e.soloLab) return tarjetaLab(e, a);
   const temas = temasDeExamen(e);
   const nPreguntas = preguntasDe(temas).length;
   const hayTarjetas = tarjetasDe(a, temas).length > 0;
@@ -1146,7 +1166,7 @@ async function vistaEstadisticas() {
   const recursos = [['test', '▶ Practice'], ['imprimir', '🖨 Print'], ['notas', '📖 Notes'], ['tarjetas', '🃏 Flashcards']];
   const principales = [[[], '🏠 Home'], [['examenes'], '📅 Exams'], [['finales'], '🏆 End of year'], [['progreso'], '📈 Progress']];
   const subtemas = [[[], 'Topic'], [['resumen'], 'Notes'], [['tarjetas'], 'Flashcards'], [['test'], 'Quiz']];
-  const filasExamen = [...examenesOrdenados(), ...finalesDisponibles()]
+  const filasExamen = [...examenesOrdenados().filter(e => !e.soloLab), ...finalesDisponibles()]
     .map(e => ({ e, claves: recursos.map(([r]) => claveVisita(['examenes', e.id, r])) }));
   const filasAsig = estado.curso.asignaturas.filter(a => a.temas.length).map(a => ({
     a,

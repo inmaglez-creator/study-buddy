@@ -33,6 +33,8 @@ Un examen puede llevar además `lab`: `{ "url", "titulo" }`, un quinto botón a 
 
 Una asignatura de `curso.json` puede llevar `labs`: `[{ "url", "icono", "titulo", "texto" }]`, tarjetas a páginas de práctica que salen en la página de la asignatura (sin examen). Existe `lab/spelling-bee.html` (**Spelling Bee**, en English de Y7): lee la palabra en voz alta (en-GB), el alumno la escribe y se corrige letra a letra; modos *Practise* (las falladas vuelven) y *Bee mode* (un fallo y fuera). Palabras y oraciones en `data/y7/spelling-bee.json`; progreso en `localStorage`, clave `spellingBee`.
 
+Un examen de `curso.json` con `"soloLab": true` (más `texto` y `lab`) es un evento sin temas: sale en el calendario con su cuenta atrás y solo el botón del `lab` (así están las dos fechas del Spelling Bee). No entra en el banco ni en estadísticas.
+
 ## Banco general y examen de fin de curso
 
 - Los temas de cada examen se añaden como temas **de la asignatura** (no del examen). Así cada examen alimenta el banco general de la asignatura.
