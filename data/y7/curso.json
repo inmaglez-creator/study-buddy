@@ -6,7 +6,15 @@
       "id": "english",
       "nombre": "English",
       "icono": "📖",
-      "color": "#c2255c"
+      "color": "#c2255c",
+      "labs": [
+        {
+          "url": "lab/spelling-bee.html",
+          "icono": "🐝",
+          "titulo": "Spelling Bee",
+          "texto": "Round 1 on Thursday 10 December, semi-final and final on Monday 14 December. Hear each word and type it."
+        }
+      ]
     },
     {
       "id": "maths",

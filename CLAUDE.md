@@ -31,6 +31,8 @@ Igual que el hub de Y6 SATs: **▶ Practice online** (test), **🖨 Print PDF** 
 
 Un examen puede llevar además `lab`: `{ "url", "titulo" }`, un quinto botón a una página interactiva. Existe `lab/scratch.html` (**Scratch Lab**: bloques, escenario y 12 misiones de secuencia, repetición, selección, eventos y variables; progreso en `localStorage`, clave `scratchLab`).
 
+Una asignatura de `curso.json` puede llevar `labs`: `[{ "url", "icono", "titulo", "texto" }]`, tarjetas a páginas de práctica que salen en la página de la asignatura (sin examen). Existe `lab/spelling-bee.html` (**Spelling Bee**, en English de Y7): lee la palabra en voz alta (en-GB), el alumno la escribe y se corrige letra a letra; modos *Practise* (las falladas vuelven) y *Bee mode* (un fallo y fuera). Palabras y oraciones en `data/y7/spelling-bee.json`; progreso en `localStorage`, clave `spellingBee`.
+
 ## Banco general y examen de fin de curso
 
 - Los temas de cada examen se añaden como temas **de la asignatura** (no del examen). Así cada examen alimenta el banco general de la asignatura.

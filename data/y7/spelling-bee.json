@@ -1,0 +1,293 @@
+{
+  "titulo": "Spelling Bee 2026",
+  "nota": "Words from the English Department's Spelling Bee pack. Sentences for the Year 7, 8 and 9 lists are ours; the semi-final sentences are the ones in the pack.",
+  "listas": [
+    {
+      "id": "y7",
+      "titulo": "Year 7 · Class rounds",
+      "fecha": "Thursday 10 December",
+      "dia": "2026-12-10",
+      "descripcion": "The words for Round 1 in your English class.",
+      "grupos": [
+        {
+          "id": "y7-r1",
+          "titulo": "Round 1 · Written warm-up",
+          "palabras": [
+            { "w": "friend", "s": "My best friend sits next to me in maths." },
+            { "w": "busy", "s": "The canteen is always busy at lunchtime." },
+            { "w": "early", "s": "I got up early to finish my homework." },
+            { "w": "learn", "s": "We learn new words every week in English." },
+            { "w": "answer", "s": "Write your answer in full sentences." },
+            { "w": "women", "s": "Three women were waiting at the bus stop." },
+            { "w": "library", "s": "I borrowed two books from the school library." },
+            { "w": "achieve", "s": "If you practise every day, you will achieve your goal." },
+            { "w": "famous", "s": "The Eiffel Tower is a famous landmark in Paris." },
+            { "w": "special", "s": "Her birthday was a very special day." }
+          ]
+        },
+        {
+          "id": "y7-r2",
+          "titulo": "Round 2 · Written elimination",
+          "palabras": [
+            { "w": "together", "s": "We worked together on the science project." },
+            { "w": "trouble", "s": "He got into trouble for talking in class." },
+            { "w": "heard", "s": "I heard a strange noise in the corridor." },
+            { "w": "often", "s": "She often walks to school with her sister." },
+            { "w": "beginning", "s": "The beginning of the story was very exciting." },
+            { "w": "piece", "s": "Can I have a piece of cake, please?" },
+            { "w": "believe", "s": "I believe you can win the competition." },
+            { "w": "natural", "s": "The park is full of natural beauty." },
+            { "w": "complete", "s": "Please complete the worksheet before the bell." },
+            { "w": "receive", "s": "You will receive a certificate at the end of term." }
+          ]
+        },
+        {
+          "id": "y7-r3",
+          "titulo": "Round 3 · Spoken elimination",
+          "palabras": [
+            { "w": "describe", "s": "Describe the main character in three words." },
+            { "w": "different", "s": "My brother and I have very different hobbies." },
+            { "w": "difficult", "s": "The last question was the most difficult." },
+            { "w": "favourite", "alt": ["favorite"], "s": "Pizza is my favourite food." },
+            { "w": "forward", "s": "Take one step forward when your name is called." },
+            { "w": "height", "s": "The height of the wall was almost two metres." },
+            { "w": "weather", "s": "The weather was cold and windy today." },
+            { "w": "straight", "s": "Draw a straight line with your ruler." },
+            { "w": "imagine", "s": "Imagine you could fly anywhere in the world." },
+            { "w": "island", "s": "Majorca is an island in the Mediterranean Sea." }
+          ]
+        },
+        {
+          "id": "y7-extra",
+          "titulo": "Extra words",
+          "palabras": [
+            { "w": "medicine", "s": "Take this medicine twice a day." },
+            { "w": "opposite", "s": "The opposite of hot is cold." },
+            { "w": "ordinary", "s": "It was just an ordinary Monday morning." },
+            { "w": "position", "s": "Put the chairs back in their position." },
+            { "w": "probably", "s": "It will probably rain this afternoon." },
+            { "w": "remember", "s": "Remember to bring your PE kit tomorrow." },
+            { "w": "surprise", "s": "We planned a surprise party for Mum." },
+            { "w": "whether", "s": "I don't know whether to choose French or German." },
+            { "w": "heart", "s": "Your heart pumps blood around your body." }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "semi",
+      "titulo": "Semi-final and final",
+      "fecha": "Monday 14 December",
+      "dia": "2026-12-14",
+      "descripcion": "Harder words for Years 7, 8 and 9 together. Teachers also use them if a class round runs out of words.",
+      "grupos": [
+        {
+          "id": "semi-1",
+          "titulo": "Semi-final words 1–28",
+          "palabras": [
+            { "w": "necessary", "s": "It is necessary to wear safety goggles in science lessons." },
+            { "w": "privilege", "s": "Having access to education is a privilege not everyone has." },
+            { "w": "exaggerate", "s": "Do not exaggerate the story, just tell the facts clearly." },
+            { "w": "mischievous", "s": "The mischievous child hid his friend's bag as a joke." },
+            { "w": "acquaintance", "s": "She greeted him politely, as he was only an acquaintance." },
+            { "w": "category", "s": "Place each answer into the correct category." },
+            { "w": "cemetery", "s": "The old cemetery was quiet and peaceful." },
+            { "w": "committee", "s": "The school committee met to discuss the new rules." },
+            { "w": "communication", "s": "Clear communication helps avoid misunderstandings." },
+            { "w": "competition", "s": "She trained hard for the spelling competition." },
+            { "w": "conscious", "s": "He was conscious of the noise he was making in class." },
+            { "w": "curious", "s": "She was curious about how the machine worked." },
+            { "w": "definite", "s": "There is a definite difference between the two results." },
+            { "w": "desperate", "s": "He was desperate to finish the task before the deadline." },
+            { "w": "dictionary", "s": "Use a dictionary to check the meaning of the word." },
+            { "w": "disappear", "s": "The clouds began to disappear after the rain stopped." },
+            { "w": "embarrass", "s": "She did not want to embarrass herself by giving the wrong answer." },
+            { "w": "environment", "s": "We should all take care of the environment." },
+            { "w": "especially", "s": "He enjoys science, especially biology." },
+            { "w": "existence", "s": "The existence of water is essential for life." },
+            { "w": "explanation", "s": "The teacher gave a clear explanation of the topic." },
+            { "w": "familiar", "s": "The place looked familiar, but she couldn't remember why." },
+            { "w": "foreign", "s": "He is learning a foreign language at school." },
+            { "w": "forty", "s": "There were forty students in the assembly hall." },
+            { "w": "frequently", "s": "She frequently asks questions to improve her understanding." },
+            { "w": "government", "s": "The government introduced a new law to protect wildlife." },
+            { "w": "guarantee", "s": "Studying regularly can help guarantee better results." },
+            { "w": "immediately", "s": "The teacher asked for silence immediately." }
+          ]
+        },
+        {
+          "id": "semi-2",
+          "titulo": "Semi-final words 29–55",
+          "palabras": [
+            { "w": "individual", "s": "Each individual student must complete their own work." },
+            { "w": "interfere", "s": "Please do not interfere while others are speaking." },
+            { "w": "interrupt", "s": "It is rude to interrupt someone while they are talking." },
+            { "w": "language", "s": "English is the language used in this lesson." },
+            { "w": "leisure", "s": "In his leisure time, he enjoys playing football." },
+            { "w": "lightning", "s": "A flash of lightning lit up the sky." },
+            { "w": "marvellous", "s": "She did a marvellous job on her presentation." },
+            { "w": "muscle", "s": "Exercise helps to strengthen your muscles." },
+            { "w": "neighbour", "s": "Our neighbour helped us carry the boxes." },
+            { "w": "occasion", "s": "This is a special occasion worth celebrating." },
+            { "w": "occurrence", "s": "Flooding is a common occurrence in this area." },
+            { "w": "parliament", "s": "Laws are discussed and created in parliament." },
+            { "w": "possession", "s": "The phone was found in his possession." },
+            { "w": "practical", "s": "The class carried out a practical experiment in science." },
+            { "w": "preparation", "s": "Good preparation is key to success in exams." },
+            { "w": "pronunciation", "s": "Listen carefully to improve your pronunciation." },
+            { "w": "queue", "s": "Students stood in a queue outside the classroom." },
+            { "w": "recognise", "s": "I recognised the song as soon as it started." },
+            { "w": "recommend", "s": "The teacher will recommend useful revision resources." },
+            { "w": "relevant", "s": "Make sure your answer is relevant to the question." },
+            { "w": "restaurant", "s": "They went to a restaurant to celebrate." },
+            { "w": "rhythm", "s": "It can be tricky to remember the spelling of rhythm." },
+            { "w": "signature", "s": "Please add your signature at the bottom of the form." },
+            { "w": "sincere", "s": "She gave a sincere apology for her mistake." },
+            { "w": "symbol", "s": "A heart shape is often used as a symbol of love." },
+            { "w": "temperature", "s": "The temperature dropped sharply overnight." },
+            { "w": "variety", "s": "The shop sells a variety of different products." }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "y8",
+      "titulo": "Extra challenge · Year 8 words",
+      "descripcion": "The Year 8 class-round words. Good practice for the cross-year final.",
+      "extra": true,
+      "grupos": [
+        {
+          "id": "y8-r1",
+          "titulo": "Round 1",
+          "palabras": [
+            { "w": "calendar", "s": "Write the exam dates on your calendar." },
+            { "w": "grammar", "s": "Check your grammar before you hand in your essay." },
+            { "w": "favourite", "alt": ["favorite"], "s": "Science is my favourite subject." },
+            { "w": "separate", "s": "Put paper and plastic in separate bins." },
+            { "w": "library", "s": "The library is very quiet during exam week." },
+            { "w": "natural", "s": "Rivers and mountains are natural features." },
+            { "w": "ordinary", "s": "He looked like an ordinary boy, but he had a secret." },
+            { "w": "opposite", "s": "The bank is opposite the train station." },
+            { "w": "position", "s": "What position do you play in the football team?" },
+            { "w": "regular", "s": "Regular exercise keeps you healthy." }
+          ]
+        },
+        {
+          "id": "y8-r2",
+          "titulo": "Round 2",
+          "palabras": [
+            { "w": "thought", "s": "I thought the film was brilliant." },
+            { "w": "through", "s": "We walked through the forest." },
+            { "w": "accommodate", "s": "The hotel can accommodate two hundred guests." },
+            { "w": "knowledge", "s": "Reading widely improves your general knowledge." },
+            { "w": "medicine", "s": "The doctor gave her some medicine for her cold." },
+            { "w": "neighbour", "alt": ["neighbor"], "s": "Our neighbour looks after our cat in the summer." },
+            { "w": "cough", "s": "Cover your mouth when you cough." },
+            { "w": "therefore", "s": "It was raining; therefore, the match was cancelled." },
+            { "w": "whether", "s": "Check whether you have all your books." },
+            { "w": "heights", "s": "Some people are afraid of heights." }
+          ]
+        },
+        {
+          "id": "y8-r3",
+          "titulo": "Round 3",
+          "palabras": [
+            { "w": "though", "s": "She kept smiling, even though she was tired." },
+            { "w": "weather", "s": "The weather forecast says it will snow." },
+            { "w": "quarter", "s": "A quarter of the class went on the trip." },
+            { "w": "foreign", "s": "Learning a foreign language opens many doors." },
+            { "w": "necessary", "s": "Is it necessary to bring a calculator?" },
+            { "w": "occurred", "s": "The accident occurred late last night." },
+            { "w": "significant", "s": "There was a significant improvement in her marks." },
+            { "w": "weights", "s": "The athletes lifted heavy weights in the gym." },
+            { "w": "build", "s": "They plan to build a new sports hall." },
+            { "w": "design", "s": "Design a poster for the school fair." }
+          ]
+        },
+        {
+          "id": "y8-extra",
+          "titulo": "Extra words",
+          "palabras": [
+            { "w": "committee", "s": "The committee chose the winner of the art prize." },
+            { "w": "address", "s": "Write your address on the envelope." },
+            { "w": "embarrass", "s": "Please don't embarrass me in front of my friends." },
+            { "w": "leisure", "s": "Swimming is my favourite leisure activity." },
+            { "w": "lightning", "s": "Thunder and lightning kept us awake all night." }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "y9",
+      "titulo": "Extra challenge · Year 9 words",
+      "descripcion": "The Year 9 class-round words. The hardest list in the pack.",
+      "extra": true,
+      "grupos": [
+        {
+          "id": "y9-r1",
+          "titulo": "Round 1",
+          "palabras": [
+            { "w": "conscience", "s": "His conscience told him to return the wallet." },
+            { "w": "convenience", "s": "The shop stays open late for your convenience." },
+            { "w": "mischievous", "s": "The mischievous puppy chewed my shoe." },
+            { "w": "opposite", "s": "Opposite sides of a rectangle are equal." },
+            { "w": "separate", "s": "The teacher asked us to sit at separate desks." },
+            { "w": "straight", "s": "Go straight on at the traffic lights." },
+            { "w": "thought", "s": "She thought carefully before answering." },
+            { "w": "favourite", "alt": ["favorite"], "s": "What is your favourite book?" },
+            { "w": "exaggerate", "s": "Writers sometimes exaggerate to make a story more exciting." },
+            { "w": "embarrass", "s": "Forgetting my lines would really embarrass me." }
+          ]
+        },
+        {
+          "id": "y9-r2",
+          "titulo": "Round 2",
+          "palabras": [
+            { "w": "conscious", "s": "She was conscious that everyone was watching her." },
+            { "w": "government", "s": "The government announced new rules for schools." },
+            { "w": "embarrass", "s": "I didn't want to embarrass my little brother." },
+            { "w": "immediately", "s": "Leave the building immediately when the alarm sounds." },
+            { "w": "pronunciation", "s": "French pronunciation can be tricky." },
+            { "w": "rhythm", "s": "The drummer kept a steady rhythm." },
+            { "w": "sufficient", "s": "Make sure you leave sufficient time to check your answers." },
+            { "w": "stationery", "s": "I bought new stationery for the new term: pens, pencils and a ruler.", "nota": "paper and pens" },
+            { "w": "parliament", "s": "Members of Parliament vote on new laws." },
+            { "w": "harass", "s": "It is wrong to harass or bully anyone online." }
+          ]
+        },
+        {
+          "id": "y9-r3",
+          "titulo": "Round 3",
+          "palabras": [
+            { "w": "guard", "s": "A guard stood at the castle gate." },
+            { "w": "cough", "s": "The smoke made him cough." },
+            { "w": "committee", "s": "She joined the school eco committee." },
+            { "w": "address", "s": "Please write your email address clearly." },
+            { "w": "courageous", "s": "The courageous firefighter rescued the family." },
+            { "w": "stationary", "s": "The traffic was stationary for an hour.", "nota": "not moving" },
+            { "w": "temperature", "s": "Water boils at a temperature of one hundred degrees." },
+            { "w": "criticise", "alt": ["criticize"], "s": "It is easy to criticise but harder to help." },
+            { "w": "aggressive", "s": "The dog became aggressive when strangers came near." },
+            { "w": "lightning", "s": "The tree was struck by lightning during the storm." }
+          ]
+        },
+        {
+          "id": "y9-extra",
+          "titulo": "Extra words",
+          "palabras": [
+            { "w": "acknowledge", "s": "Always acknowledge your sources in a project." },
+            { "w": "category", "s": "Sort the animals into the right category." },
+            { "w": "cemetery", "s": "Many famous writers are buried in this cemetery." },
+            { "w": "disastrous", "s": "The first attempt was disastrous, but the second one worked." },
+            { "w": "prejudice", "s": "We must challenge prejudice wherever we see it." },
+            { "w": "acquaintance", "s": "He isn't a close friend, just an acquaintance." },
+            { "w": "amateur", "s": "She is an amateur photographer." },
+            { "w": "convenient", "s": "Is Tuesday a convenient day for the meeting?" },
+            { "w": "existence", "s": "Scientists are searching for the existence of life on Mars." },
+            { "w": "familiar", "s": "Her face looked familiar." }
+          ]
+        }
+      ]
+    }
+  ]
+}
