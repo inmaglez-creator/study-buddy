@@ -307,18 +307,20 @@ function vistaFinales() {
 function vistaAsignatura(a) {
   const examenes = examenesOrdenados().filter(e => e.asignatura === a.id && diasHasta(e.fecha) >= 0);
   const hayPreguntas = preguntasDe(a.temas).length > 0;
+  // Mientras haya una fecha próxima que ya enlaza a la página, no se repite su tarjeta.
+  const labs = (a.labs || []).filter(l => !examenes.some(e => e.lab?.url === l.url));
   app.innerHTML = `
     ${volver('#/', 'Home')}
     <h1>${esc(a.icono)} ${esc(a.nombre)}</h1>
     ${examenes.length ? `<div class="lista">${examenes.map(tarjetaExamen).join('')}</div>` : ''}
-    ${(a.labs || []).map(l => `
+    ${labs.length ? `<div class="lista">${labs.map(l => `
       <a class="tarjeta fila tarjeta-lab" style="--c:${esc(a.color)}" href="${esc(l.url)}">
         <div class="icono" aria-hidden="true">${esc(l.icono || '🧪')}</div>
         <div class="crece">
           <div class="nombre">${esc(l.titulo)}</div>
           ${l.texto ? `<div class="suave pequeño">${esc(l.texto)}</div>` : ''}
         </div>
-      </a>`).join('')}
+      </a>`).join('')}</div>` : ''}
     <h2>Topics</h2>
     ${a.temas.length ? `
       <div class="lista" style="--c:${esc(a.color)}">
